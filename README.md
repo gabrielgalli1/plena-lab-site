@@ -18,11 +18,13 @@ Veja [REVENDORES_IMPLANTACAO.md](REVENDORES_IMPLANTACAO.md) para armazenamento p
 
 O teste usa arquivos fictícios e credenciais aleatórias em uma pasta temporária fora do repositório. Valida login, CSRF, expiração, downloads, troca da credencial, limite de tentativas e parâmetros do cookie; nunca usa as listas comerciais reais.
 
-## Avaliações do Google na página inicial
+## Depoimentos na página inicial
 
-Configure `PLENA_GOOGLE_PLACES_API_KEY` no ambiente do processo PHP. O endpoint usa o Place ID público `ChIJeYQN_bNezpQRrgVl_VDrZA8` da Plena-Lab na Rua Itaqueri, 1100. A Places API (New) precisa estar habilitada no projeto do Google Cloud com faturamento e o servidor precisa da extensão PHP cURL. No Windows, o inicializador local ativa a extensão quando encontra o módulo no PHP portátil.
+Adicione os depoimentos autorizados à lista `.google-review-list` em `dist/index.html`. Cada `li.google-review-card` recebe um `blockquote` com o depoimento completo e um `p.google-review-author` dentro de `.google-review-credit` com o nome indicado pelo cliente. Quando houver link para a avaliação original, use `a.google-review-source` com o texto “Ler avaliação no Google Maps”.
 
-O bloco aparece antes do convite de contato quando recebe avaliações com texto. A consulta é feita ao chegar ao bloco, com atribuição ao Google Maps e sem armazenamento das avaliações no servidor. O endpoint retorna `204` enquanto a chave estiver ausente.
+Abra http://127.0.0.1:4185/#avaliacoes para visualizar a faixa. Ao revisar a nota e a contagem, consulte o perfil público do Google Maps e atualize os dois valores no HTML.
+
+O resumo da nota abre o perfil público da Plena-Lab. A faixa roda automaticamente e para enquanto o cursor está sobre os cartões. Depoimentos mais longos podem ser abertos na íntegra. Quem usa redução de movimento pode navegar pela faixa com toque ou teclado.
 
 ## Histórico e publicação
 

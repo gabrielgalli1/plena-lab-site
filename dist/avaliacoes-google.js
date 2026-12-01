@@ -1,118 +1,139 @@
 (() => {
-  const slot = document.querySelector('[data-google-reviews-slot]');
-  if (!slot) return;
-
-  const section = slot.querySelector('section');
+  const section = document.querySelector('[data-google-reviews]');
+  if (!section) return;
   const list = section.querySelector('[data-review-list]');
-  const template = section.querySelector('[data-review-card]');
-  const formatRating = new Intl.NumberFormat('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-  const formatCount = new Intl.NumberFormat('pt-BR');
+  if (!list.children.length) return;
 
-  function httpsUrl(value) {
-    try {
-      const url = new URL(value);
-      return url.protocol === 'https:' && !url.username && !url.password ? url.href : '';
-    } catch {
-      return '';
-    }
-  }
+  function initializeMarquee() {
+    const viewport = section.querySelector('[data-review-viewport]');
+    const dialog = section.querySelector('[data-review-dialog]');
+    const expandableReviews = [];
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    const canObserve = 'IntersectionObserver' in window;
+    let inView = false;
+    let hovered = matchMedia('(any-hover: hover)').matches && viewport.matches(':hover');
+    let touching = false;
+    let frame = 0;
+    let previousTime = null;
+    let offset = 0;
+    let lastPixel = 0;
+    let cardStep = 0;
+    let maxOffset = 0;
+    let direction = 1;
 
-  function validRating(value) {
-    return typeof value === 'number' && value >= 1 && value <= 5;
-  }
+    if (typeof dialog?.showModal === 'function') {
+      const title = dialog.querySelector('h3');
+      const fullQuote = dialog.querySelector('blockquote');
 
-  function makeCard(review) {
-    const original = review?.originalText?.text ? review.originalText : review?.text;
-    const author = review?.authorAttribution;
-    const source = httpsUrl(review?.googleMapsUri);
-    if (typeof original?.text !== 'string' || !original.text.trim() || !author?.displayName || !source || !validRating(review.rating)) return null;
+      for (const card of list.children) {
+        const quote = card.querySelector('blockquote');
+        const credit = card.querySelector('.google-review-credit');
+        const author = credit?.querySelector('.google-review-author');
+        if (!quote || !author) continue;
 
-    const card = template.content.cloneNode(true);
-    const name = card.querySelector('[data-review-author]');
-    name.textContent = author.displayName;
-    const authorUrl = httpsUrl(author.uri);
-    if (authorUrl) name.href = authorUrl;
-
-    const photo = card.querySelector('[data-review-photo]');
-    const photoUrl = httpsUrl(author.photoUri);
-    if (photoUrl) {
-      photo.addEventListener('error', () => { photo.hidden = true; }, { once: true });
-      photo.src = photoUrl;
-      photo.hidden = false;
-    }
-
-    const time = card.querySelector('[data-review-time]');
-    if (review.relativePublishTimeDescription) {
-      time.textContent = review.relativePublishTimeDescription;
-      time.hidden = false;
-    }
-
-    const rating = card.querySelector('[data-review-rating]');
-    rating.textContent = `${'★'.repeat(Math.round(review.rating))}${'☆'.repeat(5 - Math.round(review.rating))}`;
-    rating.setAttribute('aria-label', `${review.rating} de 5 estrelas`);
-
-    const quote = card.querySelector('[data-review-text]');
-    quote.textContent = original.text;
-    if (original.languageCode) quote.lang = original.languageCode;
-    card.querySelector('[data-review-source]').href = source;
-    return card;
-  }
-
-  async function loadReviews() {
-    try {
-      const response = await fetch('avaliacoes-google.php', { cache: 'no-store' });
-      if (response.status !== 200) return;
-      const data = await response.json();
-      if (!Array.isArray(data?.reviews)) return;
-
-      const cards = data.reviews.map(makeCard).filter(Boolean).slice(0, 3);
-      if (!cards.length) return;
-      list.replaceChildren(...cards);
-
-      if (validRating(data.rating) && Number.isInteger(data.userRatingCount) && data.userRatingCount > 0) {
-        const score = section.querySelector('[data-review-score]');
-        const grade = document.createElement('strong');
-        grade.textContent = `${formatRating.format(data.rating)} de 5`;
-        const count = data.userRatingCount === 1 ? 'avaliação' : 'avaliações';
-        score.replaceChildren(grade, ` · ${formatCount.format(data.userRatingCount)} ${count}`);
-        score.hidden = false;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'google-review-read';
+        button.textContent = 'Ler completo';
+        button.hidden = true;
+        button.setAttribute('aria-label', `Ler depoimento completo de ${author.textContent.trim()}`);
+        button.setAttribute('aria-haspopup', 'dialog');
+        button.addEventListener('click', () => {
+          title.textContent = author.textContent;
+          fullQuote.textContent = quote.textContent;
+          dialog.showModal();
+          syncMotion();
+        });
+        credit.append(button);
+        card.classList.add('google-review-card--compact');
+        expandableReviews.push({ quote, button });
       }
 
-      const profileUrl = httpsUrl(data.googleMapsLinks?.reviewsUri) || httpsUrl(data.googleMapsUri);
-      if (profileUrl) {
-        const profile = section.querySelector('[data-review-profile]');
-        profile.href = profileUrl;
-        profile.hidden = false;
-      }
+      dialog.addEventListener('close', () => {
+        hovered = matchMedia('(any-hover: hover)').matches && viewport.matches(':hover');
+        syncMotion();
+      });
+    }
 
-      if (Array.isArray(data.attributions)) {
-        const credits = section.querySelector('[data-review-attributions]');
-        for (const attribution of data.attributions) {
-          if (!attribution?.provider) continue;
-          const url = httpsUrl(attribution.providerUri);
-          const label = document.createElement(url ? 'a' : 'span');
-          label.textContent = attribution.provider;
-          if (url) label.href = url;
-          if (credits.childNodes.length) credits.append(' · ');
-          credits.append(label);
+    function roll(time) {
+      const elapsed = previousTime === null ? 0 : Math.min(time - previousTime, 50);
+      previousTime = time;
+      offset += direction * elapsed * 0.026;
+
+      if (maxOffset >= cardStep) {
+        if (offset >= cardStep) {
+          list.append(list.firstElementChild);
+          offset -= cardStep;
         }
-        credits.hidden = !credits.childNodes.length;
+      } else if (offset >= maxOffset || offset <= 0) {
+        direction = offset >= maxOffset ? -1 : 1;
+        offset = Math.max(0, Math.min(offset, maxOffset));
       }
 
-      section.hidden = false;
-    } catch {
-      // A página segue disponível enquanto o Google estiver inacessível.
+      const pixel = Math.round(offset);
+      if (pixel !== lastPixel) {
+        viewport.scrollLeft = pixel;
+        lastPixel = pixel;
+      }
+      frame = requestAnimationFrame(roll);
     }
+
+    function syncMotion() {
+      const keyboardFocus = viewport.matches(':focus-visible') || viewport.querySelector(':focus-visible');
+      const moving = inView && maxOffset > 1 && cardStep > 0 && !motion.matches
+        && !document.hidden && !hovered && !touching && !keyboardFocus && !dialog?.open;
+      if (!moving && frame) {
+        cancelAnimationFrame(frame);
+        frame = 0;
+      } else if (moving && !frame) {
+        offset = lastPixel = viewport.scrollLeft;
+        previousTime = null;
+        frame = requestAnimationFrame(roll);
+      }
+    }
+
+    function measure() {
+      const [first, second] = list.children;
+      cardStep = second ? second.getBoundingClientRect().left - first.getBoundingClientRect().left : 0;
+      maxOffset = Math.max(0, viewport.scrollWidth - viewport.clientWidth);
+      viewport.tabIndex = maxOffset > 1 && cardStep > 0 ? 0 : -1;
+      for (const { quote, button } of expandableReviews) {
+        button.hidden = quote.scrollHeight <= quote.clientHeight + 1;
+      }
+      offset = lastPixel = viewport.scrollLeft;
+      if (maxOffset >= cardStep) direction = 1;
+      syncMotion();
+    }
+
+    function updateHover(event) {
+      if (event.pointerType !== 'mouse') return;
+      hovered = event.type === 'pointerenter';
+      syncMotion();
+    }
+
+    function updateTouch(event) {
+      touching = Array.from(event.touches).some(touch => viewport.contains(touch.target));
+      syncMotion();
+    }
+
+    for (const event of ['pointerenter', 'pointerleave']) viewport.addEventListener(event, updateHover);
+    for (const event of ['touchstart', 'touchend', 'touchcancel']) viewport.addEventListener(event, updateTouch, { passive: true });
+    viewport.addEventListener('focusin', syncMotion);
+    viewport.addEventListener('focusout', () => queueMicrotask(syncMotion));
+    addEventListener('resize', measure, { passive: true });
+    document.addEventListener('visibilitychange', syncMotion);
+    motion.addEventListener?.('change', measure);
+
+    if (canObserve) {
+      const visibility = new IntersectionObserver(([entry]) => {
+        inView = entry.intersectionRatio >= 0.2;
+        syncMotion();
+      }, { threshold: 0.2 });
+      visibility.observe(viewport);
+    }
+    measure();
+    if (expandableReviews.length) document.fonts?.ready.then(measure);
   }
 
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting) return;
-      observer.disconnect();
-      loadReviews();
-    });
-    observer.observe(slot);
-  } else {
-    loadReviews();
-  }
+  initializeMarquee();
 })();

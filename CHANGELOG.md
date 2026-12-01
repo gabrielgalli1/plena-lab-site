@@ -324,3 +324,13 @@
 ## 30/11/2026 — Avaliações do Google na página inicial
 
 - Seção preparada antes do convite de contato, com consulta à Places API sob demanda e exibição condicionada às avaliações originais do perfil configurado.
+- Bloco visível com acesso ao perfil público da Plena-Lab enquanto a configuração da API está pendente.
+
+## 01/12/2026 — Depoimentos selecionados
+
+- Faixa horizontal automática de borda a borda, com pausa ao passar o cursor sobre os cartões.
+- Sete depoimentos enviados pela Plena-Lab, com nomes e estrelas da avaliação original.
+- Nota e total de avaliações conferidos no Google Maps, com link para o perfil público.
+- Resumo da nota com cinco estrelas e cartões compactos com acesso ao depoimento completo.
+- Retirada dos blocos Por que Plena-Lab e Calibração da página inicial.
+- Atalhos de Catálogo e Revendedores mais compactos, com a capa real do catálogo e botões alinhados.
