@@ -334,3 +334,20 @@
 - Resumo da nota com cinco estrelas e cartões compactos com acesso ao depoimento completo.
 - Retirada dos blocos Por que Plena-Lab e Calibração da página inicial.
 - Atalhos de Catálogo e Revendedores mais compactos, com a capa real do catálogo e botões alinhados.
+- Aumento da altura dos cartões de Catálogo e Revendedores na página inicial.
+- Capa do Catálogo em destaque e indicação dos formatos Excel e PDF no atalho de Revendedores.
+- Movimento contínuo da faixa de depoimentos por transformação, com pausa ao passar o cursor.
+- Painel de contato claro após os depoimentos, com WhatsApp em destaque e atalho para os demais canais.
+- Busca por nome, código ou medida no Portfólio e texto mais direto no atalho para fabricação sob medida.
+- Destaques da abertura com tipografia 1 px maior e peso seminegrito.
+- Pausa das pulsações fora da área visível, entradas mais rápidas nos blocos finais e redução de movimento do béquer aplicada imediatamente.
+
+## 01/12/2026 — Entradas do Portfólio e da Fabricação especial
+
+- Categorias aparecem individualmente conforme entram na área de leitura, com destaque de rolagem e foco por teclado.
+- Abertura lateral da foto da oficina e entrada em sequência das referências de fabricação, com ícones para amostra, desenho técnico e especificações.
+- Pré-carregamento do giro do béquer antes da seção, com desenho restrito à área visível e reaproveitamento das medidas do painel durante a rolagem.
+- Mascote da Plena-Lab deitado na borda superior do rodapé da página inicial, em WebP transparente com carregamento sob demanda.
+- Prévia do mascote com as duas mãos apoiadas na borda do rodapé, centralizado acima do logo.
+- Aplicada a mesma pose aos rodapés de todas as páginas, com entrada suave ao aparecer na tela e versão estática para movimento reduzido.
+- Mascote com telefone na mão, apoiado na borda do cartão de atendimento na página de Contato.

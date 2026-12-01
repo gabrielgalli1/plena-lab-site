@@ -1,7 +1,9 @@
 const header=document.querySelector('[data-header]');
 const menuButton=document.querySelector('.menu-trigger');
 const mobilePanel=document.querySelector('.mobile-panel');
-const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+const reducedMotion = motionPreference.matches;
+const canObserve = 'IntersectionObserver' in window;
 const updateHeader=()=>header?.classList.toggle('is-scrolled',scrollY>12);
 addEventListener('scroll',updateHeader,{passive:true});updateHeader();
 function setMenu(open){if(!menuButton||!mobilePanel)return;menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');mobilePanel.classList.toggle('is-open',open);mobilePanel.setAttribute('aria-hidden',String(!open));mobilePanel.toggleAttribute('inert',!open);document.body.classList.toggle('menu-open',open)}
@@ -10,29 +12,67 @@ mobilePanel?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set
 addEventListener('keydown',event=>{if(event.key==='Escape')setMenu(false)});
 const current=(location.pathname.split('/').pop()||'index.html').toLowerCase();
 document.querySelectorAll('.desktop-nav a,.mobile-panel nav a').forEach(a=>{if((a.getAttribute('href')||'').toLowerCase()===current)a.setAttribute('aria-current','page')});
-if(!reducedMotion&&'IntersectionObserver'in window){const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');revealObserver.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el))}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('is-visible'))}
+if(!reducedMotion&&canObserve){const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');revealObserver.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el))}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('is-visible'))}
+
+const footerMascot = document.querySelector('.footer-mascot img');
+if (footerMascot && canObserve && !reducedMotion) {
+  let mascotInView = false;
+  let decodedMascot;
+  const mascotObserver = new IntersectionObserver(async ([entry], observer) => {
+    mascotInView = entry.intersectionRatio >= 0.3;
+    if (!mascotInView) return;
+
+    decodedMascot ??= footerMascot.decode?.().catch(() => {});
+    await decodedMascot;
+    if (!mascotInView) return;
+
+    observer.disconnect();
+    if (motionPreference.matches) footerMascot.classList.remove('is-mascot-waiting');
+    else footerMascot.classList.replace('is-mascot-waiting', 'is-mascot-entering');
+  }, { threshold: 0.3 });
+  footerMascot.classList.add('is-mascot-waiting');
+  mascotObserver.observe(footerMascot);
+}
+
+const heroFacts = document.querySelector('.hero-facts');
+if (heroFacts && canObserve) {
+  let factsInView = false;
+  const syncHeroPulses = () => heroFacts.classList.toggle('is-pulsing', factsInView && !document.hidden);
+  const observer = new IntersectionObserver(([entry]) => {
+    factsInView = entry.intersectionRatio >= 0.1;
+    syncHeroPulses();
+  }, { threshold: 0.1 });
+  observer.observe(heroFacts);
+  document.addEventListener('visibilitychange', syncHeroPulses);
+}
+
 const story = document.querySelector('[data-beaker-frames]');
 const canvas = story?.querySelector('[data-beaker-canvas]');
-const drawing = !reducedMotion && canvas?.getContext('2d');
-if (drawing && 'IntersectionObserver' in window) {
-  drawing.globalCompositeOperation = 'copy';
+if (canvas && canObserve) {
   const sticky = story.querySelector('.story-sticky');
   const highlights = [...story.querySelectorAll('.story-highlight')];
   const progressMarks = [...story.querySelectorAll('.story-progress span')];
   const atlas = new Image();
-  let nearby = false;
+  let drawing;
+  let atlasFailed = false;
+  let inView = false;
+  let stickyMetrics;
   let columns = 0;
   let frameCount = 0;
   let currentFrame = -1;
   let currentHighlight = -1;
-  let framePending = false;
+  let frameRequest = 0;
 
   function drawBeaker() {
-    framePending = false;
+    frameRequest = 0;
+    if (!inView || motionPreference.matches) return;
+    stickyMetrics ??= {
+      height: sticky.getBoundingClientRect().height,
+      top: parseFloat(getComputedStyle(sticky).top) || 0,
+    };
     const bounds = story.getBoundingClientRect();
-    const pinned = sticky.getBoundingClientRect();
-    const travel = Math.max(1, bounds.height - pinned.height);
-    const progress = Math.max(0, Math.min(1, (pinned.top - bounds.top) / travel));
+    const travel = Math.max(1, bounds.height - stickyMetrics.height);
+    const progress = Math.max(0, Math.min(1, (stickyMetrics.top - bounds.top) / travel));
     const highlight = Math.min(highlights.length - 1, Math.floor(progress * highlights.length));
     if (highlight !== currentHighlight) {
       currentHighlight = highlight;
@@ -46,23 +86,67 @@ if (drawing && 'IntersectionObserver' in window) {
     const x = (frame % columns) * width;
     const y = Math.floor(frame / columns) * height;
     drawing.drawImage(atlas, x, y, width, height, 0, 0, width, height);
+    if (canvas.hidden) {
+      canvas.hidden = false;
+      story.classList.add('is-beaker-ready');
+    }
   }
 
   function requestBeakerFrame() {
-    if (!nearby || !frameCount || framePending) return;
-    framePending = true;
-    requestAnimationFrame(drawBeaker);
+    if (!inView || !frameCount || frameRequest || motionPreference.matches) return;
+    frameRequest = requestAnimationFrame(drawBeaker);
   }
 
-  const observer = new IntersectionObserver(([entry]) => {
-    nearby = entry.isIntersecting;
-    if (nearby && !atlas.hasAttribute('src')) atlas.src = story.dataset.beakerFrames;
+  function invalidateStickyMetrics() {
+    stickyMetrics = undefined;
     requestBeakerFrame();
+  }
+
+  const stickyResize = 'ResizeObserver' in window ? new ResizeObserver(invalidateStickyMetrics) : null;
+  const preloadObserver = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting || motionPreference.matches) return;
+    preloadObserver.disconnect();
+    atlas.src = story.dataset.beakerFrames;
   }, { rootMargin: '320px 0px' });
 
+  const visibilityObserver = new IntersectionObserver(([entry]) => {
+    if (motionPreference.matches || atlasFailed) return;
+    inView = entry.isIntersecting;
+    requestBeakerFrame();
+  });
+
+  function stopBeakerMotion() {
+    preloadObserver.disconnect();
+    visibilityObserver.disconnect();
+    stickyResize?.disconnect();
+    inView = false;
+    stickyMetrics = undefined;
+    if (frameRequest) cancelAnimationFrame(frameRequest);
+    frameRequest = 0;
+    currentFrame = -1;
+    canvas.hidden = true;
+    story.classList.remove('is-beaker-interactive', 'is-beaker-ready');
+  }
+
+  function syncBeakerMotion() {
+    if (motionPreference.matches || atlasFailed) {
+      stopBeakerMotion();
+      return;
+    }
+    if (!drawing) {
+      drawing = canvas.getContext('2d');
+      if (!drawing) return;
+      drawing.globalCompositeOperation = 'copy';
+    }
+    story.classList.add('is-beaker-interactive');
+    if (!atlas.hasAttribute('src')) preloadObserver.observe(story);
+    visibilityObserver.observe(story);
+    stickyResize?.observe(sticky);
+  }
+
   function keepBeakerPoster() {
-    observer.disconnect();
-    story.classList.remove('is-beaker-interactive');
+    atlasFailed = true;
+    stopBeakerMotion();
   }
 
   atlas.decoding = 'async';
@@ -81,20 +165,46 @@ if (drawing && 'IntersectionObserver' in window) {
       return;
     }
     frameCount = columns * rows;
-    drawBeaker();
-    canvas.hidden = false;
-    story.classList.add('is-beaker-ready');
+    requestBeakerFrame();
   };
   atlas.onerror = keepBeakerPoster;
 
-  story.classList.add('is-beaker-interactive');
-  observer.observe(story);
+  motionPreference.addEventListener?.('change', syncBeakerMotion);
+  syncBeakerMotion();
   addEventListener('scroll', requestBeakerFrame, { passive: true });
-  addEventListener('resize', requestBeakerFrame, { passive: true });
+  addEventListener('resize', invalidateStickyMetrics, { passive: true });
+}
+
+const homeEntrances = document.querySelectorAll('[data-home-entrance]');
+if (homeEntrances.length && !reducedMotion && canObserve) {
+  const entranceObserver = new IntersectionObserver(entries => {
+    for (const { target, intersectionRatio } of entries) {
+      if (intersectionRatio < 0.5) continue;
+      entranceObserver.unobserve(target);
+      target.classList.replace('is-entrance-pending', 'is-entering');
+    }
+  }, { rootMargin: '0px 0px -72px 0px', threshold: 0.5 });
+
+  for (const target of homeEntrances) {
+    target.classList.add('is-entrance-pending');
+    entranceObserver.observe(target);
+    target.addEventListener('focusin', () => {
+      entranceObserver.unobserve(target);
+      target.classList.remove('is-entrance-pending', 'is-entering');
+    }, { once: true });
+  }
+
+  motionPreference.addEventListener?.('change', event => {
+    if (!event.matches) return;
+    entranceObserver.disconnect();
+    for (const target of homeEntrances) {
+      target.classList.remove('is-entrance-pending', 'is-entering');
+    }
+  });
 }
 
 const portfolioRows = [...document.querySelectorAll('#portfolio .category-row')];
-if (portfolioRows.length && !reducedMotion && 'IntersectionObserver' in window) {
+if (portfolioRows.length && !reducedMotion && canObserve) {
   let portfolioObserver;
   let activePortfolioRow;
 

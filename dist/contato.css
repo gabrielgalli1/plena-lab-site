@@ -1,4 +1,8 @@
 .contact-opening {
+  --phone-mascot-width: clamp(90px, 8.25vw, 116px);
+  --phone-mascot-height: calc(var(--phone-mascot-width) * 369 / 360);
+  --phone-mascot-grip: calc(var(--phone-mascot-height) * .105);
+  --phone-mascot-rise: calc(var(--phone-mascot-height) - var(--phone-mascot-grip));
   padding: 24px 0 clamp(30px, 4vw, 58px);
 }
 
@@ -26,10 +30,26 @@
   --channel-text: #d1dcf5;
   --channel-accent: var(--cyan);
   --channel-hover: rgba(255, 255, 255, .07);
+  position: relative;
+  scroll-margin-top: calc(104px + var(--phone-mascot-rise));
   border-color: var(--blue);
   background: var(--blue);
   color: var(--white);
 }
+
+html:has(#atendimento-por-telefone:target) { scroll-behavior: auto; }
+
+.contact-phone-mascot {
+  position: absolute;
+  inset-block-start: calc(var(--phone-mascot-grip) - 1px);
+  inset-inline-end: clamp(12px, 2.5vw, 34px);
+  width: var(--phone-mascot-width);
+  transform: translateY(-100%);
+  pointer-events: none;
+}
+
+.contact-phone-mascot img { width: 100%; height: auto; }
+
 .contact-card .kicker { margin-bottom: 14px; color: var(--channel-accent); }
 .contact-card h2 { max-width: 15ch; font-size: clamp(1.75rem, 3vw, 2.625rem); text-wrap: balance; }
 .contact-card-description { max-width: 40ch; margin-top: 12px; color: var(--channel-text); }
@@ -108,6 +128,8 @@
 .contact-map { display: block; width: 100%; height: 100%; min-height: 370px; border: 0; background: var(--soft); }
 
 @media (min-width: 681px) {
+  .contact-opening { padding-top: calc(var(--phone-mascot-rise) - 36px); }
+
   @supports (grid-template-rows: subgrid) {
     .contact-layout { row-gap: 0; }
     .contact-card {
@@ -128,7 +150,10 @@
 }
 
 @media (max-width: 680px) {
-  .contact-layout { grid-template-columns: minmax(0, 1fr); }
+  .contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: calc(var(--phone-mascot-rise) + 14px);
+  }
   .contact-card h2 { max-width: none; text-wrap: pretty; }
   .contact-channel { gap: 8px; padding-inline: 2px; }
   .contact-channel strong { font-size: var(--type-small); }

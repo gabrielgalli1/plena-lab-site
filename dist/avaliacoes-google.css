@@ -41,7 +41,7 @@ html:has(#avaliacoes:target) { scroll-behavior: auto; }
 }
 .google-reviews-profile:hover .google-reviews-profile-link { text-decoration: underline; text-underline-offset: 3px; }
 
-.google-reviews-details { margin-top: 28px; }
+.google-reviews-details { position: relative; margin-top: 28px; }
 .google-reviews-details:not(:has(.google-review-card)) { display: none; }
 .google-reviews-viewport {
   overflow-x: auto;
@@ -52,9 +52,22 @@ html:has(#avaliacoes:target) { scroll-behavior: auto; }
 }
 .google-reviews-viewport::-webkit-scrollbar { display: none; }
 @media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
-  .google-reviews-viewport:not(:focus-within) {
-    --fade-width: clamp(10px, 1.2vw, 20px);
-    mask-image: linear-gradient(90deg, transparent, #000 var(--fade-width), #000 calc(100% - var(--fade-width)), transparent);
+  .google-reviews-details:not(:focus-within)::before,
+  .google-reviews-details:not(:focus-within)::after {
+    content: '';
+    position: absolute;
+    z-index: 2;
+    inset-block: 0;
+    width: clamp(10px, 1.2vw, 20px);
+    pointer-events: none;
+  }
+  .google-reviews-details::before {
+    inset-inline-start: 0;
+    background: linear-gradient(to right, var(--soft), transparent);
+  }
+  .google-reviews-details::after {
+    inset-inline-end: 0;
+    background: linear-gradient(to left, var(--soft), transparent);
   }
 }
 .google-review-list {
