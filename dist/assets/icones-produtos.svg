@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg">
   <symbol id="bequer" viewBox="0 0 48 48"><path d="M11 8h30l-4 6v21a5 5 0 0 1-5 5H16a5 5 0 0 1-5-5V8Zm20 12h6m-4 6h4m-6 6h6"/></symbol>
+  <symbol id="gral" viewBox="0 0 48 48"><path d="m24 25 9-14a4 4 0 0 1 7 4l-7 10M8 25h32v3a12 12 0 0 1-12 12h-8A12 12 0 0 1 8 28v-3Zm3 5h26"/></symbol>
+  <symbol id="desenho-tecnico" viewBox="0 0 48 48"><path d="M9 7h24l6 6v28H9V7Zm24 0v7h6M15 34h19M16 29l13-13v13H16Zm15-9h3m-3 4h3"/></symbol>
   <symbol id="erlenmeyer" viewBox="0 0 48 48"><path d="M18 7h12m-10 0v13L10 35a4 4 0 0 0 3.5 6h21A4 4 0 0 0 38 35L28 20V7M15 29h18m-3 5h5"/></symbol>
   <symbol id="proveta" viewBox="0 0 48 48"><path d="M18 6h13l-3 4v26h-9V6m-5 35 3-5h12l5 5H14Zm10-26h4m-6 6h6m-4 6h4m-6 5h6"/></symbol>
   <symbol id="certificado" viewBox="0 0 48 48"><path d="M12 7h19l5 5v16m-5-21v6h5M12 7v34h16m-11-23h13m-13 6h9m16 10a6 6 0 1 1-12 0 6 6 0 0 1 12 0Zm-9 0 2 2 4-4"/></symbol>

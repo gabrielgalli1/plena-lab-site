@@ -14,4 +14,11 @@ if ($taskPrivateRoot.StartsWith($taskPublicRoot + [IO.Path]::DirectorySeparatorC
 $env:PLENA_LOCAL = '1'
 $env:PLENA_REVENDA_PRIVATE = $taskPrivateRoot
 Write-Host "Site local: http://127.0.0.1:$Port/"
-& $PhpPath -d display_errors=0 -S "127.0.0.1:$Port" -t $taskPublicRoot (Join-Path $PSScriptRoot 'router-local.php')
+$taskPhpOptions = @('-d', 'display_errors=0')
+if ($env:PLENA_GOOGLE_PLACES_API_KEY -and -not ((& $PhpPath -m) -contains 'curl')) {
+    $taskPhpExtensions = Join-Path (Split-Path (Get-Command $PhpPath).Source -Parent) 'ext'
+    if (Test-Path -LiteralPath (Join-Path $taskPhpExtensions 'php_curl.dll')) {
+        $taskPhpOptions += @('-d', "extension_dir=$taskPhpExtensions", '-d', 'extension=curl')
+    }
+}
+& $PhpPath @taskPhpOptions -S "127.0.0.1:$Port" -t $taskPublicRoot (Join-Path $PSScriptRoot 'router-local.php')

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "certificados-certificacao-de-balao-volumetrico",
+    "type": "certificados",
+    "category": "CERTIFICADOS",
+    "name": "Certificação de balão volumétrico",
+    "subtitle": "Certificados",
+    "description": "Serviço de certificação para balões volumétricos. Consulte nossa equipe para definir a faixa de volume e a documentação necessária para sua rotina.",
+    "sourceName": "Certificação de balão volumétrico",
+    "aliases": [
+      "Certificados"
+    ],
+    "features": [
+      [
+        "Serviço",
+        "Certificação sob consulta"
+      ]
+    ],
+    "variants": [
+      {
+        "capacityMl": 1,
+        "capacity": "BALÃO VOLUMETRICO 1ML A 500ML",
+        "reference": "Referência sob consulta"
+      },
+      {
+        "capacityMl": 2,
+        "capacity": "BALÃO VOLUMETRICO 1000ML A 2000ML",
+        "reference": "Referência sob consulta"
+      }
+    ],
+    "range": "2 opções disponíveis",
+    "availabilityLabel": "Faixas atendidas",
+    "availabilitySummary": "BALÃO VOLUMETRICO 1ML A 500ML; BALÃO VOLUMETRICO 1000ML A 2000ML."
+  },
+  {
+    "id": "certificados-certificacao-de-frasco-b-o-d",
+    "type": "certificados",
+    "category": "CERTIFICADOS",
+    "name": "Certificação de frasco b.o.d.",
+    "subtitle": "Certificados",
+    "description": "Serviço de certificação para frascos B.O.D. Consulte nossa equipe sobre as opções de certificação e a documentação aplicável ao seu processo.",
+    "sourceName": "Certificação de frasco b.o.d.",
+    "aliases": [
+      "Certificados"
+    ],
+    "features": [
+      [
+        "Serviço",
+        "Certificação sob consulta"
+      ]
+    ],
+    "variants": [
+      {
+        "capacityMl": 1,
+        "capacity": "FRASCO B.O.D",
+        "reference": "Referência sob consulta"
+      }
+    ],
+    "range": "FRASCO B.O.D",
+    "availabilityLabel": "Faixas atendidas",
+    "availabilitySummary": "FRASCO B.O.D."
+  },
+  {
+    "id": "certificados-certificacao-de-bequer-graduado",
+    "type": "certificados",
+    "category": "CERTIFICADOS",
+    "name": "Certificação de béquer graduado",
+    "subtitle": "Certificados",
+    "description": "Serviço de certificação para béqueres graduados. Nossa equipe orienta sobre a faixa de capacidade e as condições para solicitação do serviço.",
+    "sourceName": "Certificação de béquer graduado",
+    "aliases": [
+      "Certificados"
+    ],
+    "features": [
+      [
+        "Serviço",
+        "Certificação sob consulta"
+      ]
+    ],
+    "variants": [
+      {
+        "capacityMl": 1,
+        "capacity": "BECKER GRADUADO BAIXA /ALTA 1 ML ATÉ 1000ML",
+        "reference": "Referência sob consulta"
+      },
+      {
+        "capacityMl": 2,
+        "capacity": "BECKER GRADUADO 2000 ML  ATE 3000ML",
+        "reference": "Referência sob consulta"
+      },
+      {
+        "capacityMl": 3,
+        "capacity": "BECKER GRADUADO 4000 ML  ATE 5000ML",
+        "reference": "Referência sob consulta"
+      }
+    ],
+    "range": "3 opções disponíveis",
+    "availabilityLabel": "Faixas atendidas",
+    "availabilitySummary": "BECKER GRADUADO BAIXA /ALTA 1 ML ATÉ 1000ML; BECKER GRADUADO 2000 ML  ATE 3000ML; BECKER GRADUADO 4000 ML  ATE 5000ML."
+  }
+]

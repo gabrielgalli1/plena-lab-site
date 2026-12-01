@@ -1,0 +1,183 @@
+[
+  {
+    "id": "escovas-escova-para-limpeza-de-vidrarias",
+    "type": "escovas",
+    "category": "Escovas",
+    "name": "Escova para limpeza de vidrarias",
+    "subtitle": "Escovas",
+    "description": "Escova para limpar tubos, frascos e outras vidrarias, disponível com cerdas de pelo ou de nylon e haste de arame galvanizado. Confira o diâmetro e o comprimento do cabo para escolher a variação adequada à abertura e à profundidade da peça.",
+    "sourceName": "Escovas para limpeza de vidrarias",
+    "aliases": [
+      "Escovas com cerdas de pelo",
+      "Escovas com cerdas de nylon",
+      "Escovas de haste longa",
+      "Cabo longo"
+    ],
+    "previousIds": [
+      "escovas-escovas-diametros-de-8-a-20-mm",
+      "escovas-escova-pl180",
+      "escovas-escova-pl200",
+      "escovas-escova-pl201",
+      "escovas-escovas-diametros-de-25-a-80-mm",
+      "escovas-escovas-de-cabo-longo"
+    ],
+    "features": [
+      [
+        "Cerdas",
+        "Pelo e nylon"
+      ],
+      [
+        "Haste",
+        "Arame galvanizado"
+      ]
+    ],
+    "variants": [
+      {
+        "reference": "PL180",
+        "capacity": "Ø 8 mm",
+        "detail": "Escova 40 mm · Cabo 130 mm · Total 195 mm"
+      },
+      {
+        "reference": "PL200",
+        "capacity": "Ø 10 mm",
+        "detail": "Escova 80 mm · Cabo 170 mm · Total 250 mm"
+      },
+      {
+        "reference": "PL201",
+        "capacity": "Ø 10 mm",
+        "detail": "Escova 85 mm · Cabo 125 mm · Total 235 mm"
+      },
+      {
+        "reference": "PL205",
+        "capacity": "Ø 12 mm",
+        "detail": "Escova 40 mm · Cabo 130 mm · Total 195 mm"
+      },
+      {
+        "reference": "PL210",
+        "capacity": "Ø 15 mm",
+        "detail": "Escova 120 mm · Cabo 200 mm · Total 320 mm"
+      },
+      {
+        "reference": "PL211",
+        "capacity": "Ø 15 mm",
+        "detail": "Escova 85 mm · Cabo 145 mm · Total 255 mm"
+      },
+      {
+        "reference": "PL212",
+        "capacity": "Ø 15 mm",
+        "detail": "Escova 120 mm · Cabo 255 mm · Total 400 mm"
+      },
+      {
+        "reference": "PL220",
+        "capacity": "Ø 20 mm",
+        "detail": "Escova 90 mm · Cabo 135 mm · Total 225 mm"
+      },
+      {
+        "reference": "PL230",
+        "capacity": "Ø 20 mm",
+        "detail": "Escova 85 mm · Cabo 145 mm · Total 255 mm"
+      },
+      {
+        "reference": "PL235",
+        "capacity": "Ø 25 mm",
+        "detail": "Escova 85 mm · Cabo 145 mm · Total 255 mm"
+      },
+      {
+        "reference": "PL236",
+        "capacity": "Ø 25 mm",
+        "detail": "Escova 125 mm · Cabo 150 mm · Total 300 mm"
+      },
+      {
+        "reference": "PL240",
+        "capacity": "Ø 30 mm",
+        "detail": "Escova 110 mm · Cabo 190 mm · Total 300 mm"
+      },
+      {
+        "reference": "PL250",
+        "capacity": "Ø 30 mm",
+        "detail": "Escova 110 mm · Cabo 175 mm · Total 310 mm"
+      },
+      {
+        "reference": "PL260",
+        "capacity": "Ø 35 mm",
+        "detail": "Escova 70 mm · Cabo 185 mm · Total 280 mm"
+      },
+      {
+        "reference": "PL261",
+        "capacity": "Ø 35 mm",
+        "detail": "Escova 130 mm · Cabo 230 mm · Total 385 mm"
+      },
+      {
+        "reference": "PL280",
+        "capacity": "Ø 27/40 mm",
+        "detail": "Escova 110 mm · Cabo 260 mm · Total 400 mm"
+      },
+      {
+        "reference": "PL290",
+        "capacity": "Ø 40 mm",
+        "detail": "Escova 110 mm · Cabo 260 mm · Total 400 mm"
+      },
+      {
+        "reference": "PL291",
+        "capacity": "Ø 40 mm",
+        "detail": "Escova 110 mm · Cabo 330 mm · Total 470 mm"
+      },
+      {
+        "reference": "PL300",
+        "capacity": "Ø 50 mm",
+        "detail": "Escova 110 mm · Cabo 260 mm · Total 400 mm"
+      },
+      {
+        "reference": "PL310",
+        "capacity": "Ø 60 mm",
+        "detail": "Escova 120 mm · Cabo 250 mm · Total 410 mm"
+      },
+      {
+        "reference": "PL320",
+        "capacity": "Ø 40/80 mm",
+        "detail": "Escova 210 mm · Cabo 300 mm · Total 550 mm"
+      },
+      {
+        "reference": "PL330",
+        "capacity": "Ø 80/40 mm",
+        "detail": "Escova 210 mm · Cabo 300 mm · Total 550 mm"
+      },
+      {
+        "reference": "PL340",
+        "capacity": "Ø 80 mm",
+        "detail": "Escova 210 mm · Cabo 300 mm · Total 550 mm"
+      },
+      {
+        "reference": "PL400",
+        "capacity": "Ø 10 mm",
+        "detail": "Escova 120 mm · Cabo 455 mm · Total 600 mm"
+      },
+      {
+        "reference": "PL405",
+        "capacity": "Ø 15 mm",
+        "detail": "Escova 120 mm · Cabo 695 mm · Total 840 mm"
+      },
+      {
+        "reference": "PL410",
+        "capacity": "Ø 20 mm",
+        "detail": "Escova 120 mm · Cabo 695 mm · Total 840 mm"
+      },
+      {
+        "reference": "PL415",
+        "capacity": "Ø 22 mm",
+        "detail": "Escova 140 mm · Cabo 760 mm · Total 900 mm"
+      }
+    ],
+    "range": "Ø 8 a 80 mm",
+    "optionCount": "27 variações",
+    "availabilityLabel": "Medidas e referências",
+    "availabilitySummary": "Ø 8 a 80 mm",
+    "variantNote": "Consulte a equipe sobre disponibilidade, outros tipos de cerdas ou medidas especiais.",
+    "storeUrl": "https://www.lojaplenalab.com.br/escova-limpeza/",
+    "storeLabel": "Ver escovas na loja virtual",
+    "image": "assets/escovas/escovas-para-limpeza-de-vidrarias.webp",
+    "imageAlt": "Escovas para limpeza de vidrarias em diferentes tamanhos",
+    "imageSource": "https://www.lojaplenalab.com.br/escova-limpeza/",
+    "imageCaption": "Foto de referência da linha de escovas."
+  }
+]

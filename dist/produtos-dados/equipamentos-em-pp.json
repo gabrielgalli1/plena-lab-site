@@ -1,0 +1,676 @@
+[
+  {
+    "id": "equipamentos-em-pp-deionizador-de-agua-50-litros-hora",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Deionizador de água de 50 L/h",
+    "subtitle": "Equipamentos em PP",
+    "description": "Equipamento de polipropileno com resinas de troca iônica para deionização da água. Possui visor de nível e torneira. Escolha o modelo pela capacidade do reservatório.",
+    "sourceName": "Deionizador de água de 50 L/h",
+    "aliases": [
+      "Deionizador de água 50 litros/hora"
+    ],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ],
+      [
+        "Produção nominal",
+        "50 L/h"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 L", "reference": "DEIO50-CAP10L" },
+      { "capacity": "20 L", "reference": "DEIO50-CAP20L" },
+      { "capacity": "30 L", "reference": "DEIO50-CAP30L" }
+    ],
+    "range": "Reservatório de 10 L a 30 L",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Capacidades do reservatório e referências",
+    "availabilitySummary": "Reservatório de 10 L a 30 L",
+    "image": "assets/equipamentos-pp/deionizador-de-agua.webp",
+    "imageAlt": "Deionizador de água com visor de nível e torneira",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 1",
+    "imageCaption": "Foto de referência da linha de deionizadores.",
+    "variantNote": "Confirme a inclusão do condutivímetro com a equipe ao escolher o modelo."
+  },
+  {
+    "id": "equipamentos-em-pp-deionizador-de-agua-100-litros-hora",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Deionizador de água de 100 L/h",
+    "subtitle": "Equipamentos em PP",
+    "description": "Equipamento de polipropileno com resinas de troca iônica para deionização da água. Possui visor de nível e torneira. Escolha o modelo pela capacidade do reservatório.",
+    "sourceName": "Deionizador de água de 100 L/h",
+    "aliases": [
+      "Deionizador de água 100 litros/hora"
+    ],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ],
+      [
+        "Produção nominal",
+        "100 L/h"
+      ]
+    ],
+    "variants": [
+      { "capacity": "20 L", "reference": "DEIO100-CAP20L" },
+      { "capacity": "30 L", "reference": "DEIO100-CAP30L" }
+    ],
+    "range": "Reservatório de 20 L a 30 L",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidades do reservatório e referências",
+    "availabilitySummary": "Reservatório de 20 L a 30 L",
+    "image": "assets/equipamentos-pp/deionizador-de-agua.webp",
+    "imageAlt": "Deionizador de água com visor de nível e torneira",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 1",
+    "imageCaption": "Foto de referência da linha de deionizadores.",
+    "variantNote": "Confirme a inclusão do condutivímetro com a equipe ao escolher o modelo."
+  },
+  {
+    "id": "equipamentos-em-pp-barriletes-em-polipropileno",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Barrilete em polipropileno",
+    "subtitle": "Equipamentos em PP",
+    "description": "Reservatório com visor de nível, régua de volume e torneira para armazenar e dispensar água e líquidos inertes à temperatura ambiente.",
+    "sourceName": "Barrilete em polipropileno",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ],
+      [
+        "Visor de nível",
+        "PVC"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 L", "reference": "BAR5L" },
+      { "capacity": "10 L", "reference": "BAR10L" },
+      { "capacity": "20 L", "reference": "BAR20L", "detail": "Alt. 52 cm · Ø 23,5 cm" },
+      { "capacity": "30 L", "reference": "BAR30L", "detail": "Alt. 52 cm · Ø 31 cm" },
+      { "capacity": "50 L", "reference": "BAR50L", "detail": "Alt. 66 cm · Ø 31 cm" }
+    ],
+    "range": "5 L a 50 L",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Capacidades, dimensões e referências",
+    "availabilitySummary": "5 L a 50 L",
+    "image": "assets/material-poli/barrilete-em-pp.webp",
+    "imageAlt": "Barrilete com visor de nível e torneira",
+    "imageSource": "Material Poli 2.0.pdf, p. 2",
+    "imageCaption": "Foto de referência da linha de barriletes.",
+    "variantNote": "Para as versões de 5 L e 10 L, confirme as dimensões com nossa equipe."
+  },
+  {
+    "id": "equipamentos-em-pp-bombona-de-pead-com-torneira",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Bombona de PEAD com torneira",
+    "subtitle": "Equipamentos em PP",
+    "description": "Bombona plástica para armazenamento de líquidos, com régua de nível, tampa removível e torneira. A linha oferece cinco capacidades.",
+    "sourceName": "Bombona de PEAD com torneira",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Polietileno de alta densidade (PEAD)"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 L", "reference": "BOMB5L", "detail": "13 × 18 × 29 cm" },
+      { "capacity": "10 L", "reference": "BOMB10L", "detail": "19 × 29 × 29 cm" },
+      { "capacity": "20 L", "reference": "BOMB20L", "detail": "23 × 36 × 36 cm" },
+      { "capacity": "40 L", "reference": "BOMB40L", "detail": "26 × 48 × 46 cm" },
+      { "capacity": "50 L", "reference": "BOMB50L", "detail": "29 × 47 × 47 cm" }
+    ],
+    "range": "5 L a 50 L",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Capacidades, dimensões e referências",
+    "availabilitySummary": "5 L a 50 L",
+    "image": "assets/equipamentos-pp/bombona-de-pead-com-torneira.webp",
+    "imageAlt": "Bombona de PEAD com torneira",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 2",
+    "imageCaption": "Foto de referência da linha de bombonas.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura."
+  },
+  {
+    "id": "equipamentos-em-pp-capela-de-exaustao-de-gases-em-pp",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Capela de exaustão de gases em PP",
+    "subtitle": "Equipamentos em PP",
+    "description": "Capela de bancada para exaustão de gases em laboratório, com exaustor centrífugo e rotor em polipropileno.",
+    "sourceName": "Capela de exaustão de gases em PP",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ],
+      [
+        "Tensão",
+        "110 V ou 220 V, conforme a versão"
+      ],
+      [
+        "Vazão nominal",
+        "200 m³/h"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Modelo 45", "reference": "CAP45PP", "detail": "45 × 45 × 62 cm" }
+    ],
+    "range": "45 × 45 × 62 cm",
+    "optionCount": "",
+    "availabilityLabel": "Dimensões e referência",
+    "availabilitySummary": "45 × 45 × 62 cm",
+    "image": "assets/equipamentos-pp/capela-de-exaustao-de-gases-em-pp.webp",
+    "imageAlt": "Capela de exaustão de gases em PP",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 2",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura."
+  },
+  {
+    "id": "equipamentos-em-pp-capela-de-exaustao-em-fibra-de-vidro",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Capela de exaustão em fibra de vidro",
+    "subtitle": "Equipamentos em PP",
+    "description": "Capela de exaustão de gases com porta de vidro temperado e iluminação LED. A linha reúne cinco modelos.",
+    "sourceName": "Capela de exaustão em fibra de vidro",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Fibra de vidro"
+      ],
+      [
+        "Tensão",
+        "110 V ou 220 V, conforme a versão"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Modelo 50", "reference": "CAP50FB", "detail": "50 × 38 × 53 cm" },
+      { "capacity": "Modelo 60", "reference": "CAP60FB", "detail": "60 × 50 × 65 cm" },
+      { "capacity": "Modelo 80", "reference": "CAP80FB", "detail": "82 × 64 × 85 cm" },
+      { "capacity": "Modelo 112", "reference": "CAP112FB", "detail": "112 × 64 × 115 cm" },
+      { "capacity": "Modelo 150", "reference": "CAP150FB", "detail": "150 × 65 × 135 cm" }
+    ],
+    "range": "Modelos 50 a 150",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Modelos, dimensões e referências",
+    "availabilitySummary": "Modelos 50 a 150",
+    "image": "assets/equipamentos-pp/capela-de-exaustao-em-fibra-de-vidro.webp",
+    "imageAlt": "Capela de exaustão em fibra de vidro",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 3",
+    "imageCaption": "Foto de referência da linha.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura. Consulte nossa equipe sobre a compatibilidade com os reagentes utilizados."
+  },
+  {
+    "id": "equipamentos-em-pp-capela-de-exaustao-em-fibra-de-vidro-bipartida",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Capela de exaustão em fibra de vidro com porta bipartida",
+    "subtitle": "Equipamentos em PP",
+    "description": "Capela de exaustão de gases com porta bipartida de vidro temperado e iluminação LED.",
+    "sourceName": "Capela de exaustão em fibra de vidro com porta bipartida",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Fibra de vidro"
+      ],
+      [
+        "Tensão",
+        "110 V ou 220 V, conforme a versão"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Modelo 60", "reference": "CAP60FB-BI", "detail": "60 × 50 × 65 cm" },
+      { "capacity": "Modelo 80", "reference": "CAP80FB-BI", "detail": "82 × 64 × 85 cm" },
+      { "capacity": "Modelo 112", "reference": "CAP112FB-BI", "detail": "112 × 64 × 115 cm" }
+    ],
+    "range": "Modelos 60, 80 e 112",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Modelos, dimensões e referências",
+    "availabilitySummary": "Modelos 60, 80 e 112",
+    "image": "assets/equipamentos-pp/capela-de-exaustao-em-fibra-de-vidro-bipartida.webp",
+    "imageAlt": "Capela de exaustão em fibra de vidro com porta bipartida",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 4",
+    "imageCaption": "Foto de referência da linha.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura. Consulte nossa equipe sobre a compatibilidade com os reagentes utilizados."
+  },
+  {
+    "id": "equipamentos-em-pp-capela-de-exaustao-em-mdf",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Capela de exaustão de gases em MDF",
+    "subtitle": "Equipamentos em PP",
+    "description": "Capela de exaustão de gases com visor de vidro e iluminação de bancada. A lista reúne doze modelos para diferentes espaços de instalação.",
+    "sourceName": "Capela de exaustão de gases em MDF",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "MDF"
+      ],
+      [
+        "Tensão",
+        "110 V ou 220 V, conforme a versão"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Modelo 50", "reference": "CAP50MDF", "detail": "50 × 37 × 51 cm" },
+      { "capacity": "Modelo 60", "reference": "CAP60MDF", "detail": "60 × 50 × 65 cm" },
+      { "capacity": "Modelo 70", "reference": "CAP70MDF", "detail": "70 × 64 × 80 cm" },
+      { "capacity": "Modelo 80", "reference": "CAP80MDF", "detail": "80 × 64 × 84 cm" },
+      { "capacity": "Modelo 90", "reference": "CAP90MDF", "detail": "90 × 70 × 100 cm" },
+      { "capacity": "Modelo 100", "reference": "CAP100MDF", "detail": "100 × 70 × 100 cm" },
+      { "capacity": "Modelo 110", "reference": "CAP110MDF", "detail": "110 × 70 × 100 cm" },
+      { "capacity": "Modelo 120", "reference": "CAP120MDF", "detail": "120 × 70 × 100 cm" },
+      { "capacity": "Modelo 130", "reference": "CAP130MDF", "detail": "130 × 70 × 130 cm" },
+      { "capacity": "Modelo 140", "reference": "CAP140MDF", "detail": "140 × 70 × 130 cm" },
+      { "capacity": "Modelo 150", "reference": "CAP150MDF", "detail": "150 × 70 × 130 cm" },
+      { "capacity": "Modelo 160", "reference": "CAP160MDF", "detail": "160 × 70 × 130 cm" }
+    ],
+    "range": "Modelos 50 a 160",
+    "optionCount": "12 opções",
+    "availabilityLabel": "Modelos, dimensões e referências",
+    "availabilitySummary": "Modelos 50 a 160",
+    "image": "assets/equipamentos-pp/capela-de-exaustao-em-mdf.webp",
+    "imageAlt": "Capela de exaustão de gases em MDF",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 7",
+    "imageCaption": "Foto de referência da linha.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura. Consulte nossa equipe sobre a compatibilidade com os reagentes utilizados."
+  },
+  {
+    "id": "equipamentos-em-pp-capela-para-microbiologia",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Capela para microbiologia",
+    "subtitle": "Equipamentos em PP",
+    "description": "Capela para microbiologia do tipo fluxo laminar, com estrutura em MDF e área interna revestida em aço inox.",
+    "sourceName": "Capela para microbiologia",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "MDF e aço inox"
+      ],
+      [
+        "Tensão",
+        "110 V ou 220 V, conforme a versão"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Modelo 60", "reference": "CAP60MICRO", "detail": "60 × 50 × 62 cm" },
+      { "capacity": "Modelo 80", "reference": "CAP80MICRO", "detail": "80 × 50 × 72 cm" }
+    ],
+    "range": "Modelos 60 e 80",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Modelos, dimensões e referências",
+    "availabilitySummary": "Modelos 60 e 80",
+    "image": "assets/equipamentos-pp/capela-para-microbiologia.webp",
+    "imageAlt": "Capela para microbiologia",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 9",
+    "imageCaption": "Foto de referência da linha.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura. Informe a configuração da porta ao consultar a referência."
+  },
+  {
+    "id": "equipamentos-em-pp-capela-para-microbiologia-com-porta-vertical",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Capela para microbiologia com porta vertical",
+    "subtitle": "Equipamentos em PP",
+    "description": "Capela de fluxo laminar com porta de abertura vertical, estrutura em MDF e área interna revestida em aço inox.",
+    "sourceName": "Capela para microbiologia com porta vertical",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "MDF e aço inox"
+      ],
+      [
+        "Tensão",
+        "110 V ou 220 V, conforme a versão"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Modelo 60", "reference": "CAP60MICRO", "detail": "60 × 50 × 72 cm" },
+      { "capacity": "Modelo 80", "reference": "CAP80MICRO", "detail": "80 × 50 × 72 cm" }
+    ],
+    "range": "Modelos 60 e 80",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Modelos, dimensões e referências",
+    "availabilitySummary": "Modelos 60 e 80",
+    "image": "assets/equipamentos-pp/capela-para-microbiologia-com-porta-vertical.webp",
+    "imageAlt": "Capela para microbiologia com porta vertical",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 10",
+    "imageCaption": "Foto de referência da linha.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura. Informe a configuração da porta ao consultar a referência."
+  },
+  {
+    "id": "equipamentos-em-pp-capela-de-fluxo-laminar-vertical",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Capela de fluxo laminar vertical",
+    "subtitle": "Equipamentos em PP",
+    "description": "Capela com fluxo de ar vertical, estrutura em MDF e área de trabalho revestida em aço inox. Confira as dimensões externas de cada modelo.",
+    "sourceName": "Capela de fluxo laminar vertical",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "MDF e aço inox"
+      ],
+      [
+        "Tensão",
+        "110 V ou 220 V, conforme a versão"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Modelo 50", "reference": "CAPFLUXO50", "detail": "50 × 37 × 51 cm" },
+      { "capacity": "Modelo 60", "reference": "CAPFLUXO60", "detail": "62 × 50 × 70 cm" },
+      { "capacity": "Modelo 80", "reference": "CAPFLUXO80", "detail": "82 × 60 × 90 cm" },
+      { "capacity": "Modelo 100", "reference": "CAPFLUXO100", "detail": "102 × 60 × 90 cm" },
+      { "capacity": "Modelo 120", "reference": "CAPFLUXO120", "detail": "122 × 60 × 90 cm" }
+    ],
+    "range": "Modelos 50 a 120",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Modelos, dimensões e referências",
+    "availabilitySummary": "Modelos 50 a 120",
+    "image": "assets/equipamentos-pp/capela-de-fluxo-laminar-vertical.webp",
+    "imageAlt": "Capela de fluxo laminar vertical",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 12",
+    "imageCaption": "Foto de referência da linha.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura."
+  },
+  {
+    "id": "equipamentos-em-pp-capela-de-fluxo-laminar-horizontal",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Capela de fluxo laminar horizontal",
+    "subtitle": "Equipamentos em PP",
+    "description": "Capela com fluxo de ar horizontal, estrutura em MDF e área de trabalho revestida em aço inox. Confira as dimensões externas de cada modelo.",
+    "sourceName": "Capela de fluxo laminar horizontal",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "MDF e aço inox"
+      ],
+      [
+        "Tensão",
+        "110 V ou 220 V, conforme a versão"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Modelo 60", "reference": "CAPFLUXO60H", "detail": "62 × 65 × 70 cm" },
+      { "capacity": "Modelo 80", "reference": "CAPFLUXO80H", "detail": "82 × 75 × 100 cm" },
+      { "capacity": "Modelo 100", "reference": "CAPFLUXO100H", "detail": "102 × 75 × 100 cm" },
+      { "capacity": "Modelo 120", "reference": "CAPFLUXO120H", "detail": "122 × 75 × 100 cm" }
+    ],
+    "range": "Modelos 60 a 120",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Modelos, dimensões e referências",
+    "availabilitySummary": "Modelos 60 a 120",
+    "image": "assets/equipamentos-pp/capela-de-fluxo-laminar-horizontal.webp",
+    "imageAlt": "Capela de fluxo laminar horizontal",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 14",
+    "imageCaption": "Foto de referência da linha.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura."
+  },
+  {
+    "id": "equipamentos-em-pp-cabine-de-seguranca-biologica-classe-ii-a1",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Cabine de segurança biológica classe II A1",
+    "subtitle": "Equipamentos em PP",
+    "description": "Cabine de segurança biológica classe II, tipo A1, com estrutura em MDF. Confira as dimensões de cada versão e consulte a equipe sobre a configuração.",
+    "sourceName": "Cabine de segurança biológica classe II A1",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "MDF"
+      ],
+      [
+        "Tensão",
+        "110 V ou 220 V, conforme a versão"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Modelo 60", "reference": "CAB60SEG-BIO-A1", "detail": "62 × 70 × 180 cm" },
+      { "capacity": "Modelo 80", "reference": "CAB80SEG-BIO-A1", "detail": "82 × 70 × 180 cm" },
+      { "capacity": "Modelo 100", "reference": "CAB100SEG-BIO-A1", "detail": "102 × 70 × 180 cm" }
+    ],
+    "range": "Modelos 60, 80 e 100",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Modelos, dimensões e referências",
+    "availabilitySummary": "Modelos 60, 80 e 100",
+    "image": "assets/equipamentos-pp/cabine-de-seguranca-biologica-classe-ii-a1.webp",
+    "imageAlt": "Cabine de segurança biológica classe II A1",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 16",
+    "imageCaption": "Foto de referência da linha.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura."
+  },
+  {
+    "id": "equipamentos-em-pp-cabine-de-seguranca-biologica-classe-ii-a2",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Cabine de segurança biológica classe II A2",
+    "subtitle": "Equipamentos em PP",
+    "description": "Cabine de segurança biológica classe II, tipo A2, com estrutura em MDF. Confira as dimensões de cada versão e consulte a equipe sobre a configuração.",
+    "sourceName": "Cabine de segurança biológica classe II A2",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "MDF"
+      ],
+      [
+        "Tensão",
+        "110 V ou 220 V, conforme a versão"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Modelo 60", "reference": "CAB60SEG-BIO-A2", "detail": "62 × 70 × 180 cm" },
+      { "capacity": "Modelo 80", "reference": "CAB80SEG-BIO-A2", "detail": "82 × 70 × 180 cm" },
+      { "capacity": "Modelo 100", "reference": "CAB100SEG-BIO-A2", "detail": "102 × 70 × 180 cm" }
+    ],
+    "range": "Modelos 60, 80 e 100",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Modelos, dimensões e referências",
+    "availabilitySummary": "Modelos 60, 80 e 100",
+    "image": "assets/equipamentos-pp/cabine-de-seguranca-biologica-classe-ii-a2.webp",
+    "imageAlt": "Cabine de segurança biológica classe II A2",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 18",
+    "imageCaption": "Foto de referência da linha.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura."
+  },
+  {
+    "id": "equipamentos-em-pp-cabine-de-seguranca-biologica-classe-ii-b2",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Cabine de segurança biológica classe II B2",
+    "subtitle": "Equipamentos em PP",
+    "description": "Cabine de segurança biológica classe II, tipo B2, com estrutura em MDF. Confira as dimensões de cada versão e consulte a equipe sobre a configuração.",
+    "sourceName": "Cabine de segurança biológica classe II B2",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "MDF"
+      ],
+      [
+        "Tensão",
+        "110 V ou 220 V, conforme a versão"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Modelo 80", "reference": "CAB80SEG-BIO-B2", "detail": "82 × 70 × 180 cm" },
+      { "capacity": "Modelo 100", "reference": "CAB100SEG-BIO-B2", "detail": "102 × 70 × 180 cm" }
+    ],
+    "range": "Modelos 80 e 100",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Modelos, dimensões e referências",
+    "availabilitySummary": "Modelos 80 e 100",
+    "image": "assets/equipamentos-pp/cabine-de-seguranca-biologica-classe-ii-b2.webp",
+    "imageAlt": "Cabine de segurança biológica classe II B2",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 20",
+    "imageCaption": "Foto de referência da linha.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura."
+  },
+  {
+    "id": "equipamentos-em-pp-camara-asseptica-em-mdf",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Câmara asséptica em MDF",
+    "subtitle": "Equipamentos em PP",
+    "description": "Câmara de bancada com área interna em PVC, visores transparentes e abertura lateral. Disponível em dois modelos.",
+    "sourceName": "Câmara asséptica em MDF",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "MDF com revestimento interno em PVC"
+      ],
+      [
+        "Tensão",
+        "110 V ou 220 V, conforme a versão"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Modelo 60", "reference": "CAM60ASS", "detail": "60 × 50 × 50 cm" },
+      { "capacity": "Modelo 80", "reference": "CAM80ASS", "detail": "80 × 50 × 70 cm" }
+    ],
+    "range": "Modelos 60 e 80",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Modelos, dimensões e referências",
+    "availabilitySummary": "Modelos 60 e 80",
+    "image": "assets/equipamentos-pp/camara-asseptica-em-mdf.webp",
+    "imageAlt": "Câmara asséptica em MDF",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 21",
+    "imageCaption": "Foto de referência da linha.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura."
+  },
+  {
+    "id": "equipamentos-em-pp-cabine-de-exaustao-de-pos-em-mdf",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Cabine de exaustão de pós em MDF",
+    "subtitle": "Equipamentos em PP",
+    "description": "Cabine de bancada com exaustão para retenção de partículas, visor superior e iluminação LED. Confira as dimensões e a tensão da versão desejada.",
+    "sourceName": "Cabine de exaustão de pós em MDF",
+    "aliases": [
+      "Cabine de exaustão de pó"
+    ],
+    "features": [
+      [
+        "Material",
+        "MDF"
+      ],
+      [
+        "Tensão",
+        "110 V ou 220 V, conforme a versão"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Modelo 40", "reference": "CAB40MDF", "detail": "70 × 40 × 40 cm" },
+      { "capacity": "Modelo 50", "reference": "CAB50MDF", "detail": "70 × 50 × 40 cm" },
+      { "capacity": "Modelo 100", "reference": "CAB100MDF", "detail": "100 × 50 × 40 cm" }
+    ],
+    "range": "Modelos 40, 50 e 100",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Modelos, dimensões e referências",
+    "availabilitySummary": "Modelos 40, 50 e 100",
+    "image": "assets/equipamentos-pp/cabine-de-exaustao-de-pos-em-mdf.webp",
+    "imageAlt": "Cabine de exaustão de pós em MDF",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 22",
+    "imageCaption": "Foto de referência da linha.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura."
+  },
+  {
+    "id": "equipamentos-em-pp-nucleo-antivibratorio",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Núcleo antivibratório",
+    "subtitle": "Equipamentos em PP",
+    "description": "Base para balanças de precisão e outros equipamentos sensíveis a vibrações, com amortecimento regulável e indicador de nível.",
+    "sourceName": "Núcleo antivibratório",
+    "aliases": [],
+    "features": [],
+    "variants": [
+      { "capacity": "Cinza", "reference": "NUC35CINZA", "detail": "35 × 45 × 7,5 cm" },
+      { "capacity": "Preto", "reference": "NUC35PRETO", "detail": "35 × 45 × 7,5 cm" }
+    ],
+    "range": "Cinza e preto · 35 × 45 × 7,5 cm",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Cores, dimensões e referências",
+    "availabilitySummary": "Cinza e preto · 35 × 45 × 7,5 cm",
+    "image": "assets/equipamentos-pp/nucleo-antivibratorio.webp",
+    "imageAlt": "Núcleo antivibratório cinza",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 23",
+    "imageCaption": "Foto de referência do modelo cinza.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura."
+  },
+  {
+    "id": "equipamentos-em-pp-dessecador-em-acrilico",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Dessecador em acrílico",
+    "subtitle": "Equipamentos em PP",
+    "description": "Dessecador para secagem e armazenamento de amostras, com prateleiras removíveis, vedação de silicone e vacuômetro.",
+    "sourceName": "Dessecador em acrílico",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Acrílico"
+      ]
+    ],
+    "variants": [
+      { "capacity": "18 L", "reference": "DESS30ACR", "detail": "Ext. 30 × 30 × 30 cm · Int. 27 × 27 × 27 cm" },
+      { "capacity": "65 L", "reference": "DES36ACR", "detail": "Ext. 36 × 47 × 60 cm · Int. 33 × 42 × 48 cm" }
+    ],
+    "range": "18 L e 65 L",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Volumes, dimensões e referências",
+    "availabilitySummary": "18 L e 65 L",
+    "image": "assets/equipamentos-pp/dessecador-em-acrilico.webp",
+    "imageAlt": "Dessecador em acrílico",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 23",
+    "imageCaption": "Foto de referência da linha.",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura."
+  },
+  {
+    "id": "equipamentos-em-pp-dessecador-metalico",
+    "type": "equipamentos-em-pp",
+    "category": "Equipamentos em PP",
+    "name": "Dessecador metálico",
+    "subtitle": "Equipamentos em PP",
+    "description": "Dessecador com estrutura de aço, porta de vidro temperado e prateleiras removíveis. Possui vacuômetro e bandeja para sílica gel.",
+    "sourceName": "Dessecador metálico",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Aço"
+      ]
+    ],
+    "variants": [
+      { "capacity": "75 L", "reference": "DESS42MET", "detail": "Ext. 42 × 49 × 65 cm · Int. 35 × 44 × 50 cm" }
+    ],
+    "range": "75 L",
+    "optionCount": "",
+    "availabilityLabel": "Volume, dimensões e referência",
+    "availabilitySummary": "75 L",
+    "image": "assets/equipamentos-pp/dessecador-metalico.webp",
+    "imageAlt": "Dessecador metálico",
+    "imageSource": "Lista de Equipamentos em PP 2026, p. 24",
+    "variantNote": "Dimensões apresentadas em largura × profundidade × altura."
+  }
+]

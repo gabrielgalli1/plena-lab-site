@@ -18,6 +18,12 @@ Veja [REVENDORES_IMPLANTACAO.md](REVENDORES_IMPLANTACAO.md) para armazenamento p
 
 O teste usa arquivos fictícios e credenciais aleatórias em uma pasta temporária fora do repositório. Valida login, CSRF, expiração, downloads, troca da credencial, limite de tentativas e parâmetros do cookie; nunca usa as listas comerciais reais.
 
+## Avaliações do Google na página inicial
+
+Configure `PLENA_GOOGLE_PLACES_API_KEY` no ambiente do processo PHP. O endpoint usa o Place ID público `ChIJeYQN_bNezpQRrgVl_VDrZA8` da Plena-Lab na Rua Itaqueri, 1100. A Places API (New) precisa estar habilitada no projeto do Google Cloud com faturamento e o servidor precisa da extensão PHP cURL. No Windows, o inicializador local ativa a extensão quando encontra o módulo no PHP portátil.
+
+O bloco aparece antes do convite de contato quando recebe avaliações com texto. A consulta é feita ao chegar ao bloco, com atribuição ao Google Maps e sem armazenamento das avaliações no servidor. O endpoint retorna `204` enquanto a chave estiver ausente.
+
 ## Histórico e publicação
 
 Registrar alterações em commits e no CHANGELOG.md. Enviar código ao GitHub guarda o histórico; não autoriza publicar o site. Não configurar implantação automática sem autorização expressa.

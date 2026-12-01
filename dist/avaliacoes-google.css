@@ -1,0 +1,74 @@
+.google-reviews-slot { min-height: 1px; }
+.google-reviews [hidden], .google-reviews[hidden] { display: none; }
+.google-reviews { padding-block: clamp(44px, 6vw, 76px); background: var(--soft); }
+
+.google-reviews-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+  margin-bottom: 24px;
+}
+.google-reviews-heading h2 { max-width: 22ch; text-wrap: balance; }
+.google-reviews-score { color: var(--muted); font-size: var(--type-small); }
+.google-reviews-score strong { color: var(--ink); font-size: var(--type-label); }
+
+.google-review-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.google-review-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  overflow-wrap: anywhere;
+}
+.google-review-author { display: flex; align-items: center; gap: 9px; }
+.google-review-author img { width: 36px; height: 36px; flex: none; border-radius: 50%; object-fit: cover; }
+.google-review-author a { font-weight: 750; }
+.google-review-author p { color: var(--muted); font-size: var(--type-note); }
+.google-review-rating { color: #915310; letter-spacing: .08em; }
+.google-review-card blockquote {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--type-small);
+  white-space: pre-line;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+}
+.google-review-source { align-self: flex-start; margin-top: auto; }
+.google-review-source, .google-reviews-attribution a { color: var(--blue); font-size: var(--type-note); }
+.google-review-card a[href]:hover, .google-reviews-attribution a:hover { text-decoration: underline; }
+
+.google-reviews-footer {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px 24px;
+  margin-top: 18px;
+}
+.google-reviews-attribution { display: grid; justify-items: start; gap: 3px; color: var(--muted); font-size: var(--type-note); }
+.google-reviews-attribution img { width: auto; height: 18px; margin: 10px 10px 5px; }
+
+@media (max-width: 860px) {
+  .google-review-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 580px) {
+  .google-review-list { grid-template-columns: 1fr; gap: 10px; }
+  .google-review-card { padding: 16px; }
+}

@@ -1,6 +1,12 @@
 Options -Indexes
 DirectoryIndex index.html
 
+<IfModule mod_deflate.c>
+<IfModule mod_filter.c>
+AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml
+</IfModule>
+</IfModule>
+
 # O servidor precisa executar PHP. As tabelas comerciais ficam fora desta pasta.
 <IfModule mod_rewrite.c>
 RewriteEngine On

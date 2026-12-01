@@ -1,0 +1,3264 @@
+[
+  {
+    "id": "material-em-poli-acidimetro-de-dornick",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Acidímetro de Dornic",
+    "subtitle": "Material em poli",
+    "description": "Conjunto para determinação da acidez titulável, com duas escalas na lista e buretas correspondentes.",
+    "sourceName": "ACÍDIMETRO DE DORNICK",
+    "aliases": [
+      "PL2270",
+      "Dornick"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2270"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 mL", "reference": "", "detail": "Escala de 0 a 40" },
+      { "capacity": "40 mL", "reference": "", "detail": "Escala de 0 a 100" },
+      { "capacity": "Bureta", "reference": "", "detail": "Escala de 0 a 40" },
+      { "capacity": "Bureta", "reference": "", "detail": "Escala de 0 a 100" }
+    ],
+    "range": "Escalas de 0 a 40 e de 0 a 100",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Escalas e buretas",
+    "availabilitySummary": "Escalas de 0 a 40 e de 0 a 100",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/acidimetro-de-dornic",
+    "image": "assets/material-poli/acidimetro-de-dornick.webp",
+    "imageAlt": "Acidímetro de Dornic",
+    "imageSource": "Material Poli 2.0.pdf, p. 1"
+  },
+  {
+    "id": "material-em-poli-alca-opcional-para-provetas",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Alça opcional para provetas",
+    "subtitle": "Material em poli",
+    "description": "Acessório para facilitar o manuseio de provetas. A lista indica compatibilidade com três capacidades.",
+    "sourceName": "ALÇA OPCIONAL P/ PROVETAS",
+    "aliases": [
+      "PL0901"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL0901"
+      ]
+    ],
+    "variants": [
+      { "capacity": "500 mL", "reference": "", "detail": "Capacidade da proveta" },
+      { "capacity": "1.000 mL", "reference": "", "detail": "Capacidade da proveta" },
+      { "capacity": "2.000 mL", "reference": "", "detail": "Capacidade da proveta" }
+    ],
+    "range": "Para provetas de 500 a 2.000 mL",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Capacidades das provetas",
+    "availabilitySummary": "Para provetas de 500 a 2.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/alca-para-provetas",
+    "image": "assets/material-poli/alca-opcional-para-provetas.webp",
+    "imageAlt": "Alça opcional para provetas",
+    "imageSource": "Material Poli 2.0.pdf, p. 1",
+    "imageCaption": "Foto de referência da alça instalada na proveta."
+  },
+  {
+    "id": "material-em-poli-almotolia",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Almotolia",
+    "subtitle": "Material em poli",
+    "description": "Recipiente com bico para aplicar líquidos de forma direcionada. Disponível em duas capacidades na lista.",
+    "sourceName": "ALMOTOLIA",
+    "aliases": [
+      "PL2199"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2199"
+      ]
+    ],
+    "variants": [
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" }
+    ],
+    "range": "250 mL a 500 mL",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "250 mL a 500 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/almotolia/almotolia-plastica",
+    "image": "assets/material-poli/almotolia.webp",
+    "imageAlt": "Almotolia",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/almotolia/almotolia-plastica"
+  },
+  {
+    "id": "material-em-poli-balao-volumetrico-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Balão volumétrico em PP autoclavável",
+    "subtitle": "Material em poli",
+    "description": "Balão para preparo de soluções a um volume definido. A lista reúne sete capacidades.",
+    "sourceName": "BALÃO VOLUMÉTRICO PP AUTOCLAVÁVEL",
+    "aliases": [
+      "PL3800"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL3800"
+      ]
+    ],
+    "variants": [
+      { "capacity": "25 mL", "reference": "" },
+      { "capacity": "50 mL", "reference": "" },
+      { "capacity": "100 mL", "reference": "" },
+      { "capacity": "200 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "25 mL a 1.000 mL",
+    "optionCount": "7 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "25 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/balao-volumetrico-em-polipropileno/balao-volumetrico-em-polipropileno-autoclavavel",
+    "image": "assets/material-poli/balao-volumetrico-em-pp.webp",
+    "imageAlt": "Balão volumétrico em PP autoclavável",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/balao-volumetrico-em-polipropileno/balao-volumetrico-em-polipropileno-autoclavavel"
+  },
+  {
+    "id": "material-em-poli-balde-graduado-em-pe",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Balde graduado em PE",
+    "subtitle": "Material em poli",
+    "description": "Balde industrial reforçado, com bico para transferir líquidos. A lista indica dois volumes.",
+    "sourceName": "BALDE EM PE GRADUADO",
+    "aliases": [
+      "PL2150"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2150"
+      ]
+    ],
+    "variants": [
+      { "capacity": "8 L", "reference": "", "detail": "Com bico · Sob consulta" },
+      { "capacity": "18 L", "reference": "", "detail": "Com bico · Sob consulta" }
+    ],
+    "range": "8 L a 18 L",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "8 L a 18 L",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/balde-graduado-em-pe.webp",
+    "imageAlt": "Balde graduado em PE",
+    "imageSource": "Material Poli 2.0.pdf, p. 1"
+  },
+  {
+    "id": "material-em-poli-balde-graduado-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Balde graduado em PP com alça",
+    "subtitle": "Material em poli",
+    "description": "Balde com alça e graduação para manuseio de líquidos. As subdivisões variam com o volume.",
+    "sourceName": "BALDE EM PP GRADUADO C/ALÇA",
+    "aliases": [
+      "PL2160"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2160"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 L", "reference": "", "detail": "Graduação de 500 mL" },
+      { "capacity": "20 L", "reference": "", "detail": "Graduação de 1.000 mL" }
+    ],
+    "range": "10 L a 20 L",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "10 L a 20 L",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/balde-em-polipropileno-graduado-com-alca/balde-em-polipropileno-graduado-com-alca",
+    "image": "assets/material-poli/balde-graduado-em-pp.webp",
+    "imageAlt": "Balde graduado em PP com alça",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/balde-em-polipropileno-graduado-com-alca/balde-em-polipropileno-graduado-com-alca"
+  },
+  {
+    "id": "material-em-poli-bandeja-em-pe",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Bandeja em PE",
+    "subtitle": "Material em poli",
+    "description": "Bandeja para acomodar materiais na bancada. Compare comprimento, largura, altura e capacidade.",
+    "sourceName": "BANDEJA EM PE",
+    "aliases": [
+      "PL2180"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2180"
+      ]
+    ],
+    "variants": [
+      { "capacity": "2,5 L", "reference": "", "detail": "20 × 30 cm · Altura 6 cm" },
+      { "capacity": "6 L", "reference": "", "detail": "25 × 40 cm · Altura 7 cm · Sob consulta" },
+      { "capacity": "8 L", "reference": "", "detail": "28 × 42 cm · Altura 7,5 cm" },
+      { "capacity": "15 L", "reference": "", "detail": "34 × 36 cm · Altura 16 cm" },
+      { "capacity": "12 L", "reference": "", "detail": "38 × 53 cm · Altura 8 cm" }
+    ],
+    "range": "2,5 a 15 L",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Capacidade e dimensões",
+    "availabilitySummary": "2,5 a 15 L",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/bandeja-em-polietileno",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/bandeja-em-pe.webp",
+    "imageAlt": "Bandeja em PE",
+    "imageSource": "Material Poli 2.0.pdf, p. 2"
+  },
+  {
+    "id": "material-em-poli-barril-graduado-com-tampa-e-alca",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Barril graduado com tampa e alça",
+    "subtitle": "Material em poli",
+    "description": "Recipiente graduado para acondicionar e movimentar líquidos. A lista traz três capacidades.",
+    "sourceName": "BARRIL GRADUADO COM TAMPA E ALÇA",
+    "aliases": [
+      "PL2133"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2133"
+      ]
+    ],
+    "variants": [
+      { "capacity": "15 L", "reference": "" },
+      { "capacity": "30 L", "reference": "" },
+      { "capacity": "50 L", "reference": "" }
+    ],
+    "range": "15 L a 50 L",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "15 L a 50 L",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/barril-graduado-em-plastico/barril-graduado-com-tampa-e-alca",
+    "image": "assets/material-poli/barril-graduado-com-tampa-e-alca.webp",
+    "imageAlt": "Barril graduado com tampa e alça",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/barril-graduado-em-plastico/barril-graduado-com-tampa-e-alca"
+  },
+  {
+    "id": "material-em-poli-barrilete-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Barrilete em polipropileno",
+    "subtitle": "Material em poli",
+    "description": "Recipiente para acondicionar líquidos. A lista reúne cinco volumes sob consulta.",
+    "sourceName": "BARRILETE EM POLIPROPILENO",
+    "aliases": [
+      "PL2130"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2130"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 L", "reference": "", "detail": "Sob consulta" },
+      { "capacity": "10 L", "reference": "", "detail": "Sob consulta" },
+      { "capacity": "20 L", "reference": "", "detail": "Sob consulta" },
+      { "capacity": "30 L", "reference": "", "detail": "Sob consulta" },
+      { "capacity": "50 L", "reference": "", "detail": "Sob consulta" }
+    ],
+    "range": "5 L a 50 L",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "5 L a 50 L",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/barrilete-em-pp.webp",
+    "imageAlt": "Barrilete em polipropileno",
+    "imageSource": "Material Poli 2.0.pdf, p. 2"
+  },
+  {
+    "id": "material-em-poli-base-em-pp-com-haste-em-inox",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Base de PP com haste de inox",
+    "subtitle": "Material em poli",
+    "description": "Base com haste para montagens de bancada, com opção de base dupla.",
+    "sourceName": "BASE EM PP C/ HASTE EM INOX",
+    "aliases": [
+      "PL2800"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP e aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PL2800"
+      ]
+    ],
+    "variants": [
+      { "capacity": "45 cm", "reference": "", "detail": "Altura da haste" },
+      { "capacity": "75 cm", "reference": "", "detail": "Altura da haste" },
+      { "capacity": "100 cm", "reference": "", "detail": "Altura da haste" },
+      { "capacity": "75 cm", "reference": "", "detail": "Haste com base dupla" }
+    ],
+    "range": "Hastes de 45 a 100 cm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Alturas e bases",
+    "availabilitySummary": "Hastes de 45 a 100 cm",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/base-de-plastico/base-em-pp-c-haste-em-inox",
+    "image": "assets/material-poli/base-em-pp-com-haste-em-inox.webp",
+    "imageAlt": "Base de PP com haste de inox",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/base-de-plastico/base-em-pp-c-haste-em-inox"
+  },
+  {
+    "id": "material-em-poli-bastao-macico-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Bastão maciço em polipropileno",
+    "subtitle": "Material em poli",
+    "description": "Bastão para uso em bancada. Confira a combinação de diâmetro e comprimento.",
+    "sourceName": "BASTÃO EM POLIPROPILENO MACIÇO",
+    "aliases": [
+      "PL2600"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2600"
+      ]
+    ],
+    "variants": [
+      { "capacity": "8 × 100 mm", "reference": "" },
+      { "capacity": "8 × 150 mm", "reference": "" },
+      { "capacity": "8 × 200 mm", "reference": "" },
+      { "capacity": "8 × 250 mm", "reference": "" },
+      { "capacity": "8 × 300 mm", "reference": "" },
+      { "capacity": "8 × 350 mm", "reference": "" },
+      { "capacity": "10 × 350 mm", "reference": "" },
+      { "capacity": "10 × 400 mm", "reference": "" },
+      { "capacity": "10 × 500 mm", "reference": "" },
+      { "capacity": "16 × 500 mm", "reference": "" },
+      { "capacity": "20 × 600 mm", "reference": "" },
+      { "capacity": "20 × 700 mm", "reference": "" },
+      { "capacity": "20 × 800 mm", "reference": "" },
+      { "capacity": "25 × 700 mm", "reference": "" },
+      { "capacity": "25 × 800 mm", "reference": "" },
+      { "capacity": "25 × 900 mm", "reference": "" },
+      { "capacity": "30 × 800 mm", "reference": "" },
+      { "capacity": "30 × 900 mm", "reference": "" },
+      { "capacity": "30 × 1.000 mm", "reference": "" },
+      { "capacity": "35 × 900 mm", "reference": "" },
+      { "capacity": "35 × 1.000 mm", "reference": "" },
+      { "capacity": "35 × 1.100 mm", "reference": "" },
+      { "capacity": "40 × 1.000 mm", "reference": "" },
+      { "capacity": "40 × 1.200 mm", "reference": "" },
+      { "capacity": "50 × 1.000 mm", "reference": "" },
+      { "capacity": "60 × 1.000 mm", "reference": "" }
+    ],
+    "range": "De 8 × 100 a 60 × 1.000 mm",
+    "optionCount": "26 opções",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "De 8 × 100 a 60 × 1.000 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/bastao-em-polipropileno-macico/bastao-em-polipropileno-macico",
+    "image": "assets/material-poli/bastao-macico-em-pp.webp",
+    "imageAlt": "Bastão maciço em polipropileno",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/bastao-em-polipropileno-macico/bastao-em-polipropileno-macico"
+  },
+  {
+    "id": "material-em-poli-bequer-em-pp-autoclavavel",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Béquer de PP autoclavável",
+    "subtitle": "Material em poli",
+    "description": "Copo graduado para preparo e transferência de líquidos. Cada volume traz a subdivisão da escala.",
+    "sourceName": "BECKER EM PP AUTOCLAVÁVEL",
+    "aliases": [
+      "PL2000",
+      "becker",
+      "bequer"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2000"
+      ]
+    ],
+    "variants": [
+      { "capacity": "50 mL", "reference": "", "detail": "Graduação de 5 mL" },
+      { "capacity": "100 mL", "reference": "", "detail": "Graduação de 10 mL" },
+      { "capacity": "150 mL", "reference": "", "detail": "Graduação de 10 mL" },
+      { "capacity": "250 mL", "reference": "", "detail": "Graduação de 25 mL" },
+      { "capacity": "400 mL", "reference": "", "detail": "Graduação de 50 mL" },
+      { "capacity": "600 mL", "reference": "", "detail": "Graduação de 50 mL" },
+      { "capacity": "1.000 mL", "reference": "", "detail": "Graduação de 50 mL" },
+      { "capacity": "2.000 mL", "reference": "", "detail": "Graduação de 100 mL" },
+      { "capacity": "4.000 mL", "reference": "", "detail": "Graduação de 250 mL" }
+    ],
+    "range": "50 mL a 4.000 mL",
+    "optionCount": "9 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "50 mL a 4.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/becker-em-polipropileno-graduado/becker-forma-baixa-polipropileno-graduado",
+    "image": "assets/material-poli/bequer-em-pp-autoclavavel.webp",
+    "imageAlt": "Béquer de PP autoclavável",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/becker-em-polipropileno-graduado/becker-forma-baixa-polipropileno-graduado"
+  },
+  {
+    "id": "material-em-poli-berco-para-pistilos",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Berço para pistilos",
+    "subtitle": "Material em poli",
+    "description": "Suporte de bancada com posições para três pistilos.",
+    "sourceName": "BERÇO PARA PISTILOS",
+    "aliases": [
+      "PL2176"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2176"
+      ]
+    ],
+    "variants": [
+      { "capacity": "3 pistilos", "reference": "", "detail": "Sob consulta" }
+    ],
+    "range": "3 pistilos",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "3 pistilos",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/berco-para-pistilos.webp",
+    "imageAlt": "Berço para pistilos",
+    "imageSource": "Material Poli 2.0.pdf, p. 3"
+  },
+  {
+    "id": "material-em-poli-bombona-especifica-sem-torneira",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Bombona específica de produtos sem torneira",
+    "subtitle": "Material em poli",
+    "description": "Bombona para produtos identificados, na versão sem torneira.",
+    "sourceName": "BOMBONAS ESPECÍFICAS DE PRODUTOS",
+    "aliases": [
+      "PL3975"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL3975"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 L", "reference": "", "detail": "sem torneira" },
+      { "capacity": "10 L", "reference": "", "detail": "sem torneira" },
+      { "capacity": "20 L", "reference": "", "detail": "sem torneira" }
+    ],
+    "range": "5 L a 20 L",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "5 L a 20 L",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/bombonas",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/bombona-especifica-sem-torneira.webp",
+    "imageAlt": "Bombona específica de produtos sem torneira",
+    "imageSource": "Material Poli 2.0.pdf, p. 3"
+  },
+  {
+    "id": "material-em-poli-bombona-especifica-com-torneira",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Bombona específica de produtos com torneira",
+    "subtitle": "Material em poli",
+    "description": "Bombona para produtos identificados, equipada com torneira.",
+    "sourceName": "BOMBONAS ESPECÍFICAS DE PRODUTOS",
+    "aliases": [
+      "PL3976"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL3976"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 L", "reference": "", "detail": "com torneira" },
+      { "capacity": "10 L", "reference": "", "detail": "com torneira" },
+      { "capacity": "20 L", "reference": "", "detail": "com torneira" }
+    ],
+    "range": "5 L a 20 L",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "5 L a 20 L",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/bombonas",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/bombona-especifica-com-torneira.webp",
+    "imageAlt": "Bombona específica de produtos com torneira",
+    "imageSource": "Material Poli 2.0.pdf, p. 3"
+  },
+  {
+    "id": "material-em-poli-bombona-graduada-sem-torneira",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Bombona graduada sem torneira",
+    "subtitle": "Material em poli",
+    "description": "Recipiente graduado para acondicionar líquidos, com três volumes na lista.",
+    "sourceName": "BOMBONAS GRADUADAS",
+    "aliases": [
+      "PL3970"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL3970"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 L", "reference": "", "detail": "sem torneira" },
+      { "capacity": "10 L", "reference": "", "detail": "sem torneira" },
+      { "capacity": "20 L", "reference": "", "detail": "sem torneira" }
+    ],
+    "range": "5 L a 20 L",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "5 L a 20 L",
+    "storeLabel": "Ver bombonas na loja virtual",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/bombonas/bombona-graduada-20-litros-sem-torneira",
+    "image": "assets/material-poli/bombona-graduada-sem-torneira.webp",
+    "imageAlt": "Bombona graduada sem torneira",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/bombonas/bombona-graduada-20-litros-sem-torneira",
+    "imageCaption": "Foto de referência da bombona sem torneira."
+  },
+  {
+    "id": "material-em-poli-bombona-graduada-com-torneira",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Bombona graduada com torneira",
+    "subtitle": "Material em poli",
+    "description": "Bombona graduada com torneira para dispensar o conteúdo. Compare as opções de volume.",
+    "sourceName": "BOMBONAS GRADUADAS",
+    "aliases": [
+      "PL3972"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL3972"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 L", "reference": "", "detail": "com torneira" },
+      { "capacity": "10 L", "reference": "", "detail": "com torneira" },
+      { "capacity": "20 L", "reference": "", "detail": "com torneira" }
+    ],
+    "range": "5 L a 20 L",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "5 L a 20 L",
+    "storeLabel": "Ver bombonas na loja virtual",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/bombonas/bombona-graduada-20-litros-com-torneira",
+    "image": "assets/material-poli/bombona-graduada-com-torneira.webp",
+    "imageAlt": "Bombona graduada com torneira",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/bombonas/bombona-graduada-20-litros-com-torneira",
+    "imageCaption": "Foto de referência da bombona com torneira."
+  },
+  {
+    "id": "material-em-poli-capela-para-exaustao-de-gases",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Capela para exaustão de gases",
+    "subtitle": "Material em poli",
+    "description": "Capela disponível em três tamanhos. A lista também reúne exaustor e bases opcionais.",
+    "sourceName": "CAPELA PARA EXAUSTÃO DE GASES",
+    "aliases": [
+      "PL3700"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL3700"
+      ]
+    ],
+    "variants": [
+      { "capacity": "820 × 620 × 850 mm", "reference": "3700" },
+      { "capacity": "640 × 470 × 680 mm", "reference": "3740" },
+      { "capacity": "1.120 × 650 × 1.100 mm", "reference": "3720" },
+      { "capacity": "Exaustor", "reference": "3710" },
+      { "capacity": "Base de 10 mm", "reference": "3730", "detail": "Para capela ref. 3700" },
+      { "capacity": "Base de 10 mm", "reference": "3732", "detail": "Para capela ref. 3740" }
+    ],
+    "range": "3 tamanhos e acessórios",
+    "optionCount": "6 opções",
+    "availabilityLabel": "Tamanhos e acessórios",
+    "availabilitySummary": "3 tamanhos e acessórios",
+    "variantNote": "A referência da base indica a capela compatível.",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/capela-de-exaustao",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/capela-para-exaustao-de-gases.webp",
+    "imageAlt": "Capela para exaustão de gases",
+    "imageSource": "Material Poli 2.0.pdf, p. 3"
+  },
+  {
+    "id": "material-em-poli-capela-de-exaustao-de-po",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Capela de exaustão de pó",
+    "subtitle": "Material em poli",
+    "description": "Capela de bancada para balança ou encapsulador, com referências de filtros de reposição.",
+    "sourceName": "CAPELA DE EXAUSTÃO DE PÓ",
+    "aliases": [
+      "PL3750"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL3750"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Capela 2 em 1 com aba", "detail": "Para balança ou encapsulador", "reference": "" },
+      { "capacity": "Filtro com certificado", "reference": "3756" },
+      { "capacity": "Filtro", "reference": "3755", "detail": "Modelo antigo" }
+    ],
+    "range": "Capelas e filtros",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Configurações e filtros",
+    "availabilitySummary": "Capelas e filtros",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/capela-de-exaustao",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/capela-de-exaustao-de-po.webp",
+    "imageAlt": "Capela de exaustão de pó",
+    "imageSource": "Material Poli 2.0.pdf, p. 3"
+  },
+  {
+    "id": "material-em-poli-caixa-redonda-multiuso-8-divisoes",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Caixa redonda de PP com 8 divisões",
+    "subtitle": "Material em poli",
+    "description": "Caixa compacta com oito compartimentos para organizar peças pequenas.",
+    "sourceName": "CAIXA MULTIUSO REDONDA EM PP COM 8 DIVISÕES",
+    "aliases": [
+      "PL2530-08"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2530-08"
+      ]
+    ],
+    "variants": [
+      { "capacity": "8 divisões", "reference": "", "detail": "Ø 150 mm · Altura 2 cm" }
+    ],
+    "range": "8 divisões",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "8 divisões",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/caixa-multiuso-em-pp",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/caixa-redonda-multiuso-8-divisoes.webp",
+    "imageAlt": "Caixa redonda de PP com 8 divisões",
+    "imageSource": "Material Poli 2.0.pdf, p. 3"
+  },
+  {
+    "id": "material-em-poli-caixa-retangular-11-divisoes",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Caixa retangular de PP com 11 divisões",
+    "subtitle": "Material em poli",
+    "description": "Caixa transparente com onze divisões para separar pequenos materiais.",
+    "sourceName": "CAIXA RETANGULAR PEQUENA EM PP",
+    "aliases": [
+      "PL2530-11"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2530-11"
+      ]
+    ],
+    "variants": [
+      { "capacity": "11 divisões", "reference": "", "detail": "20,7 × 11 × 3,5 cm" }
+    ],
+    "range": "11 divisões",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "11 divisões",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/caixa-multiuso-em-pp",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/caixa-retangular-11-divisoes.webp",
+    "imageAlt": "Caixa retangular de PP com 11 divisões",
+    "imageSource": "Material Poli 2.0.pdf, p. 3",
+    "imageCaption": "Foto de referência da caixa retangular."
+  },
+  {
+    "id": "material-em-poli-caixa-vitrini-12-divisoes",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Caixa Vitrini pequena com 12 divisões",
+    "subtitle": "Material em poli",
+    "description": "Caixa transparente para organizar pequenos itens em doze compartimentos.",
+    "sourceName": "CAIXA VITRINI PEQ EM .PS TRANSPARENTE",
+    "aliases": [
+      "PL2530-12"
+    ],
+    "features": [
+      [
+        "Material",
+        "PS"
+      ],
+      [
+        "Modelo na lista",
+        "PL2530-12"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 divisões", "reference": "", "detail": "32 × 21 × 2,4 cm · Sob consulta" }
+    ],
+    "range": "12 divisões",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "12 divisões",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/caixa-multiuso-em-pp",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/caixa-vitrini-12-divisoes.webp",
+    "imageAlt": "Caixa Vitrini pequena com 12 divisões",
+    "imageSource": "Material Poli 2.0.pdf, p. 4"
+  },
+  {
+    "id": "material-em-poli-caixa-multiuso-21-divisoes",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Caixa multiuso de PP com 21 divisões",
+    "subtitle": "Material em poli",
+    "description": "Caixa transparente com vinte e uma divisões para organizar peças de bancada.",
+    "sourceName": "CAIXA MULTIUSO EM PP TRANSPARENTE",
+    "aliases": [
+      "PL2530-21"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2530-21"
+      ]
+    ],
+    "variants": [
+      { "capacity": "21 divisões", "reference": "", "detail": "30 × 18 × 4 cm" }
+    ],
+    "range": "21 divisões",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "21 divisões",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/caixa-multiuso-em-pp",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/caixa-multiuso-21-divisoes.webp",
+    "imageAlt": "Caixa multiuso de PP com 21 divisões",
+    "imageSource": "Material Poli 2.0.pdf, p. 4"
+  },
+  {
+    "id": "material-em-poli-caixa-vitrini-28-divisoes",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Caixa Vitrini grande com 28 divisões",
+    "subtitle": "Material em poli",
+    "description": "Caixa transparente para organizar pequenos materiais em vinte e oito compartimentos.",
+    "sourceName": "CAIXA VITRINI GRANDE .PS TRANSPARENTE",
+    "aliases": [
+      "PL2530-28"
+    ],
+    "features": [
+      [
+        "Material",
+        "PS"
+      ],
+      [
+        "Modelo na lista",
+        "PL2530-28"
+      ]
+    ],
+    "variants": [
+      { "capacity": "28 divisões", "reference": "", "detail": "29,5 × 24 × 4,5 cm" }
+    ],
+    "range": "28 divisões",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "28 divisões",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/caixa-multiuso-em-pp",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/caixa-vitrini-28-divisoes.webp",
+    "imageAlt": "Caixa Vitrini grande com 28 divisões",
+    "imageSource": "Material Poli 2.0.pdf, p. 4"
+  },
+  {
+    "id": "material-em-poli-cesto-de-coleta-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Cesto de coleta em PP com alça",
+    "subtitle": "Material em poli",
+    "description": "Cesto com alça para transportar quatro ou seis frascos.",
+    "sourceName": "CESTO P/ COLETA EM PP C/ ALÇA",
+    "aliases": [
+      "PL2395"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2395"
+      ]
+    ],
+    "variants": [
+      { "capacity": "4 frascos", "reference": "" },
+      { "capacity": "6 frascos", "reference": "" }
+    ],
+    "range": "4 frascos a 6 frascos",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "4 frascos a 6 frascos",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/cesto-para-coleta-em-pp/cesto-para-coleta-em-pp-com-alca",
+    "image": "assets/material-poli/cesto-de-coleta-em-pp.webp",
+    "imageAlt": "Cesto de coleta em PP com alça",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/cesto-para-coleta-em-pp/cesto-para-coleta-em-pp-com-alca"
+  },
+  {
+    "id": "material-em-poli-concha-de-cereais-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Concha de cereais em PP",
+    "subtitle": "Material em poli",
+    "description": "Concha para colher e transferir materiais granulados.",
+    "sourceName": "CONCHA DE CEREAIS EM PP",
+    "aliases": [
+      "PL1120"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL1120"
+      ]
+    ],
+    "variants": [
+      { "capacity": "1.000 g", "reference": "" }
+    ],
+    "range": "1.000 g",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "1.000 g",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/concha-de-cereais-em-pp",
+    "image": "assets/material-poli/concha-de-cereais-em-pp.webp",
+    "imageAlt": "Concha de cereais em PP",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/concha-de-cereais-em-pp"
+  },
+  {
+    "id": "material-em-poli-coletor-universal-sem-pa",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Coletor universal de 80 mL sem pá",
+    "subtitle": "Material em poli",
+    "description": "Recipiente coletor de 80 mL, em versões esterilizada e sem esterilização.",
+    "sourceName": "COLETOR UNIVERSAL SEM PÁ CAP. 80ml",
+    "aliases": [
+      "PL2797"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2797"
+      ]
+    ],
+    "variants": [
+      { "capacity": "80 mL", "reference": "", "detail": "Sem esterilização" },
+      { "capacity": "80 mL", "reference": "", "detail": "Esterilizado" }
+    ],
+    "range": "80 mL",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Configurações",
+    "availabilitySummary": "80 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/coletor-universal-sem-pa",
+    "image": "assets/material-poli/coletor-universal-sem-pa.webp",
+    "imageAlt": "Coletor universal de 80 mL sem pá",
+    "imageSource": "Material Poli 2.0.pdf, p. 4"
+  },
+  {
+    "id": "material-em-poli-coletor-de-amostras",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Coletor de amostras com haste",
+    "subtitle": "Material em poli",
+    "description": "Coletor com haste de 1 m e copo dosador em três volumes.",
+    "sourceName": "COLETOR DE AMOSTRAS",
+    "aliases": [
+      "PL2798"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2798"
+      ]
+    ],
+    "variants": [
+      { "capacity": "250 mL", "reference": "", "detail": "Haste de 1 m" },
+      { "capacity": "600 mL", "reference": "", "detail": "Haste de 1 m" },
+      { "capacity": "1.000 mL", "reference": "", "detail": "Haste de 1 m" }
+    ],
+    "range": "250 mL a 1.000 mL",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "250 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/coletor-de-amostras/coletor-de-amostras",
+    "image": "assets/material-poli/coletor-de-amostras.webp",
+    "imageAlt": "Coletor de amostras com haste",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/coletor-de-amostras/coletor-de-amostras"
+  },
+  {
+    "id": "material-em-poli-coluna-sobressalente",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Coluna sobressalente para deionizador",
+    "subtitle": "Material em poli",
+    "description": "Coluna de reposição, com duas vazões na lista.",
+    "sourceName": "COLUNA SOBRESSALENTE",
+    "aliases": [
+      "PL2145"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2145"
+      ]
+    ],
+    "variants": [
+      { "capacity": "50 L/h", "reference": "", "detail": "Sob consulta" },
+      { "capacity": "100 L/h", "reference": "", "detail": "Sob consulta" }
+    ],
+    "range": "50 L/h a 100 L/h",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Vazões",
+    "availabilitySummary": "50 L/h a 100 L/h",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual"
+  },
+  {
+    "id": "material-em-poli-deionizador-com-alarme-optico",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Deionizador em PVC com alarme óptico",
+    "subtitle": "Material em poli",
+    "description": "Equipamento para deionização de água com alarme óptico. A lista contempla duas vazões.",
+    "sourceName": "DEIONIZADOR COM ALARME ÓTICO EM PVC",
+    "aliases": [
+      "PL2140"
+    ],
+    "features": [
+      [
+        "Material",
+        "PVC"
+      ],
+      [
+        "Modelo na lista",
+        "PL2140"
+      ]
+    ],
+    "variants": [
+      { "capacity": "50 L/h", "reference": "", "detail": "Sob consulta" },
+      { "capacity": "100 L/h", "reference": "", "detail": "Sob consulta" }
+    ],
+    "range": "50 L/h a 100 L/h",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Vazões",
+    "availabilitySummary": "50 L/h a 100 L/h",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/deionizador-com-alarme-optico.webp",
+    "imageAlt": "Deionizador em PVC com alarme óptico",
+    "imageSource": "Material Poli 2.0.pdf, p. 4"
+  },
+  {
+    "id": "material-em-poli-dessecador-dry-box",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Dessecador Dry Box",
+    "subtitle": "Material em poli",
+    "description": "Recipiente para dessecagem e armazenamento de produtos e equipamentos sensíveis à umidade.",
+    "sourceName": "DESSECADORES DRY BOX",
+    "aliases": [
+      "PL0880"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL0880"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Dry Box", "reference": "", "detail": "Dimensões sob consulta" }
+    ],
+    "range": "Dry Box",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "Dry Box",
+    "variantNote": "A lista descreve redução aproximada de 20% na umidade. Confirme as condições com a equipe.",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/dessecador-dry-box",
+    "image": "assets/material-poli/dessecador-dry-box.webp",
+    "imageAlt": "Dessecador Dry Box",
+    "imageSource": "Material Poli 2.0.pdf, p. 4"
+  },
+  {
+    "id": "material-em-poli-dessecador-em-pp-e-ps",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Dessecador em PP e PS",
+    "subtitle": "Material em poli",
+    "description": "Dessecador de 250 mm nas versões com e sem manômetro. A lista inclui trava e fecho.",
+    "sourceName": "DESSECADOR EM PP / PS",
+    "aliases": [
+      "PL0810"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP e PS"
+      ],
+      [
+        "Modelo na lista",
+        "PL0810"
+      ]
+    ],
+    "variants": [
+      { "capacity": "250 mm", "reference": "", "detail": "Com manômetro" },
+      { "capacity": "250 mm", "reference": "", "detail": "Sem manômetro" },
+      { "capacity": "Trava e fecho", "reference": "", "detail": "Para pressão positiva" }
+    ],
+    "range": "Ø 250 mm e acessórios",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Configurações e acessórios",
+    "availabilitySummary": "Ø 250 mm e acessórios",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/dessecador-em-ppps/dessecador-em-ppps",
+    "image": "assets/material-poli/dessecador-em-pp-e-ps.webp",
+    "imageAlt": "Dessecador em PP e PS",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/dessecador-em-ppps/dessecador-em-ppps"
+  },
+  {
+    "id": "material-em-poli-disco-de-lentine",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Disco de Lentine",
+    "subtitle": "Material em poli",
+    "description": "Disco para uso em laticínios, fornecido em caixa de 200 unidades.",
+    "sourceName": "DISCO DE LENTINE P/USO EM LATICÍNIOS",
+    "aliases": [
+      "PL3560"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL3560"
+      ]
+    ],
+    "variants": [
+      { "capacity": "200 unidades", "reference": "", "detail": "Caixa" }
+    ],
+    "range": "200 unidades",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Apresentação",
+    "availabilitySummary": "200 unidades",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/disco-de-lentine/disco-de-lentine",
+    "image": "assets/material-poli/disco-de-lentine.webp",
+    "imageAlt": "Disco de Lentine",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/disco-de-lentine/disco-de-lentine"
+  },
+  {
+    "id": "material-em-poli-dosador-pump-para-bombona",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Dosador pump para bombona graduada",
+    "subtitle": "Material em poli",
+    "description": "Dosador para bombonas de 5, 10 e 20 L, com opções de 10 ou 30 mL.",
+    "sourceName": "DOSADORES PUMP P/ BOMBONA GRADUADA",
+    "aliases": [
+      "PL3980"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL3980"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 mL", "reference": "", "detail": "Bombonas de 5, 10 e 20 L · Sob consulta" },
+      { "capacity": "30 mL", "reference": "", "detail": "Bombonas de 5, 10 e 20 L" }
+    ],
+    "range": "10 mL a 30 mL",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Dosagens e compatibilidade",
+    "availabilitySummary": "10 mL a 30 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/dosador-pump-para-bombona.webp",
+    "imageAlt": "Dosador pump para bombona graduada",
+    "imageSource": "Material Poli 2.0.pdf, p. 5",
+    "imageCaption": "Foto de referência da linha de dosadores."
+  },
+  {
+    "id": "material-em-poli-dosador-pump-para-frasco",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Dosador pump para frasco graduado",
+    "subtitle": "Material em poli",
+    "description": "Dosador para frascos graduados. Compare o volume por acionamento e o recipiente compatível.",
+    "sourceName": "DOSADORES PUMP P/ FRASCO GRADUADO",
+    "aliases": [
+      "PL3960"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL3960"
+      ]
+    ],
+    "variants": [
+      { "capacity": "3 mL", "reference": "", "detail": "Frascos de 125, 250, 500 e 1.000 mL" },
+      { "capacity": "5 mL", "reference": "", "detail": "Frascos de 125, 250, 500 e 1.000 mL" },
+      { "capacity": "Mini pump", "reference": "", "detail": "5 mL" }
+    ],
+    "range": "3 e 5 mL",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Dosagens e compatibilidade",
+    "availabilitySummary": "3 e 5 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/dosador-pump-para-frasco.webp",
+    "imageAlt": "Dosador pump para frasco graduado",
+    "imageSource": "Material Poli 2.0.pdf, p. 5",
+    "imageCaption": "Foto de referência da linha de dosadores."
+  },
+  {
+    "id": "material-em-poli-espatula-com-colher-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Espátula com colher em PP",
+    "subtitle": "Material em poli",
+    "description": "Utensílio de 150 mm com colher e espátula para coletar e transferir amostras.",
+    "sourceName": "ESPÁTULA COM COLHER EM PP",
+    "aliases": [
+      "PL2665"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2665"
+      ]
+    ],
+    "variants": [
+      { "capacity": "150 mm", "reference": "" }
+    ],
+    "range": "150 mm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "150 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/espatula-com-colher-em-pp/espatula-com-colher-em-pp",
+    "image": "assets/material-poli/espatula-com-colher-em-pp.webp",
+    "imageAlt": "Espátula com colher em PP",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/espatula-com-colher-em-pp/espatula-com-colher-em-pp"
+  },
+  {
+    "id": "material-em-poli-espatula-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Espátula em PP",
+    "subtitle": "Material em poli",
+    "description": "Espátula para manusear e transferir materiais. Disponível em três medidas, na cor natural ou azul.",
+    "sourceName": "ESPÁTULA EM PP",
+    "aliases": [
+      "PL2660"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2660"
+      ]
+    ],
+    "variants": [
+      { "capacity": "20 × 100 mm", "reference": "", "detail": "Natural ou azul" },
+      { "capacity": "22 × 150 mm", "reference": "", "detail": "Natural ou azul" },
+      { "capacity": "27 × 180 mm", "reference": "", "detail": "Natural ou azul" }
+    ],
+    "range": "20 × 100 mm a 27 × 180 mm",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Dimensões e cores",
+    "availabilitySummary": "20 × 100 mm a 27 × 180 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/espatula-com-colher-em-pp/espatula-em-pp",
+    "image": "assets/material-poli/espatula-em-pp.webp",
+    "imageAlt": "Espátula em PP",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/espatula-com-colher-em-pp/espatula-em-pp"
+  },
+  {
+    "id": "material-em-poli-frasco-ambar-em-pe",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco âmbar em PE",
+    "subtitle": "Material em poli",
+    "description": "Frasco âmbar para acondicionar amostras e soluções, com quatro capacidades na lista.",
+    "sourceName": "FRASCO ÂMBAR EM PE",
+    "aliases": [
+      "PL2320"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2320"
+      ]
+    ],
+    "variants": [
+      { "capacity": "125 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "125 mL a 1.000 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "125 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-ambar-em-pe/frasco-ambar-em-pe",
+    "image": "assets/material-poli/frasco-ambar-em-pe.webp",
+    "imageAlt": "Frasco âmbar em PE",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-ambar-em-pe/frasco-ambar-em-pe"
+  },
+  {
+    "id": "material-em-poli-frasco-colorido-em-pe",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco colorido em PE",
+    "subtitle": "Material em poli",
+    "description": "Frasco em duas capacidades e quatro cores para distinguir os recipientes na bancada.",
+    "sourceName": "FRASCO COLORIDO EM PE",
+    "aliases": [
+      "PL2390"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2390"
+      ]
+    ],
+    "variants": [
+      { "capacity": "250 mL", "reference": "", "detail": "Vermelho, verde, azul ou amarelo" },
+      { "capacity": "500 mL", "reference": "", "detail": "Vermelho, verde, azul ou amarelo" }
+    ],
+    "range": "250 mL a 500 mL",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "250 mL a 500 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-colorido-em-pe/frasco-colorido-em-pe",
+    "image": "assets/material-poli/frasco-colorido-em-pe.webp",
+    "imageAlt": "Frasco colorido em PE",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-colorido-em-pe/frasco-colorido-em-pe"
+  },
+  {
+    "id": "material-em-poli-frasco-conta-gotas-em-pe",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco conta-gotas em PE",
+    "subtitle": "Material em poli",
+    "description": "Frasco de 125 mL com pipeta de 3 mL. A lista indica as versões graduada e âmbar.",
+    "sourceName": "FRASCO CONTA GOTAS EM PE",
+    "aliases": [
+      "PL2260"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2260"
+      ]
+    ],
+    "variants": [
+      { "capacity": "125 mL", "reference": "", "detail": "Graduado · Pipeta de 3 mL" },
+      { "capacity": "125 mL", "reference": "", "detail": "Âmbar · Pipeta de 3 mL" }
+    ],
+    "range": "125 mL · Pipeta de 3 mL",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "125 mL · Pipeta de 3 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-conta-gotas-em-pe/frasco-conta-gotas-em-pe",
+    "image": "assets/material-poli/frasco-conta-gotas-em-pe.webp",
+    "imageAlt": "Frasco conta-gotas em PE",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-conta-gotas-em-pe/frasco-conta-gotas-em-pe"
+  },
+  {
+    "id": "material-em-poli-frasco-em-pe-sem-graduacao",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco em PE sem graduação",
+    "subtitle": "Material em poli",
+    "description": "Frasco para acondicionar líquidos, com capacidades de 125 mL a 1 L.",
+    "sourceName": "FRASCO EM PE SEM GRADUAÇÃO",
+    "aliases": [
+      "PL2300"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2300"
+      ]
+    ],
+    "variants": [
+      { "capacity": "125 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "125 mL a 1.000 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "125 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polietileno/frasco-em-polietileno/frasco-em-pe-sem-graduacao",
+    "image": "assets/material-poli/frasco-em-pe-sem-graduacao.webp",
+    "imageAlt": "Frasco em PE sem graduação",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polietileno/frasco-em-polietileno/frasco-em-pe-sem-graduacao"
+  },
+  {
+    "id": "material-em-poli-frasco-em-pe-graduado",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco graduado em PE",
+    "subtitle": "Material em poli",
+    "description": "Frasco com marcações de volume para acondicionar líquidos em bancada.",
+    "sourceName": "FRASCO EM PE GRADUADO",
+    "aliases": [
+      "PL2310"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2310"
+      ]
+    ],
+    "variants": [
+      { "capacity": "125 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "125 mL a 1.000 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "125 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polietileno/frasco-em-polietileno/frasco-em-pe-graduacao",
+    "image": "assets/material-poli/frasco-em-pe-graduado.webp",
+    "imageAlt": "Frasco graduado em PE",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polietileno/frasco-em-polietileno/frasco-em-pe-graduacao"
+  },
+  {
+    "id": "material-em-poli-frasco-ambar-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco âmbar de PP autoclavável",
+    "subtitle": "Material em poli",
+    "description": "Frasco âmbar de polipropileno, indicado na lista como autoclavável.",
+    "sourceName": "FRASCO EM PP ÂMBAR AUTOCLAVÁVEL",
+    "aliases": [
+      "PL2380"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2380"
+      ]
+    ],
+    "variants": [
+      { "capacity": "125 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "125 mL a 1.000 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "125 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/frasco-polipropileno-boca-larga/frasco-em-polipropileno-boca-larga",
+    "image": "assets/material-poli/frasco-ambar-em-pp.webp",
+    "imageAlt": "Frasco âmbar de PP autoclavável",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/frasco-polipropileno-boca-larga/frasco-em-polipropileno-boca-larga"
+  },
+  {
+    "id": "material-em-poli-frasco-em-pp-boca-estreita",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco autoclavável de PP com boca estreita",
+    "subtitle": "Material em poli",
+    "description": "Frasco autoclavável com abertura de 30 mm e quatro capacidades.",
+    "sourceName": "FRASCO EM PP BOCA ESTREITA 30MM",
+    "aliases": [
+      "PL2350"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2350"
+      ]
+    ],
+    "variants": [
+      { "capacity": "125 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "125 mL a 1.000 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "125 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polipropileno-pp/frasco-em-pp-boca-estreita/frasco-em-pp-sem-graduacao-boca-estreita",
+    "image": "assets/material-poli/frasco-em-pp-boca-estreita.webp",
+    "imageAlt": "Frasco autoclavável de PP com boca estreita",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polipropileno-pp/frasco-em-pp-boca-estreita/frasco-em-pp-sem-graduacao-boca-estreita"
+  },
+  {
+    "id": "material-em-poli-frasco-graduado-em-pp-boca-estreita",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco graduado de PP com boca estreita",
+    "subtitle": "Material em poli",
+    "description": "Frasco autoclavável com graduação e abertura de 30 mm.",
+    "sourceName": "FRASCO EM PP BOCA ESTREITA 30MM - AUTOCLAVÁVEL - GRADUADO",
+    "aliases": [
+      "PL2350"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2350"
+      ]
+    ],
+    "variants": [
+      { "capacity": "125 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "125 mL a 1.000 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "125 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/frasco-em-polipropileno-graduado/frasco-em-polietileno-graduado",
+    "image": "assets/material-poli/frasco-graduado-em-pp-boca-estreita.webp",
+    "imageAlt": "Frasco graduado de PP com boca estreita",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/frasco-em-polipropileno-graduado/frasco-em-polietileno-graduado"
+  },
+  {
+    "id": "material-em-poli-frasco-em-pp-boca-larga",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco autoclavável de PP com boca larga",
+    "subtitle": "Material em poli",
+    "description": "Frasco autoclavável com abertura de 50 mm, disponível em três capacidades.",
+    "sourceName": "FRASCO EM PP BOCA LARGA 50MM",
+    "aliases": [
+      "PL2330"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2330"
+      ]
+    ],
+    "variants": [
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "250 mL a 1.000 mL",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "250 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polipropileno-pp/frasco-em-pp-boca-larga/frasco-em-pp-sem-graduacao-boca-larga",
+    "image": "assets/material-poli/frasco-em-pp-boca-larga.webp",
+    "imageAlt": "Frasco autoclavável de PP com boca larga",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polipropileno-pp/frasco-em-pp-boca-larga/frasco-em-pp-sem-graduacao-boca-larga"
+  },
+  {
+    "id": "material-em-poli-frasco-graduado-em-pp-boca-larga",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco graduado de PP com boca larga",
+    "subtitle": "Material em poli",
+    "description": "Frasco autoclavável com graduação e abertura de 50 mm.",
+    "sourceName": "FRASCO EM PP BOCA LARGA 50MM - AUTOCLAVÁVEL - GRADUADO",
+    "aliases": [
+      "PL2330"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2330"
+      ]
+    ],
+    "variants": [
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "250 mL a 1.000 mL",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "250 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polipropileno-pp/frasco-em-pp-boca-estreita/frasco-em-pp-graduado-boca-larga",
+    "image": "assets/material-poli/frasco-graduado-em-pp-boca-larga.webp",
+    "imageAlt": "Frasco graduado de PP com boca larga",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polipropileno-pp/frasco-em-pp-boca-estreita/frasco-em-pp-graduado-boca-larga"
+  },
+  {
+    "id": "material-em-poli-erlenmeyer-em-pp-sem-tampa",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Erlenmeyer de PP sem tampa",
+    "subtitle": "Material em poli",
+    "description": "Frasco cônico autoclavável para preparo e mistura de líquidos, na versão sem tampa.",
+    "sourceName": "FRASCO ERLEMEYER EM PP SEM TAMPA",
+    "aliases": [
+      "PL3900"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL3900"
+      ]
+    ],
+    "variants": [
+      { "capacity": "50 mL", "reference": "" },
+      { "capacity": "125 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "50 mL a 1.000 mL",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "50 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/frasco-erlenmeyer/frasco-erlenmeyer-em-polipropileno",
+    "image": "assets/material-poli/erlenmeyer-em-pp-sem-tampa.webp",
+    "imageAlt": "Erlenmeyer de PP sem tampa",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/frasco-erlenmeyer/frasco-erlenmeyer-em-polipropileno"
+  },
+  {
+    "id": "material-em-poli-erlenmeyer-em-pp-com-tampa",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Erlenmeyer de PP com tampa",
+    "subtitle": "Material em poli",
+    "description": "Frasco cônico autoclavável com tampa, disponível em cinco capacidades.",
+    "sourceName": "FRASCO ERLEMEYER EM PP COM TAMPA",
+    "aliases": [
+      "PL3920"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL3920"
+      ]
+    ],
+    "variants": [
+      { "capacity": "50 mL", "reference": "" },
+      { "capacity": "125 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "50 mL a 1.000 mL",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "50 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-erlenmeyer/frasco-erlenmeyer-em-polipropileno-com-tampa",
+    "image": "assets/material-poli/erlenmeyer-em-pp-com-tampa.webp",
+    "imageAlt": "Erlenmeyer de PP com tampa",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-erlenmeyer/frasco-erlenmeyer-em-polipropileno-com-tampa"
+  },
+  {
+    "id": "material-em-poli-frasco-pet-ambar-com-tampa-lacre",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco PET âmbar com tampa lacre",
+    "subtitle": "Material em poli",
+    "description": "Frasco âmbar com tampa lacre para acondicionar líquidos. A lista reúne cinco capacidades.",
+    "sourceName": "FRASCO PET ÂMBAR C/ TAMPA LACRE",
+    "aliases": [
+      "PL2375"
+    ],
+    "features": [
+      [
+        "Material",
+        "PET"
+      ],
+      [
+        "Modelo na lista",
+        "PL2375"
+      ]
+    ],
+    "variants": [
+      { "capacity": "60 mL", "reference": "" },
+      { "capacity": "120 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "60 mL a 1.000 mL",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "60 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-pet/frasco-pet-ambar",
+    "storeLabel": "Ver a linha na loja virtual"
+  },
+  {
+    "id": "material-em-poli-frasco-pet-cristal-com-tampa-lacre",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco PET cristal com tampa lacre",
+    "subtitle": "Material em poli",
+    "description": "Frasco transparente com tampa lacre, com opções de 60 mL a 1 L.",
+    "sourceName": "FRASCO PET CRISTAL C/ TAMPA LACRE",
+    "aliases": [
+      "PL2370"
+    ],
+    "features": [
+      [
+        "Material",
+        "PET"
+      ],
+      [
+        "Modelo na lista",
+        "PL2370"
+      ]
+    ],
+    "variants": [
+      { "capacity": "60 mL", "reference": "" },
+      { "capacity": "120 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "60 mL a 1.000 mL",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "60 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-pet/frasco-pet-cristal",
+    "storeLabel": "Ver a linha na loja virtual"
+  },
+  {
+    "id": "material-em-poli-funil-em-pe",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Funil em PE",
+    "subtitle": "Material em poli",
+    "description": "Funil de polietileno com diâmetro de 250 mm para transferência entre recipientes.",
+    "sourceName": "FUNIL EM PE",
+    "aliases": [
+      "PL1105"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL1105"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Ø 250 mm", "reference": "" }
+    ],
+    "range": "Ø 250 mm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "Ø 250 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/funil-em-polietileno-pe/funil-em-polietileno-pe-grande-diametro",
+    "image": "assets/material-poli/funil-em-pe.webp",
+    "imageAlt": "Funil em PE",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/funil-em-polietileno-pe/funil-em-polietileno-pe-grande-diametro"
+  },
+  {
+    "id": "material-em-poli-funil-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Funil em PP",
+    "subtitle": "Material em poli",
+    "description": "Funil para transferência de material entre recipientes, em quatro diâmetros.",
+    "sourceName": "FUNIL EM PP",
+    "aliases": [
+      "PL1100"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL1100"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Ø 50 mm", "reference": "" },
+      { "capacity": "Ø 85 mm", "reference": "" },
+      { "capacity": "Ø 100 mm", "reference": "" },
+      { "capacity": "Ø 125 mm", "reference": "" }
+    ],
+    "range": "Ø 50 mm a Ø 125 mm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "Ø 50 mm a Ø 125 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/funil-em-polipropileno/funil-em-polipropileno",
+    "image": "assets/material-poli/funil-em-pp.webp",
+    "imageAlt": "Funil em PP",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/funil-em-polipropileno/funil-em-polipropileno"
+  },
+  {
+    "id": "material-em-poli-grade-de-fixacao",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Grade de fixação",
+    "subtitle": "Material em poli",
+    "description": "Grade de 80 × 100 cm para pontos de fixação em montagens de bancada.",
+    "sourceName": "GRADE DE FIXAÇÃO",
+    "aliases": [
+      "PL3950"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PL3950"
+      ]
+    ],
+    "variants": [
+      { "capacity": "80 × 100 cm", "reference": "" }
+    ],
+    "range": "80 × 100 cm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "80 × 100 cm",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/grade-de-fixacao/grade-de-fixacao-em-aco-inox-80x100-cm",
+    "image": "assets/material-poli/grade-de-fixacao.webp",
+    "imageAlt": "Grade de fixação",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/grade-de-fixacao/grade-de-fixacao-em-aco-inox-80x100-cm"
+  },
+  {
+    "id": "material-em-poli-gral-com-pistilo-em-pe",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Gral com pistilo em PE",
+    "subtitle": "Material em poli",
+    "description": "Conjunto para triturar e misturar materiais sólidos manualmente. A lista indica dois volumes.",
+    "sourceName": "GRAL COM PISTILO EM PE",
+    "aliases": [
+      "PL2170"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2170"
+      ]
+    ],
+    "variants": [
+      { "capacity": "310 mL", "reference": "" },
+      { "capacity": "610 mL", "reference": "", "detail": "Sob consulta" }
+    ],
+    "range": "310 mL a 610 mL",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "310 mL a 610 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/gral-com-pistilo-em-polietileno-pe/gral-com-pistilo-em-polietileno-pe",
+    "image": "assets/material-poli/gral-com-pistilo-em-pe.webp",
+    "imageAlt": "Gral com pistilo em PE",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/gral-com-pistilo-em-polietileno-pe/gral-com-pistilo-em-polietileno-pe"
+  },
+  {
+    "id": "material-em-poli-garra-para-bureta",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Garra para bureta",
+    "subtitle": "Material em poli",
+    "description": "Garra para fixação em suporte, em versões para uma ou duas buretas.",
+    "sourceName": "GARRA PARA BURETA",
+    "aliases": [
+      "PL2835"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2835"
+      ]
+    ],
+    "variants": [
+      { "capacity": "1 bureta", "reference": "", "detail": "Garra simples · Sob consulta" },
+      { "capacity": "2 buretas", "reference": "", "detail": "Garra dupla · Sob consulta" }
+    ],
+    "range": "1 bureta a 2 buretas",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Configurações",
+    "availabilitySummary": "1 bureta a 2 buretas",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/garra-para-bureta.webp",
+    "imageAlt": "Garra para bureta",
+    "imageSource": "Material Poli 2.0.pdf, p. 7"
+  },
+  {
+    "id": "material-em-poli-jarra-graduada-em-pe",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Jarra industrial graduada em PE",
+    "subtitle": "Material em poli",
+    "description": "Jarra reforçada com graduação. A lista registra venda suspensa para os quatro volumes.",
+    "sourceName": "JARRA EM PE GRADUADA",
+    "aliases": [
+      "PL2100"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2100"
+      ]
+    ],
+    "variants": [
+      { "capacity": "1.000 mL", "reference": "", "detail": "Graduação de 50 mL · Venda suspensa na lista" },
+      { "capacity": "2.000 mL", "reference": "", "detail": "Graduação de 50 mL · Venda suspensa na lista" },
+      { "capacity": "3.000 mL", "reference": "", "detail": "Graduação de 100 mL · Venda suspensa na lista" },
+      { "capacity": "5.000 mL", "reference": "", "detail": "Graduação de 100 mL · Venda suspensa na lista" }
+    ],
+    "range": "1 a 5 L · Venda suspensa na lista",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "1 a 5 L · Venda suspensa na lista",
+    "variantNote": "A lista registra venda suspensa para todas as capacidades.",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/jarra-em-polietileno-pe",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/jarra-graduada-em-pe.webp",
+    "imageAlt": "Jarra industrial graduada em PE",
+    "imageSource": "Material Poli 2.0.pdf, p. 7"
+  },
+  {
+    "id": "material-em-poli-jarra-graduada-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Jarra graduada em PP",
+    "subtitle": "Material em poli",
+    "description": "Jarra graduada para medir e transferir líquidos. Confira a subdivisão de cada capacidade.",
+    "sourceName": "JARRA EM PP GRADUADA",
+    "aliases": [
+      "PL2110"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2110"
+      ]
+    ],
+    "variants": [
+      { "capacity": "350 mL", "reference": "", "detail": "Graduação de 50 mL" },
+      { "capacity": "600 mL", "reference": "", "detail": "Graduação de 50 mL" },
+      { "capacity": "1.000 mL", "reference": "", "detail": "Graduação de 100 mL" },
+      { "capacity": "2.000 mL", "reference": "", "detail": "Graduação de 100 mL" },
+      { "capacity": "4.000 mL", "reference": "", "detail": "Graduação de 100 mL" }
+    ],
+    "range": "350 mL a 4.000 mL",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "350 mL a 4.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/jarra-polipropileno-graduada/jarra-em-polipropileno-graduada",
+    "image": "assets/material-poli/jarra-graduada-em-pp.webp",
+    "imageAlt": "Jarra graduada em PP",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/jarra-polipropileno-graduada/jarra-em-polipropileno-graduada"
+  },
+  {
+    "id": "material-em-poli-lava-olhos-de-emergencia",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Lava-olhos de emergência",
+    "subtitle": "Material em poli",
+    "description": "Recipiente de 500 mL nas versões com ou sem base, conforme a lista.",
+    "sourceName": "LAVA OLHO DE EMERGÊNCIA",
+    "aliases": [
+      "PL2240"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2240"
+      ]
+    ],
+    "variants": [
+      { "capacity": "500 mL", "reference": "", "detail": "Sem base" },
+      { "capacity": "500 mL", "reference": "", "detail": "Com base" }
+    ],
+    "range": "500 mL",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "500 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/lava-olho-de-emergencia/lava-olho-de-emergencia",
+    "image": "assets/material-poli/lava-olhos-de-emergencia.webp",
+    "imageAlt": "Lava-olhos de emergência",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/lava-olho-de-emergencia/lava-olho-de-emergencia"
+  },
+  {
+    "id": "material-em-poli-lavador-automatico-de-pipetas",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Lavador automático de pipetas em PVC",
+    "subtitle": "Material em poli",
+    "description": "Conjunto com dois depósitos de limpeza, cesto perfurado e depósito sifão.",
+    "sourceName": "LAVADOR AUTOMÁTICO DE PIPETAS",
+    "aliases": [
+      "PL2730"
+    ],
+    "features": [
+      [
+        "Material",
+        "PVC"
+      ],
+      [
+        "Modelo na lista",
+        "PL2730"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Conjunto de 4 peças", "reference": "", "detail": "2 depósitos para solução de limpeza, cesto perfurado e depósito sifão · Sob consulta" }
+    ],
+    "range": "Conjunto de 4 peças",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Composição do conjunto",
+    "availabilitySummary": "Conjunto de 4 peças",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/lavador-automatico-de-pipetas.webp",
+    "imageAlt": "Lavador automático de pipetas em PVC",
+    "imageSource": "Material Poli 2.0.pdf, p. 8"
+  },
+  {
+    "id": "material-em-poli-pescador-para-barras-magneticas",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Pescador para barras magnéticas",
+    "subtitle": "Material em poli",
+    "description": "Utensílio de 8 × 350 mm para retirar barras magnéticas de recipientes.",
+    "sourceName": "PESCADOR PARA BARRAS MAGNÉTICAS",
+    "aliases": [
+      "PL2525"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2525"
+      ]
+    ],
+    "variants": [
+      { "capacity": "8 × 350 mm", "reference": "" }
+    ],
+    "range": "8 × 350 mm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "8 × 350 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/pescador-para-barras-magneticas.webp",
+    "imageAlt": "Pescador para barras magnéticas",
+    "imageSource": "Material Poli 2.0.pdf, p. 8"
+  },
+  {
+    "id": "material-em-poli-pisseta-colorida-em-pe",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Pisseta colorida em PE",
+    "subtitle": "Material em poli",
+    "description": "Frasco lavador em duas capacidades e quatro cores para diferenciar os recipientes.",
+    "sourceName": "PISSSETA COLORIDA EM PE",
+    "aliases": [
+      "PL2290"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2290"
+      ]
+    ],
+    "variants": [
+      { "capacity": "250 mL", "reference": "", "detail": "Vermelha, verde, azul ou amarela" },
+      { "capacity": "500 mL", "reference": "", "detail": "Vermelha, verde, azul ou amarela" }
+    ],
+    "range": "250 mL a 500 mL",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "250 mL a 500 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pisseta-polietileno-colorida",
+    "image": "assets/material-poli/pisseta-colorida-em-pe.webp",
+    "imageAlt": "Pisseta colorida em PE",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pisseta-polietileno-colorida"
+  },
+  {
+    "id": "material-em-poli-pisseta-com-classificacao-de-risco",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Pisseta com classificação de risco",
+    "subtitle": "Material em poli",
+    "description": "Frasco lavador de 500 mL com identificação por diamante de Hommel. Consulte a rotulagem desejada.",
+    "sourceName": "PISSETA COM CLASSIFICAÇÃO DE RISCO",
+    "aliases": [
+      "PL2255"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2255"
+      ]
+    ],
+    "variants": [
+      { "capacity": "500 mL", "reference": "", "detail": "Rótulos para etanol, metanol, isopropanol, acetona, óleo, água destilada, xileno, tolueno, éter etílico, álcool ou solvente" }
+    ],
+    "range": "500 mL",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "500 mL",
+    "variantNote": "Consulte a equipe sobre a rotulagem e a compatibilidade do frasco com o produto.",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pisseta-com-classificacao-de-risco/pisseta-com-classificacao-de-risco",
+    "image": "assets/material-poli/pisseta-com-classificacao-de-risco.webp",
+    "imageAlt": "Pisseta com classificação de risco",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pisseta-com-classificacao-de-risco/pisseta-com-classificacao-de-risco"
+  },
+  {
+    "id": "material-em-poli-pisseta-especifica-de-produtos",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Pisseta específica de produtos",
+    "subtitle": "Material em poli",
+    "description": "Frasco lavador de 500 mL com identificação para diferentes produtos.",
+    "sourceName": "PISSETA ESPECÍFICA DE PRODUTOS",
+    "aliases": [
+      "PL2250"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2250"
+      ]
+    ],
+    "variants": [
+      { "capacity": "500 mL", "reference": "", "detail": "Rótulos para água destilada, metanol, álcool, acetona, detergente ou hexano" }
+    ],
+    "range": "500 mL",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "500 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pisseta-especifica-de-produtos/pisseta-especifica-de-produtos",
+    "image": "assets/material-poli/pisseta-especifica-de-produtos.webp",
+    "imageAlt": "Pisseta específica de produtos",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pisseta-especifica-de-produtos/pisseta-especifica-de-produtos"
+  },
+  {
+    "id": "material-em-poli-pisseta-em-pe-sem-graduacao",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Pisseta de PE sem graduação",
+    "subtitle": "Material em poli",
+    "description": "Frasco lavador sem escala, disponível em quatro volumes.",
+    "sourceName": "PISSETA SEM GRADUAÇÃO EM PE",
+    "aliases": [
+      "PL2200"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2200"
+      ]
+    ],
+    "variants": [
+      { "capacity": "125 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "125 mL a 1.000 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "125 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pisseta-em-polietileno-sem-graduacao",
+    "image": "assets/material-poli/pisseta-em-pe-sem-graduacao.webp",
+    "imageAlt": "Pisseta de PE sem graduação",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pisseta-em-polietileno-sem-graduacao"
+  },
+  {
+    "id": "material-em-poli-pisseta-graduada-em-pe",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Pisseta graduada em PE",
+    "subtitle": "Material em poli",
+    "description": "Frasco lavador com escala de volume e quatro capacidades.",
+    "sourceName": "PISSETA GRADUADA EM PE",
+    "aliases": [
+      "PL2210"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2210"
+      ]
+    ],
+    "variants": [
+      { "capacity": "125 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "125 mL a 1.000 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "125 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/pisseta-polietileno-graduada/pisseta-em-polietileno-graduada",
+    "image": "assets/material-poli/pisseta-graduada-em-pe.webp",
+    "imageAlt": "Pisseta graduada em PE",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/pisseta-polietileno-graduada/pisseta-em-polietileno-graduada"
+  },
+  {
+    "id": "material-em-poli-pisseta-autoclavavel-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Pisseta de PP autoclavável",
+    "subtitle": "Material em poli",
+    "description": "Pisseta de 500 mL nas versões com ou sem base.",
+    "sourceName": "PISSETA EM PP AUTOCLAVÁVEL",
+    "aliases": [
+      "PL2230"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2230"
+      ]
+    ],
+    "variants": [
+      { "capacity": "500 mL", "reference": "", "detail": "Sem base" },
+      { "capacity": "500 mL", "reference": "", "detail": "Com base" }
+    ],
+    "range": "500 mL",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "500 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pisseta-em-polipropileno-pp",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/pisseta-autoclavavel-em-pp.webp",
+    "imageAlt": "Pisseta de PP autoclavável",
+    "imageSource": "Material Poli 2.0.pdf, p. 8",
+    "imageCaption": "Foto de referência da versão com base."
+  },
+  {
+    "id": "material-em-poli-pinca-para-membranas",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Pinça para membranas e papel filtro",
+    "subtitle": "Material em poli",
+    "description": "Pinça para posicionar e movimentar membranas e papel filtro.",
+    "sourceName": "PINÇA",
+    "aliases": [
+      "PL3510"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL3510"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Para membranas e papel filtro", "reference": "" }
+    ],
+    "range": "Para membranas e papel filtro",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "Para membranas e papel filtro",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pinca",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/pinca-para-membranas.webp",
+    "imageAlt": "Pinça para membranas e papel filtro",
+    "imageSource": "Material Poli 2.0.pdf, p. 8"
+  },
+  {
+    "id": "material-em-poli-pipeta-sorologica-descartavel",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Pipeta sorológica descartável",
+    "subtitle": "Material em poli",
+    "description": "Pipeta para transferência de líquidos, com cinco capacidades na lista.",
+    "sourceName": "PIPETA SOROLOGICA DESCARTAVEL",
+    "aliases": [
+      "PL1015"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL1015"
+      ]
+    ],
+    "variants": [
+      { "capacity": "1 mL", "reference": "", "detail": "Sob consulta" },
+      { "capacity": "5 mL", "reference": "", "detail": "Sob consulta" },
+      { "capacity": "10 mL", "reference": "", "detail": "Sob consulta" },
+      { "capacity": "25 mL", "reference": "", "detail": "Sob consulta" },
+      { "capacity": "50 mL", "reference": "", "detail": "Sob consulta" }
+    ],
+    "range": "1 mL a 50 mL",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "1 mL a 50 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pipeta-descartavel",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/pipeta-sorologica-descartavel.webp",
+    "imageAlt": "Pipeta sorológica descartável",
+    "imageSource": "Material Poli 2.0.pdf, p. 8"
+  },
+  {
+    "id": "material-em-poli-pisseta-ambar-em-pe",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Pisseta âmbar em PE",
+    "subtitle": "Material em poli",
+    "description": "Frasco lavador âmbar, disponível em volumes de 125 mL a 1 L.",
+    "sourceName": "PISSETA ÂMBAR EM PE",
+    "aliases": [
+      "PL2220"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2220"
+      ]
+    ],
+    "variants": [
+      { "capacity": "125 mL", "reference": "" },
+      { "capacity": "250 mL", "reference": "" },
+      { "capacity": "500 mL", "reference": "" },
+      { "capacity": "1.000 mL", "reference": "" }
+    ],
+    "range": "125 mL a 1.000 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "125 mL a 1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pisseta-em-polietileno-pe/pisseta-ambar-em-polietileno-pe",
+    "image": "assets/material-poli/pisseta-ambar-em-pe.webp",
+    "imageAlt": "Pisseta âmbar em PE",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pisseta-em-polietileno-pe/pisseta-ambar-em-polietileno-pe"
+  },
+  {
+    "id": "material-em-poli-proveta-autoclavavel-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Proveta de PP autoclavável",
+    "subtitle": "Material em poli",
+    "description": "Proveta para medir volumes. Cada capacidade traz a respectiva subdivisão da escala.",
+    "sourceName": "PROVETAS EM PP AUTOCLAVÁVEL",
+    "aliases": [
+      "PL0900"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL0900"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 mL", "reference": "", "detail": "Graduação de 0,2 mL" },
+      { "capacity": "25 mL", "reference": "", "detail": "Graduação de 0,5 mL" },
+      { "capacity": "50 mL", "reference": "", "detail": "Graduação de 1 mL" },
+      { "capacity": "100 mL", "reference": "", "detail": "Graduação de 1 mL" },
+      { "capacity": "250 mL", "reference": "", "detail": "Graduação de 2 mL" },
+      { "capacity": "500 mL", "reference": "", "detail": "Graduação de 10 mL" },
+      { "capacity": "1.000 mL", "reference": "", "detail": "Graduação de 10 mL" },
+      { "capacity": "2.000 mL", "reference": "", "detail": "Graduação de 20 mL" }
+    ],
+    "range": "10 mL a 2.000 mL",
+    "optionCount": "8 opções",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "10 mL a 2.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/proveta-polipropileno-graduada/proveta-em-polipropileno-graduada",
+    "image": "assets/material-poli/proveta-autoclavavel-em-pp.webp",
+    "imageAlt": "Proveta de PP autoclavável",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/proveta-polipropileno-graduada/proveta-em-polipropileno-graduada"
+  },
+  {
+    "id": "material-em-poli-repipetador-com-frasco-plastico",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Repipetador de PP com frasco plástico",
+    "subtitle": "Material em poli",
+    "description": "Repipetador regulável de 1 a 20 mL com frasco translúcido de 1 L.",
+    "sourceName": "REPIPETADOR EM PP REGULÁVEL DE 1 À 20 ML",
+    "aliases": [
+      "PL3600"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP ou PE no frasco"
+      ],
+      [
+        "Modelo na lista",
+        "PL3600"
+      ]
+    ],
+    "variants": [
+      { "capacity": "1 a 20 mL", "reference": "", "detail": "Regulável · Frasco translúcido de PP ou PE de 1 L" }
+    ],
+    "range": "1 a 20 mL",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Regulagem e frasco",
+    "availabilitySummary": "1 a 20 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/repipetador-em-polipropileno-pp/repipetador-em-polipropileno-regulavel-de-1-a-20-ml-pp-ou-pe",
+    "image": "assets/material-poli/repipetador-com-frasco-plastico.webp",
+    "imageAlt": "Repipetador de PP com frasco plástico",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/repipetador-em-polipropileno-pp/repipetador-em-polipropileno-regulavel-de-1-a-20-ml-pp-ou-pe"
+  },
+  {
+    "id": "material-em-poli-repipetador-com-frasco-de-vidro",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Repipetador de PP com frasco de vidro transparente",
+    "subtitle": "Material em poli",
+    "description": "Repipetador de PP acompanhado de frasco transparente de 1 L.",
+    "sourceName": "REPIPETADOR EM PP",
+    "aliases": [
+      "PL3610"
+    ],
+    "features": [
+      [
+        "Material",
+        "Vidro no frasco"
+      ],
+      [
+        "Modelo na lista",
+        "PL3610"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Frasco de 1 L", "reference": "", "detail": "Vidro transparente" }
+    ],
+    "range": "Frasco de 1 L",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "Frasco de 1 L",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/repipetador-em-polipropileno-pp/repipetador-em-polipropileno-regulavel-de-1-a-20-ml-pp-ou-pe",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/repipetador-com-frasco-de-vidro.webp",
+    "imageAlt": "Repipetador de PP com frasco de vidro transparente",
+    "imageSource": "Material Poli 2.0.pdf, p. 9",
+    "imageCaption": "Foto de referência da linha de repipetadores com frasco de vidro."
+  },
+  {
+    "id": "material-em-poli-repipetador-com-frasco-de-vidro-ambar",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Repipetador de PP com frasco de vidro âmbar",
+    "subtitle": "Material em poli",
+    "description": "Repipetador de PP acompanhado de frasco âmbar de 1 L.",
+    "sourceName": "REPIPETADOR EM PP",
+    "aliases": [
+      "PL3620"
+    ],
+    "features": [
+      [
+        "Material",
+        "Vidro âmbar no frasco"
+      ],
+      [
+        "Modelo na lista",
+        "PL3620"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Frasco de 1 L", "reference": "", "detail": "Vidro âmbar" }
+    ],
+    "range": "Frasco de 1 L",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Capacidades e opções",
+    "availabilitySummary": "Frasco de 1 L",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/repipetador-em-polipropileno-pp/repipetador-em-polipropileno-regulavel-de-1-a-20-ml-pp-ou-pe",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/repipetador-com-frasco-de-vidro-ambar.webp",
+    "imageAlt": "Repipetador de PP com frasco de vidro âmbar",
+    "imageSource": "Material Poli 2.0.pdf, p. 9",
+    "imageCaption": "Foto de referência da linha de repipetadores com frasco de vidro."
+  },
+  {
+    "id": "material-em-poli-suporte-para-cone-imhoff",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Suporte para cone Imhoff",
+    "subtitle": "Material em poli",
+    "description": "Suporte para dois ou três cones Imhoff. Compare as versões por material.",
+    "sourceName": "SUPORTE DE CONE DE INHOF",
+    "aliases": [
+      "PL2900"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP ou acrílico"
+      ],
+      [
+        "Modelo na lista",
+        "PL2900"
+      ]
+    ],
+    "variants": [
+      { "capacity": "2 cones", "reference": "", "detail": "PP" },
+      { "capacity": "3 cones", "reference": "", "detail": "PP" },
+      { "capacity": "2 cones", "reference": "", "detail": "Acrílico" },
+      { "capacity": "3 cones", "reference": "", "detail": "Acrílico" }
+    ],
+    "range": "Para 2 ou 3 cones",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidade e material",
+    "availabilitySummary": "Para 2 ou 3 cones",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/suporte-de-cone-inhof/suporte-de-cone-inhoff",
+    "image": "assets/material-poli/suporte-para-cone-imhoff.webp",
+    "imageAlt": "Suporte para cone Imhoff",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/suporte-de-cone-inhof/suporte-de-cone-inhoff"
+  },
+  {
+    "id": "material-em-poli-suporte-para-densimetros",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Suporte para densímetros",
+    "subtitle": "Material em poli",
+    "description": "Suporte de bancada para acomodar seis ou doze densímetros.",
+    "sourceName": "SUPORTE PARA DENSÍMETRO",
+    "aliases": [
+      "PL2770"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2770"
+      ]
+    ],
+    "variants": [
+      { "capacity": "6 densímetros", "reference": "" },
+      { "capacity": "12 densímetros", "reference": "" }
+    ],
+    "range": "6 densímetros a 12 densímetros",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "6 densímetros a 12 densímetros",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/suporte-para-densimetros/suporte-para-densimetros",
+    "image": "assets/material-poli/suporte-para-densimetros.webp",
+    "imageAlt": "Suporte para densímetros",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/suporte-para-densimetros/suporte-para-densimetros"
+  },
+  {
+    "id": "material-em-poli-suporte-para-eletrodos",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Suporte para eletrodos",
+    "subtitle": "Material em poli",
+    "description": "Suporte com base de polipropileno e haste de inox para dois eletrodos.",
+    "sourceName": "SUPORTE PARA ELETRODO",
+    "aliases": [
+      "PL2850"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP e aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PL2850"
+      ]
+    ],
+    "variants": [
+      { "capacity": "2 eletrodos", "reference": "", "detail": "Base de PP e haste de inox" }
+    ],
+    "range": "2 eletrodos",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "2 eletrodos",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/suporte-para-eletrodos.webp",
+    "imageAlt": "Suporte para eletrodos",
+    "imageSource": "Material Poli 2.0.pdf, p. 9"
+  },
+  {
+    "id": "material-em-poli-suporte-para-espatulas-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Suporte para espátulas em PP",
+    "subtitle": "Material em poli",
+    "description": "Organizador de bancada para dez espátulas.",
+    "sourceName": "SUPORTE PARA ESPATULAS EM PP",
+    "aliases": [
+      "PL2670"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2670"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 espátulas", "reference": "" }
+    ],
+    "range": "10 espátulas",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "10 espátulas",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/suporte-para-espatulas-em-pp.webp",
+    "imageAlt": "Suporte para espátulas em PP",
+    "imageSource": "Material Poli 2.0.pdf, p. 9"
+  },
+  {
+    "id": "material-em-poli-suporte-para-butirrometros-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Suporte para butirômetros em PP",
+    "subtitle": "Material em poli",
+    "description": "Suporte com opções para seis, doze ou vinte e quatro butirômetros.",
+    "sourceName": "SUPORTE EM PP PARA BUTIRÔMETRO",
+    "aliases": [
+      "PL2276"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2276"
+      ]
+    ],
+    "variants": [
+      { "capacity": "6 peças", "reference": "" },
+      { "capacity": "12 peças", "reference": "" },
+      { "capacity": "24 peças", "reference": "" }
+    ],
+    "range": "6 peças a 24 peças",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "6 peças a 24 peças",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/suporte-para-butirrometros-em-pp.webp",
+    "imageAlt": "Suporte para butirômetros em PP",
+    "imageSource": "Material Poli 2.0.pdf, p. 10"
+  },
+  {
+    "id": "material-em-poli-suporte-para-quatro-funis-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Suporte para quatro funis em PP",
+    "subtitle": "Material em poli",
+    "description": "Suporte com regulagem de altura, também indicado na lista para funis de separação.",
+    "sourceName": "SUPORTE PARA 4 FUNIS EM PP",
+    "aliases": [
+      "PL1150"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL1150"
+      ]
+    ],
+    "variants": [
+      { "capacity": "4 funis", "reference": "", "detail": "Regulagem de altura · Também para funil de separação" }
+    ],
+    "range": "4 funis",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "4 funis",
+    "variantNote": "Medidas especiais sob consulta.",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/suporte-para-4-funis-em-polipropileno-pp/suporte-para-4-funis-em-polipropileno-pp",
+    "image": "assets/material-poli/suporte-para-quatro-funis-em-pp.webp",
+    "imageAlt": "Suporte para quatro funis em PP",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/suporte-para-4-funis-em-polipropileno-pp/suporte-para-4-funis-em-polipropileno-pp"
+  },
+  {
+    "id": "material-em-poli-suporte-giratorio-para-pipetas-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Suporte giratório para pipetas em PP",
+    "subtitle": "Material em poli",
+    "description": "Organizador giratório em duas capacidades de armazenamento.",
+    "sourceName": "SUPORTE GIRATÓRIO P/ PIPETAS EM PP",
+    "aliases": [
+      "PL2700"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2700"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 pipetas", "reference": "" },
+      { "capacity": "64 pipetas", "reference": "" }
+    ],
+    "range": "12 pipetas a 64 pipetas",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "12 pipetas a 64 pipetas",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/suporte-giratorio-para-pipetas-em-polipropileno-pp/suporte-giratorio-para-pipetas-em-polipropileno-pp",
+    "image": "assets/material-poli/suporte-giratorio-para-pipetas-em-pp.webp",
+    "imageAlt": "Suporte giratório para pipetas em PP",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/suporte-giratorio-para-pipetas-em-polipropileno-pp/suporte-giratorio-para-pipetas-em-polipropileno-pp"
+  },
+  {
+    "id": "material-em-poli-suporte-horizontal-para-pipetas-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Suporte horizontal para pipetas em PP",
+    "subtitle": "Material em poli",
+    "description": "Suporte para acomodar até dez pipetas na horizontal.",
+    "sourceName": "SUPORTE HORIZONTAL P/PIPETAS EM PP",
+    "aliases": [
+      "PL2710"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2710"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 pipetas", "reference": "" }
+    ],
+    "range": "10 pipetas",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "10 pipetas",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/suporte-horizontal-para-pipetas-em-pp.webp",
+    "imageAlt": "Suporte horizontal para pipetas em PP",
+    "imageSource": "Material Poli 2.0.pdf, p. 10"
+  },
+  {
+    "id": "material-em-poli-suporte-para-secagem-de-vidrarias",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Suporte para secagem de vidrarias em PP",
+    "subtitle": "Material em poli",
+    "description": "Suporte para secagem com quatro combinações de dimensões e posições. A canaleta é opcional.",
+    "sourceName": "SUPORTE P/SECAGEM DE VIDRARIAS EM PP",
+    "aliases": [
+      "PL2950"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2950"
+      ]
+    ],
+    "variants": [
+      { "capacity": "16 peças", "reference": "", "detail": "33 × 33 cm" },
+      { "capacity": "25 peças", "reference": "", "detail": "50 × 50 cm" },
+      { "capacity": "35 peças", "reference": "", "detail": "50 × 68 cm" },
+      { "capacity": "72 peças", "reference": "", "detail": "45 × 68 cm" },
+      { "capacity": "Canaleta", "reference": "", "detail": "Opcional" }
+    ],
+    "range": "De 16 a 72 posições",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Dimensões e acessórios",
+    "availabilitySummary": "De 16 a 72 posições",
+    "variantNote": "Medidas especiais sob consulta.",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/suporte-polipropileno/suporte-para-secagem-de-vidrarias-em-polipropileno",
+    "image": "assets/material-poli/suporte-para-secagem-de-vidrarias.webp",
+    "imageAlt": "Suporte para secagem de vidrarias em PP",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/suporte-polipropileno/suporte-para-secagem-de-vidrarias-em-polipropileno"
+  },
+  {
+    "id": "material-em-poli-suporte-para-termometros-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Suporte para termômetros em PP",
+    "subtitle": "Material em poli",
+    "description": "Organizador de bancada com 24 posições para termômetros.",
+    "sourceName": "SUPORTE EM PP PARA TERMÔMETRO",
+    "aliases": [
+      "PL2760"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2760"
+      ]
+    ],
+    "variants": [
+      { "capacity": "24 termômetros", "reference": "" }
+    ],
+    "range": "24 termômetros",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "24 termômetros",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/suporte-para-termometros/suporte-em-polipropileno-pp-para-termometros",
+    "image": "assets/material-poli/suporte-para-termometros-em-pp.webp",
+    "imageAlt": "Suporte para termômetros em PP",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/suporte-para-termometros/suporte-em-polipropileno-pp-para-termometros"
+  },
+  {
+    "id": "material-em-poli-suporte-para-tubos-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Suporte para tubos de ensaio em PP",
+    "subtitle": "Material em poli",
+    "description": "Suporte autoclavável para tubos de 13 a 22 mm, com quatro capacidades.",
+    "sourceName": "SUPORTE P/ TUBOS DE ENSAIO E OUTROS EM PP",
+    "aliases": [
+      "PL2790"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2790"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 tubos", "reference": "", "detail": "Para tubos de Ø 13 a 22 mm" },
+      { "capacity": "24 tubos", "reference": "", "detail": "Para tubos de Ø 13 a 22 mm" },
+      { "capacity": "40 tubos", "reference": "", "detail": "Para tubos de Ø 13 a 22 mm" },
+      { "capacity": "60 tubos", "reference": "", "detail": "Para tubos de Ø 13 a 22 mm" }
+    ],
+    "range": "12 tubos a 60 tubos",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "12 tubos a 60 tubos",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/suporte-para-tubos-de-ensaio",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/suporte-para-tubos-em-pp.webp",
+    "imageAlt": "Suporte para tubos de ensaio em PP",
+    "imageSource": "Material Poli 2.0.pdf, p. 10"
+  },
+  {
+    "id": "material-em-poli-suporte-para-tubos-em-acrilico",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Suporte para tubos de ensaio em acrílico",
+    "subtitle": "Material em poli",
+    "description": "Organizador de tubos com versões de 12, 24, 40 ou 60 posições.",
+    "sourceName": "SUPORTE P/ TUBOS DE ENSAIO E OUTROS EM acrilico",
+    "aliases": [
+      "PL2793"
+    ],
+    "features": [
+      [
+        "Material",
+        "Acrílico"
+      ],
+      [
+        "Modelo na lista",
+        "PL2793"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 tubos", "reference": "" },
+      { "capacity": "24 tubos", "reference": "" },
+      { "capacity": "40 tubos", "reference": "" },
+      { "capacity": "60 tubos", "reference": "" }
+    ],
+    "range": "12 tubos a 60 tubos",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "12 tubos a 60 tubos",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/suporte-para-tubos-de-ensaio",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/suporte-para-tubos-em-acrilico.webp",
+    "imageAlt": "Suporte para tubos de ensaio em acrílico",
+    "imageSource": "Material Poli 2.0.pdf, p. 10"
+  },
+  {
+    "id": "material-em-poli-torneira-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Torneira em PP",
+    "subtitle": "Material em poli",
+    "description": "Torneira reta com duas ou três vias e furos de 2 ou 4 mm.",
+    "sourceName": "TORNEIRA EM PP",
+    "aliases": [
+      "PL3100"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL3100"
+      ]
+    ],
+    "variants": [
+      { "capacity": "2 vias", "reference": "", "detail": "Furo Ø 2 mm" },
+      { "capacity": "2 vias", "reference": "", "detail": "Furo Ø 4 mm" },
+      { "capacity": "3 vias", "reference": "", "detail": "Furo Ø 2 mm" },
+      { "capacity": "3 vias", "reference": "", "detail": "Furo Ø 4 mm" }
+    ],
+    "range": "2 ou 3 vias",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Vias e diâmetros",
+    "availabilitySummary": "2 ou 3 vias",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/torneira-em-polipropileno-pp",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/torneira-em-pp.webp",
+    "imageAlt": "Torneira em PP",
+    "imageSource": "Material Poli 2.0.pdf, p. 10"
+  },
+  {
+    "id": "material-em-poli-tubo-de-ensaio-5-ml",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Tubo de ensaio de 5 mL",
+    "subtitle": "Material em poli",
+    "description": "Tubo de 12 × 75 mm em embalagem com 100 unidades. A lista distingue material e tampa.",
+    "sourceName": "TUBO DE ENSAIO",
+    "aliases": [
+      "PL2795"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP ou PS"
+      ],
+      [
+        "Modelo na lista",
+        "PL2795"
+      ]
+    ],
+    "variants": [
+      { "capacity": "PP translúcido", "reference": "", "detail": "Sem tampa · Sob consulta" },
+      { "capacity": "PP translúcido", "reference": "", "detail": "Com tampa · Sob consulta" },
+      { "capacity": "PS transparente", "reference": "", "detail": "Sem tampa · Sob consulta" },
+      { "capacity": "PS transparente", "reference": "", "detail": "Com tampa · Sob consulta" }
+    ],
+    "range": "5 mL · 12 × 75 mm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Materiais e tampas",
+    "availabilitySummary": "5 mL · 12 × 75 mm",
+    "variantNote": "Embalagem com 100 unidades. Dimensões de 12 × 75 mm.",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/tubo-de-ensaio-5-ml.webp",
+    "imageAlt": "Tubo de ensaio de 5 mL",
+    "imageSource": "Material Poli 2.0.pdf, p. 10"
+  },
+  {
+    "id": "material-em-poli-tubo-de-ensaio-10-ml",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Tubo de ensaio de 10 mL",
+    "subtitle": "Material em poli",
+    "description": "Tubo de 15 × 100 mm em embalagem com 100 unidades. A lista distingue material e tampa.",
+    "sourceName": "TUBO DE ENSAIO 10 ml",
+    "aliases": [
+      "PL2796"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP ou PS"
+      ],
+      [
+        "Modelo na lista",
+        "PL2796"
+      ]
+    ],
+    "variants": [
+      { "capacity": "PP translúcido", "reference": "", "detail": "Sem tampa · Sob consulta" },
+      { "capacity": "PP translúcido", "reference": "", "detail": "Com tampa · Sob consulta" },
+      { "capacity": "PS transparente", "reference": "", "detail": "Sem tampa · Sob consulta" },
+      { "capacity": "PS transparente", "reference": "", "detail": "Com tampa · Sob consulta" }
+    ],
+    "range": "10 mL · 15 × 100 mm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Materiais e tampas",
+    "availabilitySummary": "10 mL · 15 × 100 mm",
+    "variantNote": "Embalagem com 100 unidades. Dimensões de 15 × 100 mm.",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/tubo-de-ensaio-10-ml.webp",
+    "imageAlt": "Tubo de ensaio de 10 mL",
+    "imageSource": "Material Poli 2.0.pdf, p. 11"
+  },
+  {
+    "id": "material-em-poli-vidro-de-relogio-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Vidro de relógio em PP",
+    "subtitle": "Material em poli",
+    "description": "Peça côncava de polipropileno para apoiar ou cobrir amostras, com dez diâmetros na lista.",
+    "sourceName": "VIDRO DE RELÓGIO EM PP",
+    "aliases": [
+      "PL2400"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2400"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Ø 70 mm", "reference": "" },
+      { "capacity": "Ø 90 mm", "reference": "" },
+      { "capacity": "Ø 110 mm", "reference": "" },
+      { "capacity": "Ø 120 mm", "reference": "" },
+      { "capacity": "Ø 150 mm", "reference": "" },
+      { "capacity": "Ø 160 mm", "reference": "" },
+      { "capacity": "Ø 180 mm", "reference": "" },
+      { "capacity": "Ø 200 mm", "reference": "" },
+      { "capacity": "Ø 220 mm", "reference": "" },
+      { "capacity": "Ø 240 mm", "reference": "" }
+    ],
+    "range": "Ø 70 mm a Ø 240 mm",
+    "optionCount": "10 opções",
+    "availabilityLabel": "Medidas e opções",
+    "availabilitySummary": "Ø 70 mm a Ø 240 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/vidro-de-relogio-em-polipropileno-pp/vidro-de-relogio-em-pp",
+    "image": "assets/material-poli/vidro-de-relogio-em-pp.webp",
+    "imageAlt": "Vidro de relógio em PP",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/vidro-de-relogio-em-polipropileno-pp/vidro-de-relogio-em-pp"
+  },
+  {
+    "id": "material-em-poli-viscosimetro-copo-ford-em-pp",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Viscosímetro tipo Copo Ford em PP",
+    "subtitle": "Material em poli",
+    "description": "Copo de escoamento para avaliação de viscosidade, com opções de diâmetro e copo avulso.",
+    "sourceName": "VISCOSÍMETRO TIPO COPO FORD EM PP",
+    "aliases": [
+      "PL1800"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL1800"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Ø 2 mm", "reference": "" },
+      { "capacity": "Ø 3 mm", "reference": "" },
+      { "capacity": "Ø 4 mm", "reference": "" },
+      { "capacity": "Ø 5 mm", "reference": "" },
+      { "capacity": "Ø 6 mm", "reference": "" },
+      { "capacity": "Ø 8 mm", "reference": "" },
+      { "capacity": "Copo avulso", "reference": "", "detail": "Opcional" }
+    ],
+    "range": "Ø 2 a 8 mm e copo avulso",
+    "optionCount": "7 opções",
+    "availabilityLabel": "Diâmetros e acessórios",
+    "availabilitySummary": "Ø 2 a 8 mm e copo avulso",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/viscosimetro-tipo-copo-em-pp/viscosimetro-tipo-copo-ford-em-pp",
+    "image": "assets/material-poli/viscosimetro-copo-ford-em-pp.webp",
+    "imageAlt": "Viscosímetro tipo Copo Ford em PP",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/viscosimetro-tipo-copo-em-pp/viscosimetro-tipo-copo-ford-em-pp"
+  },
+  {
+    "id": "material-em-poli-tecido-picotado-em-rolo",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Tecido picotado em rolo de 25 m",
+    "subtitle": "Material em poli",
+    "description": "Rolo de tecido tipo Perfex com folhas de 50 × 50 cm. A lista indica três cores e suporte para o rolo.",
+    "sourceName": "TECIDO PICOTADO ROLO COM 25M",
+    "aliases": [
+      "PL3595"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL3595"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Rolo de 25 m", "reference": "", "detail": "Folhas de 50 × 50 cm · Laranja, branco ou verde" },
+      { "capacity": "Suporte", "reference": "", "detail": "Para rolo de 25 m" }
+    ],
+    "range": "Rolo de 25 m",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Rolo e suporte",
+    "availabilitySummary": "Rolo de 25 m",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/tecido-picotado-rolo",
+    "storeLabel": "Ver a linha na loja virtual",
+    "image": "assets/material-poli/tecido-picotado-em-rolo.webp",
+    "imageAlt": "Tecido picotado em rolo de 25 m",
+    "imageSource": "Material Poli 2.0.pdf, p. 11"
+  },
+  {
+    "id": "material-em-poli-frasco-em-pe-de-2-litros",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco de PE de 2 L",
+    "subtitle": "Material em poli",
+    "description": "Frasco de 2 L com referências distintas para a versão graduada e a versão sem graduação.",
+    "sourceName": "FRASCO EM PE CAP. 2000 ML",
+    "aliases": [
+      "PL2316 / PL2326",
+      "PL2316",
+      "PL2326"
+    ],
+    "features": [
+      [
+        "Material",
+        "PE"
+      ],
+      [
+        "Modelo na lista",
+        "PL2316 / PL2326"
+      ]
+    ],
+    "variants": [
+      { "capacity": "2 L", "reference": "2316", "detail": "Sem graduação" },
+      { "capacity": "2 L", "reference": "2326", "detail": "Graduado" }
+    ],
+    "range": "2 L",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Graduações e referências",
+    "availabilitySummary": "2 L",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polietileno-pe/frasco-em-polietileno/frasco-em-pe-cap-2000-ml-boca-estreita",
+    "image": "assets/material-poli/frasco-em-pe-de-2-litros.webp",
+    "imageAlt": "Frasco de PE de 2 L",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polietileno-pe/frasco-em-polietileno/frasco-em-pe-cap-2000-ml-boca-estreita",
+    "imageCaption": "Foto de referência dos frascos de 2 L."
+  },
+  {
+    "id": "material-em-poli-frasco-em-pp-de-2-litros",
+    "type": "material-em-poli",
+    "category": "Material em poli",
+    "name": "Frasco de PP autoclavável de 2 L",
+    "subtitle": "Material em poli",
+    "description": "Frasco autoclavável de 2 L com referências distintas para as duas versões de graduação.",
+    "sourceName": "FRASCO EM PP CAP. 2000 ML AUTOCLAVÁVEL",
+    "aliases": [
+      "PL2336 / PL2346",
+      "PL2336",
+      "PL2346"
+    ],
+    "features": [
+      [
+        "Material",
+        "PP"
+      ],
+      [
+        "Modelo na lista",
+        "PL2336 / PL2346"
+      ]
+    ],
+    "variants": [
+      { "capacity": "2 L", "reference": "2336", "detail": "Sem graduação" },
+      { "capacity": "2 L", "reference": "2346", "detail": "Graduado" }
+    ],
+    "range": "2 L",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Graduações e referências",
+    "availabilitySummary": "2 L",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polipropileno-pp/frasco-em-pp-boca-estreita/frasco-em-pp-cap-2000-ml-boca-estreita",
+    "image": "assets/material-poli/frasco-em-pp-de-2-litros.webp",
+    "imageAlt": "Frasco de PP autoclavável de 2 L",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/frasco-em-polipropileno-pp/frasco-em-pp-boca-estreita/frasco-em-pp-cap-2000-ml-boca-estreita",
+    "imageCaption": "Foto de referência dos frascos de 2 L."
+  }
+]

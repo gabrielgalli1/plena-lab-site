@@ -1,14 +1,15 @@
-/* Consulta local, sem envio de dados ou dependência de servidor. */
+/* Consulta no navegador com dados estáticos carregados por categoria. */
 (() => {
   'use strict';
-  const products = window.PLENA_PRODUCTS;
   const search = document.querySelector('#pesquisa-produtos');
-  if (!Array.isArray(products) || !search) return;
-  const productsById = new Map(products.map(product => [product.id, product]));
-  const cards = [...document.querySelectorAll('[data-catalog-item]')].map(card => ({
-    card,
-    product: productsById.get(card.dataset.catalogItem)
-  }));
+  if (!search) return;
+  const productsById = new Map();
+  const loadedCategories = new Map();
+  const pendingCategories = new Map();
+  const staticCards = new Map([...document.querySelectorAll('[data-catalog-item]')].map(card => [
+    card.dataset.catalogItem, card
+  ]));
+  const cardTemplate = document.querySelector('[data-catalog-card-template]');
   const categories = new Map([...document.querySelectorAll('[data-open-category]')].map(link => [
     link.dataset.openCategory,
     { link, name: link.querySelector('h3').textContent }
@@ -17,9 +18,10 @@
     section,
     type: section.dataset.categoryGroup,
     grid: section.querySelector('.catalog-items'),
-    cards: [...section.querySelectorAll('[data-catalog-item]')],
     heading: section.querySelector('.catalog-group-heading')
   }));
+  const groupsByType = new Map(groups.map(group => [group.type, group]));
+  const categoryTypes = [...groupsByType.keys()];
   const listView = document.querySelector('[data-catalog-list-view]');
   const detailView = document.querySelector('[data-catalog-detail-view]');
   const details = [...document.querySelectorAll('[data-product-detail]')];
@@ -33,6 +35,9 @@
   const resultsTitle = resultsHeader.querySelector('h2');
   const count = document.querySelector('[data-catalog-count]');
   const empty = document.querySelector('[data-catalog-empty]');
+  const loadState = document.querySelector('[data-catalog-load-state]');
+  const loadMessage = loadState.querySelector('[data-catalog-load-message]');
+  const retryButton = loadState.querySelector('[data-catalog-retry]');
   const back = document.querySelector('[data-catalog-back]');
   const form = document.querySelector('.catalog-search-form');
   const searchLabel = form.querySelector('[data-search-label]');
@@ -45,9 +50,9 @@
   const capacityField = form.querySelector('[data-glass-capacity]');
   const capacitySelect = form.querySelector('#capacidade-vidrarias');
   const resetFamily = document.querySelector('[data-reset-family]');
-  const classAProducts = new Set(products.filter(p => p.type === 'vidrarias' && /\bclasse A\b/i.test(p.name)));
-  const classAFamilies = new Set([...classAProducts].map(p => p.family));
-  const matchLabels = new Map();
+  const classAProducts = new Set();
+  const classAFamilies = new Set();
+  const matchLabels = new WeakMap();
   const clearFilters = document.querySelector('[data-clear-filters]');
   const allCategories = document.querySelector('[data-all-categories]');
   const allCategoriesLabel = allCategories.querySelector('span');
@@ -62,7 +67,10 @@
   let lastFocusedLink = null;
   let lastSignature = '';
   let listScroll = null;
-  let showingGlobalResults = false;
+  let currentGrid = null;
+  let visibleCards = new Map();
+  let viewRequest = 0;
+  let retryView;
   let capacityContext = '';
 
   const normalize = value => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -82,7 +90,7 @@
     compactFields.push(...dimensions.map(field => compact(String(field).replaceAll('×', 'x'))));
     return { text: normalize(fields.join(' ')), compactFields, references: new Set(references.map(compact)) };
   }
-  const indexes = new Map(products.map(product => [product.id, searchIndex(product)]));
+  const indexes = new WeakMap();
   const normalizeMeasure = value => normalize(value).trim().replace(/\s+/g, '').replaceAll('×', 'x')
     .replace(/(\d)\.(?=\d{3}(?:\D|$))/g, '$1').replace(/(\d)\.(?=\d)/g, '$1,');
   function volumeKey(value) {
@@ -91,9 +99,96 @@
     const amount = Number(match[1].replace(',', '.'));
     return String(match[2] === 'l' ? amount * 1000 : amount) + 'ml';
   }
-  const volumesByProduct = new Map(products.map(product => [
-    product, new Map(product.variants.map(variant => [volumeKey(variant.capacity), variant.capacity]).filter(([key]) => key))
-  ]));
+  const volumesByProduct = new WeakMap();
+
+  function loadCategory(type) {
+    if (loadedCategories.has(type)) return Promise.resolve();
+    if (!pendingCategories.has(type)) {
+      const request = fetch(`produtos-dados/${type}.json?v=20261130`)
+        .then(response => {
+          if (!response.ok) throw new Error('Categoria indisponível');
+          return response.json();
+        })
+        .then(products => {
+          if (!Array.isArray(products) || products.some(product => product.type !== type || !Array.isArray(product.variants))) {
+            throw new Error('Dados inválidos');
+          }
+          for (const product of products) {
+            productsById.set(product.id, product);
+            for (const id of product.previousIds || []) productsById.set(id, product);
+            if (type === 'vidrarias' && /\bclasse A\b/i.test(product.name)) {
+              classAProducts.add(product);
+              classAFamilies.add(product.family);
+            }
+          }
+          loadedCategories.set(type, products);
+        })
+        .finally(() => pendingCategories.delete(type));
+      pendingCategories.set(type, request);
+    }
+    return pendingCategories.get(type);
+  }
+
+  function waitForCategories(types, render) {
+    const request = ++viewRequest;
+    if (types.every(type => loadedCategories.has(type))) {
+      loadState.hidden = true;
+      retryView = null;
+      return false;
+    }
+    const restoreFocus = document.activeElement === retryButton;
+    loadMessage.textContent = 'Carregando produtos…';
+    loadState.hidden = false;
+    retryButton.hidden = true;
+    Promise.all(types.map(loadCategory)).then(() => {
+      if (request !== viewRequest) return;
+      render();
+      if (restoreFocus && document.activeElement === document.body) resultsTitle.focus({ preventScroll: true });
+    }).catch(() => {
+      if (request !== viewRequest) return;
+      loadMessage.textContent = 'Os produtos não carregaram. Tente novamente.';
+      retryButton.hidden = false;
+      retryView = render;
+      if (restoreFocus) retryButton.focus({ preventScroll: true });
+    });
+    return true;
+  }
+
+  function createCard(product) {
+    const card = cardTemplate.content.firstElementChild.cloneNode(true);
+    card.dataset.catalogItem = product.id;
+    const photo = card.querySelector('img');
+    if (product.image) {
+      photo.alt = product.imageAlt || '';
+      photo.src = product.image;
+      card.querySelector('.product-photo-unavailable').remove();
+    } else {
+      photo.remove();
+      card.querySelector('.product-photo-unavailable').hidden = false;
+    }
+    const photoNote = card.querySelector('.catalog-line-photo-note');
+    if (product.imageCaption) photoNote.hidden = false;
+    else photoNote.remove();
+    card.querySelector('h3').textContent = product.name;
+    card.querySelector('.catalog-item-range').textContent = product.range;
+    card.querySelector('.catalog-item-count').textContent = product.optionCount;
+    const link = card.querySelector('.catalog-detail-link');
+    link.href = '#produto=' + encodeURIComponent(product.id);
+    link.setAttribute('aria-label', 'Ver ficha de ' + product.name);
+    return card;
+  }
+
+  function productVolumes(product) {
+    if (!volumesByProduct.has(product)) {
+      const volumes = new Map();
+      for (const variant of product.variants) {
+        const key = volumeKey(variant.capacity);
+        if (key) volumes.set(key, variant.capacity);
+      }
+      volumesByProduct.set(product, volumes);
+    }
+    return volumesByProduct.get(product);
+  }
 
   function updateCapacityFilter(family, onlyClassA, selection) {
     const context = family + ':' + onlyClassA;
@@ -101,9 +196,9 @@
       capacityContext = context;
       const volumes = new Map();
       if (family) {
-        for (const product of products) {
-          if (product.type !== 'vidrarias' || product.family !== family || (onlyClassA && !classAProducts.has(product))) continue;
-          for (const [key, label] of volumesByProduct.get(product)) volumes.set(key, label);
+        for (const product of loadedCategories.get('vidrarias') || []) {
+          if (product.family !== family || (onlyClassA && !classAProducts.has(product))) continue;
+          for (const [key, label] of productVolumes(product)) volumes.set(key, label);
         }
       }
       const options = [...volumes].sort(([a], [b]) => parseFloat(a) - parseFloat(b));
@@ -143,7 +238,7 @@
     }
   }
 
-  function updateSearchUrl(push = false) {
+  function updateSearchUrl(push = false, capacity = capacitySelect.value) {
     const url = new URL(location.href);
     const query = search.value.trim();
     if (query) url.searchParams.set('q', query); else url.searchParams.delete('q');
@@ -152,7 +247,7 @@
     else url.searchParams.delete('familia');
     if (activeType === 'vidrarias' && classSelect.checked) url.searchParams.set('classe', 'A');
     else url.searchParams.delete('classe');
-    if (activeType === 'vidrarias' && capacitySelect.value) url.searchParams.set('capacidade', capacitySelect.value);
+    if (activeType === 'vidrarias' && capacity) url.searchParams.set('capacidade', capacity);
     else url.searchParams.delete('capacidade');
     if (push) url.hash = 'resultados-produtos';
     history[push ? 'pushState' : 'replaceState'](null, '', url);
@@ -161,81 +256,21 @@
 
   function filterProducts(syncUrl = true, selectedCapacity = capacitySelect.value) {
     const query = search.value.trim();
-    const terms = normalize(query).split(/\s+/).filter(Boolean);
-    const compactTerm = compact(query);
     const global = activeType === 'todos';
-    const family = activeType === 'vidrarias' ? familySelect.value : '';
-    const classAvailable = activeType === 'vidrarias' && (family ? classAFamilies.has(family) : classAFamilies.size > 0);
-    classField.hidden = !classAvailable;
-    if (!classAvailable) classSelect.checked = false;
-    const onlyClassA = classSelect.checked;
-    updateCapacityFilter(family, onlyClassA, selectedCapacity);
-    const capacity = capacitySelect.value;
-    const measure = normalizeMeasure(query);
-    const queryVolume = volumeKey(query);
     const isOverview = global && !query;
     const isGlobalSearch = global && Boolean(query);
-    const visibleTypes = new Set();
-    const exactMatches = [];
-    const otherMatches = [];
-    let visible = 0;
-
-    if (showingGlobalResults && !isGlobalSearch) {
-      groups.forEach(group => group.grid.replaceChildren(...group.cards));
-      globalGrid.replaceChildren();
-    }
-
-    for (const { card, product } of cards) {
-      const index = indexes.get(product.id);
-      const volumes = volumesByProduct.get(product);
-      const exactReference = index.references.has(compactTerm);
-      const textMatch = !query || terms.every(term => index.text.includes(term)) ||
-        (queryVolume && volumes.has(queryVolume)) ||
-        (compactTerm && index.compactFields.some(field => field.includes(compactTerm)));
-      const exactVariant = capacity && exactReference &&
-        product.variants.find(variant => variant.reference && compact(variant.reference) === compactTerm);
-      const matchesCapacity = !capacity || volumes.has(capacity) &&
-        (!queryVolume || queryVolume === capacity) && (!exactVariant || volumeKey(exactVariant.capacity) === capacity);
-      const matchesFilters = (global || activeType === product.type) && (!family || product.family === family) &&
-        (!onlyClassA || classAProducts.has(product)) && matchesCapacity;
-      const show = matchesFilters && Boolean(textMatch);
-      if (show && (query || capacity || matchLabels.has(card))) {
-        showVariantMatch(card, product, compactTerm, measure, queryVolume, capacity);
-      }
-      const hidden = !show;
-      if (card.hidden !== hidden) card.hidden = hidden;
-      if (!show) continue;
-      visible++;
-      visibleTypes.add(product.type);
-      if (isGlobalSearch) {
-        (exactReference ? exactMatches : otherMatches).push(card);
-      }
-    }
-
-    if (isGlobalSearch) globalGrid.replaceChildren(...exactMatches, ...otherMatches);
-    showingGlobalResults = isGlobalSearch;
-    groups.forEach(group => {
-      group.section.hidden = global || !visibleTypes.has(group.type);
-      group.heading.hidden = true;
-    });
-
-    overview.hidden = !isOverview;
-    productGroups.hidden = isOverview || !visible;
-    displayOptions.hidden = productGroups.hidden;
-    globalView.hidden = !isGlobalSearch;
-    empty.hidden = isOverview || visible !== 0;
-    allCategories.hidden = global;
-    clearSearch.hidden = !query;
-    familyField.hidden = activeType !== 'vidrarias';
-    clearFilters.textContent = family || onlyClassA || capacity ? 'Limpar busca e filtros' : 'Limpar busca';
-    resetFamily.hidden = !family;
-
+    const family = activeType === 'vidrarias' ? familySelect.value : '';
+    const group = groupsByType.get(activeType);
     const categoryName = catalogLineNames.get(activeType) || categories.get(activeType)?.name;
     searchLabel.textContent = categoryName ? 'Buscar em ' + categoryName : 'Buscar produtos';
     resultsTitle.textContent = isOverview ? 'Todas as categorias' : isGlobalSearch ? 'Resultados da busca' :
       family ? familySelect.selectedOptions[0].textContent : categoryName;
     resultsHeader.classList.toggle('catalog-line-results', !isOverview);
-    count.textContent = isOverview ? categories.size + ' categorias' : visible + (visible === 1 ? ' item' : ' itens');
+    overview.hidden = !isOverview;
+    allCategories.hidden = global;
+    clearSearch.hidden = !query;
+    familyField.hidden = activeType !== 'vidrarias';
+    resetFamily.hidden = !family;
 
     if (!global) {
       allCategoriesLabel.textContent = query ? 'Buscar em todas as categorias' : 'Voltar para todas as categorias';
@@ -248,6 +283,83 @@
       url.hash = 'resultados-produtos';
       allCategories.href = url.href;
     }
+
+    const types = isOverview ? [] : isGlobalSearch ? categoryTypes : [activeType];
+    if (waitForCategories(types, () => filterProducts(syncUrl, selectedCapacity))) {
+      productGroups.hidden = true;
+      displayOptions.hidden = true;
+      empty.hidden = true;
+      classField.hidden = true;
+      capacityField.hidden = true;
+      count.textContent = '';
+      if (syncUrl) updateSearchUrl(false, selectedCapacity);
+      return;
+    }
+
+    const classAvailable = activeType === 'vidrarias' && (family ? classAFamilies.has(family) : classAFamilies.size > 0);
+    classField.hidden = !classAvailable;
+    if (!classAvailable) classSelect.checked = false;
+    const onlyClassA = classSelect.checked;
+    updateCapacityFilter(family, onlyClassA, selectedCapacity);
+    const capacity = capacitySelect.value;
+    const terms = normalize(query).split(/\s+/).filter(Boolean);
+    const compactTerm = compact(query);
+    const measure = normalizeMeasure(query);
+    const queryVolume = volumeKey(query);
+    const exactMatches = [];
+    const otherMatches = [];
+    const nextCards = new Map();
+
+    for (const type of types) {
+      for (const product of loadedCategories.get(type)) {
+        if ((family && product.family !== family) || (onlyClassA && !classAProducts.has(product))) continue;
+        let index;
+        if (query) {
+          index = indexes.get(product);
+          if (!index) {
+            index = searchIndex(product);
+            indexes.set(product, index);
+          }
+        }
+        const exactReference = index?.references.has(compactTerm);
+        const textMatch = !index || terms.every(term => index.text.includes(term)) ||
+          (queryVolume && productVolumes(product).has(queryVolume)) ||
+          (compactTerm && index.compactFields.some(field => field.includes(compactTerm)));
+        if (!textMatch) continue;
+        const exactVariant = capacity && exactReference &&
+          product.variants.find(variant => variant.reference && compact(variant.reference) === compactTerm);
+        const matchesCapacity = !capacity || productVolumes(product).has(capacity) &&
+          (!queryVolume || queryVolume === capacity) && (!exactVariant || volumeKey(exactVariant.capacity) === capacity);
+        if (!matchesCapacity) continue;
+
+        const card = visibleCards.get(product.id) || staticCards.get(product.id) || createCard(product);
+        if (query || capacity || matchLabels.has(card)) {
+          showVariantMatch(card, product, compactTerm, measure, queryVolume, capacity);
+        }
+        nextCards.set(product.id, card);
+        (isGlobalSearch && exactReference ? exactMatches : otherMatches).push(card);
+      }
+    }
+
+    const grid = isGlobalSearch ? globalGrid : group?.grid;
+    const orderedCards = exactMatches.concat(otherMatches);
+    if (currentGrid !== grid) currentGrid?.replaceChildren();
+    if (grid && (grid.childElementCount !== orderedCards.length || orderedCards.some((card, index) => grid.children[index] !== card))) {
+      grid.replaceChildren(...orderedCards);
+    }
+    currentGrid = grid;
+    visibleCards = nextCards;
+    const visible = orderedCards.length;
+    for (const entry of groups) {
+      entry.section.hidden = entry !== group || !visible;
+      entry.heading.hidden = true;
+    }
+    productGroups.hidden = isOverview || !visible;
+    displayOptions.hidden = productGroups.hidden;
+    globalView.hidden = !isGlobalSearch;
+    empty.hidden = isOverview || visible !== 0;
+    clearFilters.textContent = family || onlyClassA || capacity ? 'Limpar busca e filtros' : 'Limpar busca';
+    count.textContent = isOverview ? categories.size + ' categorias' : visible + (visible === 1 ? ' item' : ' itens');
     if (syncUrl) updateSearchUrl();
   }
 
@@ -259,7 +371,7 @@
     const family = query.get('familia');
     familySelect.value = activeType === 'vidrarias' && validFamilies.has(family) ? family : '';
     classSelect.checked = activeType === 'vidrarias' && query.get('classe') === 'A';
-    filterProducts(false, query.get('capacidade') || '');
+    return query.get('capacidade') || '';
   }
 
   function renderCatalogLineDetail(detail, product, lineName) {
@@ -338,10 +450,23 @@
       : inquiry.dataset.productInquiry || `Olá! Gostaria de informações sobre ${subject} e as opções disponíveis.`;
     inquiry.href = `https://wa.me/5511947092039?text=${encodeURIComponent(message)}`;
   }
-  function showRoute(focus = false) {
+  function showRoute(focus = false, selectedCapacity = capacitySelect.value) {
     const hash = new URLSearchParams(location.hash.slice(1));
     const id = hash.get('produto');
-    const product = productsById.get(id) || products.find(p => p.previousIds?.includes(id));
+    lastSignature = location.search + location.hash;
+    const product = productsById.get(id);
+    if (id) {
+      const routeType = /^(bequer-griffin|erlenmeyer-boca-estreita|proveta-base-hexagonal)$/.test(id) ? 'vidrarias' :
+        categoryTypes.find(type => id.startsWith(type + '-'));
+      const types = product ? [] : routeType ? [routeType] : categoryTypes;
+      if (waitForCategories(types, () => showRoute(focus, selectedCapacity))) {
+        document.body.classList.add('viewing-product');
+        listView.hidden = true;
+        detailView.hidden = true;
+        loadState.scrollIntoView({ block: 'start', behavior: 'instant' });
+        return;
+      }
+    }
     const lineName = catalogLineNames.get(product?.type);
     const selectedDetail = product && (lineName
       ? catalogLineDetail
@@ -382,14 +507,20 @@
       const previousId = currentId;
       currentId = null;
       document.title = 'Produtos e categorias para laboratório | Plena-Lab';
+      filterProducts(false, selectedCapacity);
       if (focus && previousId) {
         const target = lastFocusedLink?.isConnected && !lastFocusedLink.closest('[hidden]') ? lastFocusedLink : search;
         target.focus({ preventScroll: true });
+        const restoredUrl = location.href;
+        requestAnimationFrame(() => {
+          if (location.href === restoredUrl && document.activeElement === document.body) {
+            target.focus({ preventScroll: true });
+          }
+        });
         if (listScroll !== null) window.scrollTo({ top: listScroll, behavior: 'instant' });
         else document.querySelector('.catalog-results-header').scrollIntoView({ block: 'start', behavior: 'instant' });
       }
     }
-    lastSignature = location.search + location.hash;
   }
   function focusCatalog() {
     resultsTitle.focus({ preventScroll: true });
@@ -458,32 +589,29 @@
     applyGlassFilters();
     familySelect.focus();
   });
-  document.querySelectorAll('a[href^="#produto="]').forEach(link => link.addEventListener('click', event => {
-    if (!isPrimary(event)) return;
-    lastFocusedLink = link;
-    const id = new URLSearchParams(link.hash.slice(1)).get('produto');
-    const product = productsById.get(id);
-    if (!product) return;
+  productGroups.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#produto="]');
+    if (!link || !isPrimary(event)) return;
     event.preventDefault();
+    lastFocusedLink = link;
     listScroll = window.scrollY;
     const url = new URL(location.href);
     url.hash = link.hash;
     history.pushState(null, '', url);
     showRoute(true);
-  }));
+  });
   back.addEventListener('click', () => {
     const url = new URL(location.href);
     url.hash = 'resultados-produtos';
     history.pushState(null, '', url);
-    showRoute(true);
+    showRoute(true, url.searchParams.get('capacidade') || '');
   });
   function onNavigation() {
     if (lastSignature === location.search + location.hash) return;
     const previousType = activeType;
     const wasDetail = Boolean(currentId);
-    readSearchUrl();
-    showRoute(true);
-    if (!wasDetail && !currentId && previousType !== activeType) {
+    showRoute(true, readSearchUrl());
+    if (!wasDetail && !location.hash.startsWith('#produto=') && previousType !== activeType) {
       if (activeType === 'todos' && !search.value.trim() && categories.has(previousType)) {
         categories.get(previousType).link.focus({ preventScroll: true });
       } else focusCatalog();
@@ -491,7 +619,7 @@
   }
   addEventListener('hashchange', onNavigation);
   addEventListener('popstate', onNavigation);
-  readSearchUrl();
+  retryButton.addEventListener('click', () => retryView?.());
   document.body.classList.add('catalog-enhanced');
-  showRoute(false);
+  showRoute(false, readSearchUrl());
 })();

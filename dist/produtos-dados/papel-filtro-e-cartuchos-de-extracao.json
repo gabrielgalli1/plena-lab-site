@@ -1,0 +1,143 @@
+[
+  {
+    "id": "papel-filtro-e-cartuchos-de-extracao-papel-filtro-qualitativo-circular",
+    "type": "papel-filtro-e-cartuchos-de-extracao",
+    "category": "Papel filtro",
+    "name": "Papel filtro qualitativo circular",
+    "subtitle": "Papel filtro e cartuchos de extração",
+    "description": "Discos de papel filtro para separar partículas de líquidos em análises qualitativas. A linha inclui discos comuns e modelos com recortes especiais.",
+    "sourceName": "Papel filtro qualitativo circular",
+    "aliases": [
+      "PL3400",
+      "80 g/m²",
+      "250 g/m²",
+      "650 g/m²",
+      "Papel de filtro circular",
+      "Disco de papel filtro"
+    ],
+    "features": [
+      [
+        "Gramaturas",
+        "80, 250 e 650 g/m²"
+      ],
+      [
+        "Referência da linha",
+        "PL3400"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Ø 4,6 cm" },
+      { "capacity": "Ø 5,5 cm" },
+      { "capacity": "Ø 7 cm" },
+      { "capacity": "Ø 8,5 cm" },
+      { "capacity": "Ø 9 cm" },
+      { "capacity": "Ø 10 cm" },
+      { "capacity": "Ø 11 cm" },
+      { "capacity": "Ø 12,5 cm" },
+      { "capacity": "Ø 15 cm" },
+      { "capacity": "Ø 17 cm" },
+      { "capacity": "Ø 18,5 cm" },
+      { "capacity": "Ø 20 cm" },
+      { "capacity": "Ø 21 cm" },
+      { "capacity": "Ø 24 cm" },
+      { "capacity": "Ø 24,5 cm", "detail": "Rotarex · Furo Ø 4,5 cm" },
+      { "capacity": "Ø 25 cm" },
+      { "capacity": "25,8 × 4,4 cm", "detail": "Medida especial" },
+      { "capacity": "Ø 29 cm" },
+      { "capacity": "Ø 31 cm" },
+      { "capacity": "Ø 33 cm" },
+      { "capacity": "Ø 35 cm" },
+      { "capacity": "Ø 40 cm" },
+      { "capacity": "Ø 42 cm" },
+      { "capacity": "Ø 46 cm", "detail": "Spakler · Furo Ø 4 cm" },
+      { "capacity": "Ø 50 cm" },
+      { "capacity": "Ø 59 cm" },
+      { "capacity": "Ø 60 cm" }
+    ],
+    "range": "Ø 4,6 a 60 cm",
+    "optionCount": "27 medidas",
+    "availabilityLabel": "Diâmetros e medidas especiais",
+    "availabilitySummary": "Ø 4,6 a 60 cm",
+    "variantNote": "Informe o diâmetro e a gramatura desejados. Consulte outras medidas e gramaturas pelo WhatsApp.",
+    "storeUrl": "https://www.lojaplenalab.com.br/papel-filtro",
+    "storeLabel": "Ver papel filtro na loja virtual",
+    "image": "assets/papel-filtro/papel-filtro-qualitativo-circular.webp",
+    "imageAlt": "Papel filtro qualitativo circular",
+    "imageSource": "https://www.lojaplenalab.com.br/papel-filtro/papel-filtro-qualitativo-80g-pacote-com-100-unidades"
+  },
+  {
+    "id": "papel-filtro-e-cartuchos-de-extracao-papel-filtro-qualitativo-quadrado",
+    "type": "papel-filtro-e-cartuchos-de-extracao",
+    "category": "Papel filtro",
+    "name": "Papel filtro qualitativo quadrado",
+    "subtitle": "Papel filtro e cartuchos de extração",
+    "description": "Folhas quadradas para filtrações qualitativas em laboratório. Confira as medidas para escolher a que se ajusta ao suporte de filtração.",
+    "sourceName": "Papel filtro qualitativo quadrado",
+    "aliases": [
+      "PL3400",
+      "80 g/m²",
+      "250 g/m²",
+      "650 g/m²",
+      "Papel de filtro quadrado",
+      "Folha quadrada de papel filtro"
+    ],
+    "features": [
+      [
+        "Gramaturas",
+        "80, 250 e 650 g/m²"
+      ],
+      [
+        "Referência da linha",
+        "PL3400"
+      ]
+    ],
+    "variants": [
+      { "capacity": "40 × 40 cm" },
+      { "capacity": "50 × 50 cm" },
+      { "capacity": "60 × 60 cm" }
+    ],
+    "range": "40 × 40 a 60 × 60 cm",
+    "optionCount": "3 medidas",
+    "availabilityLabel": "Dimensões",
+    "availabilitySummary": "40 × 40 a 60 × 60 cm",
+    "variantNote": "Informe a medida e a gramatura desejadas. Consulte outras medidas e gramaturas pelo WhatsApp.",
+    "storeUrl": "https://www.lojaplenalab.com.br/papel-filtro",
+    "storeLabel": "Ver papel filtro na loja virtual",
+    "image": "assets/papel-filtro/papel-filtro-qualitativo-quadrado.webp",
+    "imageAlt": "Papel filtro qualitativo quadrado",
+    "imageSource": "https://www.lojaplenalab.com.br/papel-filtro/papel-filtro-qualitativo-quadrado"
+  },
+  {
+    "id": "papel-filtro-e-cartuchos-de-extracao-cartucho-extrator",
+    "type": "papel-filtro-e-cartuchos-de-extracao",
+    "category": "Papel filtro",
+    "name": "Cartucho extrator",
+    "subtitle": "Papel filtro e cartuchos de extração",
+    "description": "Cartucho em formato tubular para sistemas de extração em laboratório. Escolha a medida compatível com o encaixe do extrator.",
+    "sourceName": "Cartucho extrator",
+    "aliases": [
+      "Cartucho de extração",
+      "Cartuchos de extração"
+    ],
+    "features": [
+      [
+        "Embalagem",
+        "Caixa com 25 peças"
+      ]
+    ],
+    "variants": [
+      { "capacity": "22 × 80 mm" },
+      { "capacity": "25 × 80 mm" },
+      { "capacity": "33 × 80 mm" },
+      { "capacity": "33 × 94 mm" },
+      { "capacity": "43 × 123 mm" }
+    ],
+    "range": "22 × 80 a 43 × 123 mm",
+    "optionCount": "5 medidas",
+    "availabilityLabel": "Dimensões dos cartuchos",
+    "availabilitySummary": "22 × 80 a 43 × 123 mm",
+    "image": "assets/papel-filtro/cartucho-extrator.webp",
+    "imageAlt": "Cartucho extrator",
+    "imageSource": "Lista de Papel Filtro e Cartuchos de Extração 2026, p. 1"
+  }
+]

@@ -1,0 +1,870 @@
+[
+  {
+    "id": "acessorios-anel-em-polipropileno-para-frasco-tampa-rosca-azul",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Anel em PP para frasco com tampa de rosca",
+    "subtitle": "Acessórios",
+    "description": "Anel para o gargalo de frascos com tampa de rosca. A lista reúne opções GL 32 e GL 45, com várias cores.",
+    "sourceName": "Anel em PP para frasco com tampa de rosca",
+    "aliases": [
+      "PL2200",
+      "Anel antigotas",
+      "Anel anti-gotas"
+    ],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ],
+      [
+        "Modelo na lista",
+        "PL2200"
+      ]
+    ],
+    "variants": [
+      { "capacity": "GL 32", "detail": "Azul" },
+      { "capacity": "GL 45", "detail": "Azul" },
+      { "capacity": "GL 45", "detail": "Cinza" },
+      { "capacity": "GL 45", "detail": "Amarelo" },
+      { "capacity": "GL 45", "detail": "Verde" },
+      { "capacity": "GL 45", "detail": "Laranja" },
+      { "capacity": "GL 45", "detail": "Branco" },
+      { "capacity": "GL 45", "detail": "Vermelho" },
+      { "capacity": "GL 45", "detail": "Lilás" }
+    ],
+    "range": "GL 32 e GL 45",
+    "optionCount": "9 opções",
+    "availabilityLabel": "Roscas e cores",
+    "availabilitySummary": "GL 32 e GL 45",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/anel-em-polipropileno/anel-em-polipropileno",
+    "image": "assets/acessorios/anel-em-polipropileno-para-frasco-tampa-rosca-azul.webp",
+    "imageAlt": "Anel em PP para frasco com tampa de rosca",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/anel-em-polipropileno/anel-em-polipropileno",
+    "imageCaption": "Foto de referência na cor vermelha."
+  },
+  {
+    "id": "acessorios-barras-magneticas-cilindricas",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Barra magnética cilíndrica sem anel",
+    "subtitle": "Acessórios",
+    "description": "Barra magnética lisa para agitação de líquidos. Escolha a medida conforme o recipiente.",
+    "sourceName": "Barra magnética cilíndrica sem anel",
+    "aliases": [
+      "PL2500",
+      "Barra magnética lisa"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2500"
+      ],
+      [
+        "Disponibilidade",
+        "Sob consulta"
+      ]
+    ],
+    "variants": [
+      { "capacity": "7 × 25 mm" },
+      { "capacity": "7 × 30 mm" },
+      { "capacity": "7 × 40 mm" },
+      { "capacity": "7 × 50 mm" }
+    ],
+    "range": "7 × 25 mm a 7 × 50 mm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Dimensões",
+    "availabilitySummary": "7 × 25 mm a 7 × 50 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens-para-laboratorios/barra-magnetica-cilindrica-lisa",
+    "image": "assets/acessorios/barras-magneticas-cilindricas.webp",
+    "imageAlt": "Barra magnética cilíndrica sem anel",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens-para-laboratorios/barra-magnetica-cilindrica-lisa"
+  },
+  {
+    "id": "acessorios-barras-magneticas-com-anel",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Barra magnética cilíndrica com anel",
+    "subtitle": "Acessórios",
+    "description": "Barra para agitação magnética com anel central. A lista traz quatro combinações de medida.",
+    "sourceName": "Barra magnética cilíndrica com anel",
+    "aliases": [
+      "PL2510"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2510"
+      ],
+      [
+        "Disponibilidade",
+        "Sob consulta"
+      ]
+    ],
+    "variants": [
+      { "capacity": "8 × 25 mm" },
+      { "capacity": "8 × 30 mm" },
+      { "capacity": "8 × 40 mm" },
+      { "capacity": "10 × 50 mm" }
+    ],
+    "range": "8 × 25 mm a 10 × 50 mm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Dimensões",
+    "availabilitySummary": "8 × 25 mm a 10 × 50 mm",
+    "image": "assets/acessorios/barras-magneticas-com-anel.webp",
+    "imageAlt": "Barra magnética cilíndrica com anel",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-base-em-pp-para-provetas",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Base de PP para provetas",
+    "subtitle": "Acessórios",
+    "description": "Base de apoio para provetas. Confira a capacidade da proveta compatível com cada opção.",
+    "sourceName": "Base de PP para provetas",
+    "aliases": [
+      "PL2131B"
+    ],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ],
+      [
+        "Modelo na lista",
+        "PL2131B"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 mL" },
+      { "capacity": "25 mL" },
+      { "capacity": "50 mL" },
+      { "capacity": "100 mL" },
+      { "capacity": "250 mL" },
+      { "capacity": "500 mL" },
+      { "capacity": "1.000 mL" },
+      { "capacity": "2.000 mL" }
+    ],
+    "range": "10 mL a 2.000 mL",
+    "optionCount": "8 opções",
+    "availabilityLabel": "Capacidades das provetas",
+    "availabilitySummary": "10 mL a 2.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/base-para-provetas/base-em-pp-para-provetas",
+    "image": "assets/acessorios/base-em-pp-para-provetas.webp",
+    "imageAlt": "Base de PP para provetas",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/base-para-provetas/base-em-pp-para-provetas"
+  },
+  {
+    "id": "acessorios-keck-clips-para-junta-conica",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Presilha Keck para junta cônica",
+    "subtitle": "Acessórios",
+    "description": "Presilha para manter unidas juntas cônicas esmerilhadas. Escolha o número correspondente à junta.",
+    "sourceName": "Presilha Keck para junta cônica",
+    "aliases": [
+      "Keck-clips",
+      "Keck clips"
+    ],
+    "features": [],
+    "variants": [
+      { "capacity": "Nº 14", "reference": "PLKC14" },
+      { "capacity": "Nº 24", "reference": "PLKC24" },
+      { "capacity": "Nº 29", "reference": "PLKC29" },
+      { "capacity": "Nº 45", "reference": "PLKC45" }
+    ],
+    "range": "Juntas nº 14, 24, 29 e 45",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Medidas e referências",
+    "availabilitySummary": "Juntas nº 14, 24, 29 e 45",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/keck-clips/keck-clips-para-junta-conica-esmerilhada",
+    "image": "assets/acessorios/keck-clips-para-junta-conica.webp",
+    "imageAlt": "Presilha Keck para junta cônica",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/keck-clips/keck-clips-para-junta-conica-esmerilhada"
+  },
+  {
+    "id": "acessorios-pera-insufladora-com-rabicho",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Pera insufladora com rabicho",
+    "subtitle": "Acessórios",
+    "description": "Pera de uma via com rabicho para uso com bureta.",
+    "sourceName": "Pera insufladora com rabicho",
+    "aliases": [
+      "PL2738U"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL2738U"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Uma via", "detail": "Para bureta" }
+    ],
+    "range": "Uma via, com rabicho",
+    "optionCount": "",
+    "availabilityLabel": "Modelo",
+    "availabilitySummary": "Uma via, com rabicho",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pera-insufladora-com-rabicho/pera-insufladora-com-rabicho",
+    "image": "assets/acessorios/pera-insufladora-com-rabicho.webp",
+    "imageAlt": "Pera insufladora com rabicho",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pera-insufladora-com-rabicho/pera-insufladora-com-rabicho"
+  },
+  {
+    "id": "acessorios-pipetador-pipump",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Pipetador Pipump",
+    "subtitle": "Acessórios",
+    "description": "Pipetador manual para auxiliar a aspiração e a dispensação de líquidos. A cor identifica a capacidade.",
+    "sourceName": "Pipetador Pipump",
+    "aliases": [
+      "PLPIP",
+      "Pump",
+      "Pipetador Pump"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PLPIP"
+      ]
+    ],
+    "variants": [
+      { "capacity": "2 mL", "detail": "Azul", "reference": "PL02PIP" },
+      { "capacity": "10 mL", "detail": "Verde", "reference": "PL10PIP" },
+      { "capacity": "25 mL", "detail": "Vermelho", "reference": "PL25PIP" }
+    ],
+    "range": "2 mL, 10 mL e 25 mL",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Capacidades e referências",
+    "availabilitySummary": "2 mL, 10 mL e 25 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pipetador-pump/pipetador-pump",
+    "image": "assets/acessorios/pipetador-pipump.webp",
+    "imageAlt": "Pipetador Pipump",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/pipetador-pump/pipetador-pump"
+  },
+  {
+    "id": "acessorios-pipetador-de-seguranca-em-pvc",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Pipetador de segurança de três vias",
+    "subtitle": "Acessórios",
+    "description": "Pipetador de PVC com três vias para manuseio de líquidos com pipetas.",
+    "sourceName": "Pipetador de segurança de três vias",
+    "aliases": [
+      "PL1000"
+    ],
+    "features": [
+      [
+        "Material",
+        "PVC"
+      ],
+      [
+        "Modelo na lista",
+        "PL1000"
+      ]
+    ],
+    "variants": [
+      { "capacity": "3 vias" }
+    ],
+    "range": "3 vias",
+    "optionCount": "",
+    "availabilityLabel": "Modelo",
+    "availabilitySummary": "3 vias",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/pipetador-em-pvc/pipetador-em-pvc-de-seguranca-3-vias",
+    "image": "assets/acessorios/pipetador-de-seguranca-em-pvc.webp",
+    "imageAlt": "Pipetador de segurança de três vias",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-rolha-plastica",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Rolha plástica",
+    "subtitle": "Acessórios",
+    "description": "Rolha plástica com duas séries de tamanhos. Confira a medida e confirme o material com a equipe.",
+    "sourceName": "Rolha plástica",
+    "aliases": [
+      "PL0010RL",
+      "Rolha de polietileno",
+      "Rolha de polipropileno"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL0010RL"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 × 21" },
+      { "capacity": "14 × 23" },
+      { "capacity": "19 × 26" },
+      { "capacity": "24 × 29" },
+      { "capacity": "29 × 32" },
+      { "capacity": "34 × 35" },
+      { "capacity": "40 × 50" },
+      { "capacity": "Nº 09", "detail": "9/15" },
+      { "capacity": "Nº 13", "detail": "13/16" },
+      { "capacity": "Nº 16", "detail": "16/16" },
+      { "capacity": "Nº 19", "detail": "19/19" },
+      { "capacity": "Nº 22", "detail": "22/22" },
+      { "capacity": "Nº 27", "detail": "27/22" },
+      { "capacity": "Nº 32", "detail": "34/32" }
+    ],
+    "range": "Duas séries de tamanhos",
+    "optionCount": "14 opções",
+    "availabilityLabel": "Tamanhos",
+    "availabilitySummary": "Duas séries de tamanhos",
+    "image": "assets/acessorios/rolha-plastica.webp",
+    "imageAlt": "Rolha plástica",
+    "imageSource": "Lista de revenda de Acessórios 2026",
+    "variantNote": "Confirme o material com nossa equipe ao consultar o tamanho desejado."
+  },
+  {
+    "id": "acessorios-tampa-de-rosca-gl45",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Tampa de rosca GL 45 sem furo",
+    "subtitle": "Acessórios",
+    "description": "Tampa para frasco com rosca GL 45, disponível em oito cores na lista.",
+    "sourceName": "Tampa de rosca GL 45 sem furo",
+    "aliases": [
+      "PL45GL",
+      "Tampa GL45"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PL45GL"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Azul" },
+      { "capacity": "Cinza" },
+      { "capacity": "Amarela" },
+      { "capacity": "Verde" },
+      { "capacity": "Laranja" },
+      { "capacity": "Branca" },
+      { "capacity": "Vermelha" },
+      { "capacity": "Lilás" }
+    ],
+    "range": "Rosca GL 45 sem furo",
+    "optionCount": "8 opções",
+    "availabilityLabel": "Cores",
+    "availabilitySummary": "Rosca GL 45 sem furo",
+    "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/tampa-de-rosca-para-frasco/tampa-de-rosca-para-frascos-gl45",
+    "image": "assets/acessorios/tampa-de-rosca-gl45.webp",
+    "imageAlt": "Tampa de rosca GL 45 sem furo",
+    "imageSource": "https://www.lojaplenalab.com.br/plasticos-para-laboratorios/tampa-de-rosca-para-frasco/tampa-de-rosca-para-frascos-gl45",
+    "imageCaption": "Foto de referência na cor azul."
+  },
+  {
+    "id": "acessorios-anel-para-banho-revestido-em-pvc",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Anel para banho com revestimento em PVC",
+    "subtitle": "Acessórios",
+    "description": "Anel de apoio para acomodar recipientes em banhos. Escolha a faixa de capacidade do recipiente.",
+    "sourceName": "Anel para banho com revestimento em PVC",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Revestimento em PVC"
+      ]
+    ],
+    "variants": [
+      { "capacity": "100 a 500 mL" },
+      { "capacity": "250 a 1.000 mL" },
+      { "capacity": "1.000 a 2.000 mL" },
+      { "capacity": "2.000 a 5.000 mL" }
+    ],
+    "range": "Para recipientes de 100 mL a 5.000 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Faixas de capacidade",
+    "availabilitySummary": "Para recipientes de 100 mL a 5.000 mL",
+    "image": "assets/acessorios/anel-para-banho-revestido-em-pvc.webp",
+    "imageAlt": "Anel para banho com revestimento em PVC",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-colher-dosadora-em-hdpe",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Colher dosadora em PEAD",
+    "subtitle": "Acessórios",
+    "description": "Colher dosadora para coletar e transferir pequenas porções. Consulte a equipe para confirmar a capacidade.",
+    "sourceName": "Colher dosadora em PEAD",
+    "aliases": [
+      "Colher dosadora em HDPE"
+    ],
+    "features": [
+      [
+        "Material",
+        "Polietileno de alta densidade"
+      ],
+      [
+        "Capacidade",
+        "Sob consulta"
+      ]
+    ],
+    "variants": [],
+    "range": "Capacidade sob consulta",
+    "optionCount": "",
+    "availabilityLabel": "Capacidade",
+    "availabilitySummary": "Capacidade sob consulta",
+    "image": "assets/acessorios/colher-dosadora-em-hdpe.webp",
+    "imageAlt": "Colher dosadora em PEAD",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-conexao-em-duas-pecas",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Conexão em duas peças",
+    "subtitle": "Acessórios",
+    "description": "Conexão de duas peças com seis combinações de diâmetros na lista.",
+    "sourceName": "Conexão em duas peças",
+    "aliases": [
+      "Conexão em 2 peças"
+    ],
+    "features": [],
+    "variants": [
+      { "capacity": "4/5/6 mm" },
+      { "capacity": "6/7/8 mm" },
+      { "capacity": "8/9/10 mm" },
+      { "capacity": "10/11/12 mm" },
+      { "capacity": "12/13/14 mm" },
+      { "capacity": "14/15/16 mm" }
+    ],
+    "range": "4/5/6 mm a 14/15/16 mm",
+    "optionCount": "6 opções",
+    "availabilityLabel": "Combinações de diâmetros",
+    "availabilitySummary": "4/5/6 mm a 14/15/16 mm",
+    "image": "assets/acessorios/conexao-em-duas-pecas.webp",
+    "imageAlt": "Conexão em duas peças",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-conexao-em-y",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Conexão em Y de PP",
+    "subtitle": "Acessórios",
+    "description": "Conexão em Y da linha Kartell para unir três ramais de tubos. A lista reúne quatro medidas.",
+    "sourceName": "Conexão em Y de PP",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ],
+      [
+        "Linha",
+        "Kartell"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Ø 6 mm" },
+      { "capacity": "Ø 8 mm" },
+      { "capacity": "Ø 10 mm" },
+      { "capacity": "Ø 12 mm" }
+    ],
+    "range": "Ø 6 mm a 12 mm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Diâmetros",
+    "availabilitySummary": "Ø 6 mm a 12 mm",
+    "image": "assets/acessorios/conexao-em-y.webp",
+    "imageAlt": "Conexão em Y de PP",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-conexao-em-t",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Conexão em T de PP",
+    "subtitle": "Acessórios",
+    "description": "Conexão em T da linha Kartell para derivar uma linha de tubos. Confira o diâmetro.",
+    "sourceName": "Conexão em T de PP",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ],
+      [
+        "Linha",
+        "Kartell"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Ø 6 mm" },
+      { "capacity": "Ø 8 mm" },
+      { "capacity": "Ø 10 mm" },
+      { "capacity": "Ø 12 mm" }
+    ],
+    "range": "Ø 6 mm a 12 mm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Diâmetros",
+    "availabilitySummary": "Ø 6 mm a 12 mm",
+    "image": "assets/acessorios/conexao-em-t.webp",
+    "imageAlt": "Conexão em T de PP",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-conexao-em-l",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Conexão em L de PP",
+    "subtitle": "Acessórios",
+    "description": "Conexão angular da linha Kartell para unir tubos. A lista oferece quatro diâmetros.",
+    "sourceName": "Conexão em L de PP",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ],
+      [
+        "Linha",
+        "Kartell"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Ø 6 mm" },
+      { "capacity": "Ø 8 mm" },
+      { "capacity": "Ø 10 mm" },
+      { "capacity": "Ø 12 mm" }
+    ],
+    "range": "Ø 6 mm a 12 mm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Diâmetros",
+    "availabilitySummary": "Ø 6 mm a 12 mm",
+    "image": "assets/acessorios/conexao-em-l.webp",
+    "imageAlt": "Conexão em L de PP",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-keck-metalico-para-junta-esferica",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Presilha Keck metálica para junta esférica",
+    "subtitle": "Acessórios",
+    "description": "Presilha metálica para fixar juntas esféricas. A numeração indica a junta compatível.",
+    "sourceName": "Presilha Keck metálica para junta esférica",
+    "aliases": [
+      "Keck metálico"
+    ],
+    "features": [
+      [
+        "Material",
+        "Metal"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Nº 12" },
+      { "capacity": "Nº 18" },
+      { "capacity": "Nº 28" },
+      { "capacity": "Nº 35" }
+    ],
+    "range": "Juntas nº 12, 18, 28 e 35",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Tamanhos",
+    "availabilitySummary": "Juntas nº 12, 18, 28 e 35",
+    "image": "assets/acessorios/keck-metalico-para-junta-esferica.webp",
+    "imageAlt": "Presilha Keck metálica para junta esférica",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-conjunto-de-guko",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Conjunto de Guko",
+    "subtitle": "Acessórios",
+    "description": "Conjunto de adaptadores para encaixe de funis em montagens de filtração. A lista indica sete peças.",
+    "sourceName": "Conjunto de Guko",
+    "aliases": [
+      "Adaptadores de Guko"
+    ],
+    "features": [],
+    "variants": [
+      { "capacity": "7 peças" }
+    ],
+    "range": "Conjunto de 7 peças",
+    "optionCount": "",
+    "availabilityLabel": "Composição do conjunto",
+    "availabilitySummary": "Conjunto de 7 peças",
+    "image": "assets/acessorios/conjunto-de-guko.webp",
+    "imageAlt": "Conjunto de Guko",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-espatula-de-silicone-pao-duro",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Espátula de silicone tipo pão-duro",
+    "subtitle": "Acessórios",
+    "description": "Espátula para raspar e transferir materiais. A lista distingue os tamanhos pequeno e grande.",
+    "sourceName": "Espátula de silicone tipo pão-duro",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Silicone"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Pequeno" },
+      { "capacity": "Grande" }
+    ],
+    "range": "Pequeno e grande",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Tamanhos",
+    "availabilitySummary": "Pequeno e grande",
+    "image": "assets/acessorios/espatula-de-silicone-pao-duro.webp",
+    "imageAlt": "Espátula de silicone tipo pão-duro",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-espatula-inteira-de-silicone",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Espátula inteira de silicone tipo pão-duro",
+    "subtitle": "Acessórios",
+    "description": "Espátula inteiriça de silicone para raspar e transferir materiais. A lista indica 5,5 × 28 cm.",
+    "sourceName": "Espátula inteira de silicone tipo pão-duro",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Silicone"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5,5 × 28 cm" }
+    ],
+    "range": "5,5 × 28 cm",
+    "optionCount": "",
+    "availabilityLabel": "Dimensões",
+    "availabilitySummary": "5,5 × 28 cm",
+    "image": "assets/acessorios/espatula-inteira-de-silicone.webp",
+    "imageAlt": "Espátula inteira de silicone tipo pão-duro",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-valvula-de-pp-para-kitazato",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Válvula completa de PP para Kitazato",
+    "subtitle": "Acessórios",
+    "description": "Válvula para conexão em frascos Kitazato. Consulte a configuração compatível com a montagem.",
+    "sourceName": "Válvula completa de PP para Kitazato",
+    "aliases": [
+      "Kitasato"
+    ],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Válvula completa" }
+    ],
+    "range": "Válvula completa",
+    "optionCount": "",
+    "availabilityLabel": "Modelo",
+    "availabilitySummary": "Válvula completa",
+    "image": "assets/acessorios/valvula-de-pp-para-kitazato.webp",
+    "imageAlt": "Válvula completa de PP para Kitazato",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-oliva-de-pp-curva",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Oliva curva de PP",
+    "subtitle": "Acessórios",
+    "description": "Conector curvo para encaixe de tubo flexível. A lista indica versões GL 14 e GL 18.",
+    "sourceName": "Oliva curva de PP",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ]
+    ],
+    "variants": [
+      { "capacity": "GL 14" },
+      { "capacity": "GL 18" }
+    ],
+    "range": "GL 14 e GL 18",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Roscas",
+    "availabilitySummary": "GL 14 e GL 18",
+    "image": "assets/acessorios/oliva-de-pp-curva.webp",
+    "imageAlt": "Oliva curva de PP",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-oliva-de-pp-reta",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Oliva reta de PP",
+    "subtitle": "Acessórios",
+    "description": "Conector reto para encaixe de tubo flexível, em versões GL 14 e GL 18.",
+    "sourceName": "Oliva reta de PP",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ]
+    ],
+    "variants": [
+      { "capacity": "GL 14" },
+      { "capacity": "GL 18" }
+    ],
+    "range": "GL 14 e GL 18",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Roscas",
+    "availabilitySummary": "GL 14 e GL 18",
+    "image": "assets/acessorios/oliva-de-pp-reta.webp",
+    "imageAlt": "Oliva reta de PP",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-plataforma-elevatoria-tipo-jack",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Plataforma elevatória tipo Jack",
+    "subtitle": "Acessórios",
+    "description": "Plataforma com ajuste de altura para posicionar materiais em montagens de bancada. A lista reúne três tamanhos.",
+    "sourceName": "Plataforma elevatória tipo Jack",
+    "aliases": [
+      "Macaco de laboratório"
+    ],
+    "features": [],
+    "variants": [
+      { "capacity": "100 × 100 mm" },
+      { "capacity": "150 × 150 mm" },
+      { "capacity": "200 × 200 mm" }
+    ],
+    "range": "100 × 100 mm a 200 × 200 mm",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Dimensões da plataforma",
+    "availabilitySummary": "100 × 100 mm a 200 × 200 mm",
+    "image": "assets/acessorios/plataforma-elevatoria-tipo-jack.webp",
+    "imageAlt": "Plataforma elevatória tipo Jack",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-protetor-de-silicone-para-maos",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Protetor de silicone para mãos",
+    "subtitle": "Acessórios",
+    "description": "Protetor para auxiliar no manuseio de peças de laboratório. Consulte a equipe sobre dimensões e condições de uso.",
+    "sourceName": "Protetor de silicone para mãos",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Silicone"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Protetor de silicone" }
+    ],
+    "range": "Dimensões sob consulta",
+    "optionCount": "",
+    "availabilityLabel": "Modelo",
+    "availabilitySummary": "Dimensões sob consulta",
+    "image": "assets/acessorios/protetor-de-silicone-para-maos.webp",
+    "imageAlt": "Protetor de silicone para mãos",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-suporte-para-balao-fundo-redondo",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Suporte para balão de fundo redondo",
+    "subtitle": "Acessórios",
+    "description": "Apoio de bancada para balões de fundo redondo, com quatro faixas de capacidade.",
+    "sourceName": "Suporte para balão de fundo redondo",
+    "aliases": [],
+    "features": [],
+    "variants": [
+      { "capacity": "50 a 100 mL" },
+      { "capacity": "250 mL" },
+      { "capacity": "500 mL" },
+      { "capacity": "1.000 mL" }
+    ],
+    "range": "Para balões de 50 mL a 1.000 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades dos balões",
+    "availabilitySummary": "Para balões de 50 mL a 1.000 mL",
+    "image": "assets/acessorios/suporte-para-balao-fundo-redondo.webp",
+    "imageAlt": "Suporte para balão de fundo redondo",
+    "imageSource": "Lista de revenda de Acessórios 2026"
+  },
+  {
+    "id": "acessorios-suporte-de-pp-para-balao-fundo-redondo",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Suporte de PP para balão de fundo redondo",
+    "subtitle": "Acessórios",
+    "description": "Apoio de polipropileno compatível com balões de fundo redondo de até 2.000 mL.",
+    "sourceName": "Suporte de PP para balão de fundo redondo",
+    "aliases": [],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Até 2.000 mL" }
+    ],
+    "range": "Para balões de até 2.000 mL",
+    "optionCount": "",
+    "availabilityLabel": "Capacidade do balão",
+    "availabilitySummary": "Para balões de até 2.000 mL",
+    "image": "assets/acessorios/suporte-de-pp-para-balao-fundo-redondo.webp",
+    "imageAlt": "Suporte de PP para balão de fundo redondo",
+    "imageSource": "Lista de revenda de Acessórios 2026",
+    "imageCaption": "Foto de referência do suporte com balão."
+  },
+  {
+    "id": "acessorios-valvula-sem-retorno-em-pp",
+    "type": "acessorios",
+    "category": "Acessórios",
+    "name": "Válvula sem retorno em PP",
+    "subtitle": "Acessórios",
+    "description": "Válvula para limitar o retorno em linhas de tubos. A lista informa a compatibilidade de 8, 9 e 10 mm.",
+    "sourceName": "Válvula sem retorno em PP",
+    "aliases": [
+      "Válvula antirretorno",
+      "Válvula de retenção"
+    ],
+    "features": [
+      [
+        "Material",
+        "Polipropileno"
+      ]
+    ],
+    "variants": [
+      { "capacity": "8/9/10 mm" }
+    ],
+    "range": "8/9/10 mm",
+    "optionCount": "",
+    "availabilityLabel": "Medidas",
+    "availabilitySummary": "8/9/10 mm",
+    "image": "assets/acessorios/valvula-sem-retorno-em-pp.webp",
+    "imageAlt": "Válvula sem retorno em PP",
+    "imageSource": "Lista de revenda de Acessórios 2026",
+    "variantNote": "Consulte nossa equipe para confirmar a configuração da válvula."
+  }
+]

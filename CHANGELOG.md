@@ -308,3 +308,19 @@
 ### Identidade visual
 
 - O rodapé e os blocos de destaque das páginas passaram a usar o azul institucional `#092AC6`.
+
+## 30/11/2026 — Giro do béquer na página inicial
+
+- Modelo 3D do béquer Plena-Lab PL101 de 1.000 mL, com giro de 360° controlado pela rolagem.
+- Sequência otimizada em WebP, carregada perto da seção. A vista frontal fica disponível para quem prefere movimento reduzido ou se a sequência falhar.
+- Imagem do béquer renderizada em resolução maior, com graduação mais definida e reaproveitamento do fundo fixo durante o giro.
+- Destaque para fabricação própria, acabamento e opções de calibração das vidrarias, com mensagens exibidas em sequência durante o giro.
+- Percurso de rolagem ampliado para desacelerar o giro, com textos dos destaques revisados e a instrução posicionada abaixo da imagem.
+
+## 30/11/2026 — Fabricação especial na página inicial
+
+- Título e descrição revisados, com orientações para apresentar uma amostra, um desenho técnico ou as especificações da peça.
+
+## 30/11/2026 — Avaliações do Google na página inicial
+
+- Seção preparada antes do convite de contato, com consulta à Places API sob demanda e exibição condicionada às avaliações originais do perfil configurado.

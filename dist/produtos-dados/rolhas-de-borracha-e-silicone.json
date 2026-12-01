@@ -1,0 +1,150 @@
+[
+  {
+    "id": "rolhas-de-borracha-e-silicone-rolha-de-borracha-numerada",
+    "type": "rolhas-de-borracha-e-silicone",
+    "category": "Rolhas",
+    "name": "Rolha de borracha numerada",
+    "subtitle": "Rolhas de borracha e silicone",
+    "description": "Rolha cônica de borracha para vedação de recipientes de laboratório. Confira o diâmetro superior, o diâmetro inferior e o comprimento para escolher o tamanho.",
+    "sourceName": "Rolha de borracha numerada",
+    "aliases": [
+      "Rolhas"
+    ],
+    "features": [
+      [
+        "Material",
+        "Borracha"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Nº 1", "reference": "PL531A", "detail": "Ø sup. 11 · Ø inf. 9 · comp. 18" },
+      { "capacity": "Nº 2", "reference": "PL532A", "detail": "Ø sup. 14 · Ø inf. 11 · comp. 20" },
+      { "capacity": "Nº 3", "reference": "PL533A", "detail": "Ø sup. 16 · Ø inf. 12 · comp. 23" },
+      { "capacity": "Nº 4", "reference": "PL534A", "detail": "Ø sup. 17 · Ø inf. 13,5 · comp. 25" },
+      { "capacity": "Nº 5", "reference": "PL535A", "detail": "Ø sup. 18 · Ø inf. 14 · comp. 25" },
+      { "capacity": "Nº 6", "reference": "PL536A", "detail": "Ø sup. 21 · Ø inf. 17 · comp. 28" },
+      { "capacity": "Nº 7", "reference": "PL537A", "detail": "Ø sup. 23 · Ø inf. 18 · comp. 28" },
+      { "capacity": "Nº 8", "reference": "PL538A", "detail": "Ø sup. 26 · Ø inf. 21 · comp. 32" },
+      { "capacity": "Nº 9", "reference": "PL539A", "detail": "Ø sup. 30 · Ø inf. 25 · comp. 30" },
+      { "capacity": "Nº 10", "reference": "PL540A", "detail": "Ø sup. 33 · Ø inf. 27 · comp. 38" },
+      { "capacity": "Nº 11", "reference": "PL541A", "detail": "Ø sup. 36 · Ø inf. 30 · comp. 39" },
+      { "capacity": "Nº 12", "reference": "PL542A", "detail": "Ø sup. 40 · Ø inf. 32 · comp. 43" },
+      { "capacity": "Nº 13", "reference": "PL543A", "detail": "Ø sup. 43 · Ø inf. 37 · comp. 45" },
+      { "capacity": "Nº 14", "reference": "PL544A", "detail": "Ø sup. 52 · Ø inf. 45 · comp. 52" },
+      { "capacity": "Nº 15", "reference": "PL545A", "detail": "Ø sup. 55 · Ø inf. 45 · comp. 57" },
+      { "capacity": "Nº 16", "reference": "PL546A", "detail": "Ø sup. 61 · Ø inf. 52 · comp. 60" }
+    ],
+    "range": "Nº 1 a 16",
+    "optionCount": "16 opções",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "Nº 1 a 16",
+    "storeUrl": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/rolha-de-borracha-plenalab",
+    "image": "assets/rolhas/rolha-de-borracha-numerada.webp",
+    "imageAlt": "Rolha de borracha numerada",
+    "imageSource": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/rolha-de-borracha-plenalab",
+    "variantNote": "Confirme a unidade das dimensões com nossa equipe."
+  },
+  {
+    "id": "rolhas-de-borracha-e-silicone-alonga-para-kitazato-em-borracha",
+    "type": "rolhas-de-borracha-e-silicone",
+    "category": "Rolhas",
+    "name": "Alonga para Kitazato em borracha",
+    "subtitle": "Rolhas de borracha e silicone",
+    "description": "Adaptador de borracha para montagens de filtração com frascos Kitazato. Escolha entre as medidas de 50 e 57 mm.",
+    "sourceName": "Alonga para Kitazato em borracha",
+    "aliases": [
+      "Rolhas",
+      "Kitasato"
+    ],
+    "features": [
+      [
+        "Material",
+        "Borracha"
+      ]
+    ],
+    "variants": [
+      { "capacity": "50 mm", "reference": "PL547A", "detail": "Kitazato de 100, 250 e 500 mL" },
+      { "capacity": "57 mm", "reference": "PL547AB", "detail": "Kitazato de 1.000 e 2.000 mL" }
+    ],
+    "range": "50 mm e 57 mm",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Medidas e referências",
+    "availabilitySummary": "50 mm e 57 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/alonga-para-kitazato-em-borracha",
+    "image": "assets/rolhas/alonga-para-kitazato-em-borracha.webp",
+    "imageAlt": "Alonga para Kitazato em borracha",
+    "imageSource": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/alonga-para-kitazato-em-borracha"
+  },
+  {
+    "id": "rolhas-de-borracha-e-silicone-rolha-de-silicone-numerada",
+    "type": "rolhas-de-borracha-e-silicone",
+    "category": "Rolhas",
+    "name": "Rolha de silicone numerada",
+    "subtitle": "Rolhas de borracha e silicone",
+    "description": "Rolha cônica de silicone para vedação de recipientes de laboratório. Confira o diâmetro superior, o diâmetro inferior e o comprimento para escolher o tamanho.",
+    "sourceName": "Rolha de silicone numerada",
+    "aliases": [
+      "Rolhas"
+    ],
+    "features": [
+      [
+        "Material",
+        "Silicone"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Nº 1", "reference": "PL531AS", "detail": "Ø sup. 11 · Ø inf. 9 · comp. 18" },
+      { "capacity": "Nº 2", "reference": "PL532AS", "detail": "Ø sup. 14 · Ø inf. 11 · comp. 20" },
+      { "capacity": "Nº 3", "reference": "PL533AS", "detail": "Ø sup. 16 · Ø inf. 12 · comp. 23" },
+      { "capacity": "Nº 4", "reference": "PL534AS", "detail": "Ø sup. 17 · Ø inf. 13,5 · comp. 25" },
+      { "capacity": "Nº 5", "reference": "PL535AS", "detail": "Ø sup. 18 · Ø inf. 14 · comp. 25" },
+      { "capacity": "Nº 6", "reference": "PL536AS", "detail": "Ø sup. 21 · Ø inf. 17 · comp. 28" },
+      { "capacity": "Nº 7", "reference": "PL537AS", "detail": "Ø sup. 23 · Ø inf. 18 · comp. 28" },
+      { "capacity": "Nº 8", "reference": "PL538AS", "detail": "Ø sup. 26 · Ø inf. 21 · comp. 32" },
+      { "capacity": "Nº 9", "reference": "PL539AS", "detail": "Ø sup. 30 · Ø inf. 25 · comp. 30" },
+      { "capacity": "Nº 10", "reference": "PL540AS", "detail": "Ø sup. 33 · Ø inf. 27 · comp. 38" },
+      { "capacity": "Nº 11", "reference": "PL541AS", "detail": "Ø sup. 36 · Ø inf. 30 · comp. 39" },
+      { "capacity": "Nº 12", "reference": "PL542AS", "detail": "Ø sup. 40 · Ø inf. 32 · comp. 43" },
+      { "capacity": "Nº 13", "reference": "PL543AS", "detail": "Ø sup. 43 · Ø inf. 37 · comp. 45" },
+      { "capacity": "Nº 14", "reference": "PL544AS", "detail": "Ø sup. 52 · Ø inf. 45 · comp. 52" },
+      { "capacity": "Nº 15", "reference": "PL545AS", "detail": "Ø sup. 55 · Ø inf. 45 · comp. 57" },
+      { "capacity": "Nº 16", "reference": "PL546AS", "detail": "Ø sup. 61 · Ø inf. 52 · comp. 60" }
+    ],
+    "range": "Nº 1 a 16",
+    "optionCount": "16 opções",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "Nº 1 a 16",
+    "storeUrl": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/rolha-de-borracha-nr-14-diam-sup-52-diam-inf-45-comp-52",
+    "image": "assets/rolhas/rolha-de-silicone-numerada.webp",
+    "imageAlt": "Rolha de silicone numerada",
+    "imageSource": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/rolha-de-borracha-nr-14-diam-sup-52-diam-inf-45-comp-52",
+    "variantNote": "Confirme a unidade das dimensões com nossa equipe."
+  },
+  {
+    "id": "rolhas-de-borracha-e-silicone-alonga-para-kitazato-em-silicone",
+    "type": "rolhas-de-borracha-e-silicone",
+    "category": "Rolhas",
+    "name": "Alonga para Kitazato em silicone",
+    "subtitle": "Rolhas de borracha e silicone",
+    "description": "Adaptador de silicone para montagens de filtração com frascos Kitazato. Escolha entre as medidas de 50 e 57 mm.",
+    "sourceName": "Alonga para Kitazato em silicone",
+    "aliases": [
+      "Rolhas",
+      "Kitasato"
+    ],
+    "features": [
+      [
+        "Material",
+        "Silicone"
+      ]
+    ],
+    "variants": [
+      { "capacity": "50 mm", "reference": "PL547AS" },
+      { "capacity": "57 mm", "reference": "PL547AS" }
+    ],
+    "range": "50 mm e 57 mm",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Medidas e referências",
+    "availabilitySummary": "50 mm e 57 mm"
+  }
+]

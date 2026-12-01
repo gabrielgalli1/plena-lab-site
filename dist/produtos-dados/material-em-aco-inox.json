@@ -1,0 +1,2122 @@
+[
+  {
+    "id": "material-em-aco-inox-alca-de-drigalsky",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Alça de Drigalsky",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Alça para espalhar amostras, nas versões curva e reta. As duas têm as mesmas dimensões na lista.",
+    "sourceName": "ALÇA DE DRIGALSKY",
+    "aliases": [
+      "PFL002",
+      "PLF002",
+      "Drigalski"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PFL002"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Alça Curva", "reference": "VT9123PL", "detail": "05 × 38 × 146 mm" },
+      { "capacity": "Alça Reta", "reference": "VT9124PL", "detail": "05 × 38 × 146 mm" }
+    ],
+    "range": "Versões curva e reta",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Formatos e dimensões",
+    "availabilitySummary": "Versões curva e reta",
+    "storeUrl": "https://www.lojaplenalab.com.br/alca-drigalski-aco-inox",
+    "image": "assets/inox-aluminio/alca-de-drigalsky.webp",
+    "imageAlt": "Alça de Drigalsky",
+    "imageSource": "https://www.lojaplenalab.com.br/alca-drigalski-aco-inox"
+  },
+  {
+    "id": "material-em-aco-inox-bacia-de-aco-inox",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Bacia de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Recipiente com acabamento polido para manuseio de materiais na bancada. Compare a capacidade e o diâmetro de cada referência.",
+    "sourceName": "BACIA DE AÇO INOX",
+    "aliases": [
+      "PFL003",
+      "PLF003"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PFL003"
+      ]
+    ],
+    "variants": [
+      { "capacity": "3.100 mL", "reference": "VT9112PL", "detail": "Ø 320 mm" },
+      { "capacity": "4.700 mL", "reference": "VT9113PL", "detail": "Ø 350 mm" },
+      { "capacity": "6.300 mL", "reference": "VT9114PL", "detail": "Ø 410 mm" }
+    ],
+    "range": "3.100 mL a 6.300 mL",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "3.100 mL a 6.300 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/bacia-aco-inox",
+    "image": "assets/inox-aluminio/bacia-de-aco-inox.webp",
+    "imageAlt": "Bacia de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/bacia-aco-inox"
+  },
+  {
+    "id": "material-em-aco-inox-balde-de-aco-inox",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Balde de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Balde cilíndrico com alça basculante e bico leve para acondicionar e transferir líquidos.",
+    "sourceName": "BALDE DE AÇO INOX",
+    "aliases": [
+      "PFL004",
+      "PLF004"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PFL004"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5.000 mL", "reference": "VT0010PL", "detail": "180 × 240 mm" },
+      { "capacity": "10.000 mL", "reference": "VT0015PL", "detail": "220 × 300 mm" },
+      { "capacity": "15.000 mL", "reference": "VT0020PL", "detail": "250 × 330 mm" },
+      { "capacity": "20.000 mL", "reference": "VT0025PL", "detail": "300 × 330 mm" },
+      { "capacity": "25.000 mL", "reference": "VT0030PL", "detail": "300 × 380 mm" },
+      { "capacity": "50.000 mL", "reference": "VT0035PL", "detail": "380 × 480 mm" }
+    ],
+    "range": "5.000 mL a 50.000 mL",
+    "optionCount": "6 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "5.000 mL a 50.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/balde-de-aco-inox",
+    "image": "assets/inox-aluminio/balde-de-aco-inox.webp",
+    "imageAlt": "Balde de aço inox",
+    "imageSource": "Aço Inox e Alumínio 2.0.pdf, p. 1",
+    "storeLabel": "Ver baldes na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-bandeja-de-aco-inox",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Bandeja de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Bandeja retangular com cantos retos e bordas rebatidas para acomodar materiais em bancada.",
+    "sourceName": "BANDEJA DE AÇO INOX",
+    "aliases": [
+      "PFL005",
+      "PLF005"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PFL005"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5.000 mL", "reference": "VT0040PL", "detail": "300 × 200 × 50 mm" },
+      { "capacity": "10.000 mL", "reference": "VT0041PL", "detail": "300 × 250 × 50 mm" },
+      { "capacity": "15.000 mL", "reference": "VT0042PL", "detail": "400 × 300 × 50 mm" },
+      { "capacity": "20.000 mL", "reference": "VT0043PL", "detail": "400 × 350 × 50 mm" },
+      { "capacity": "25.000 mL", "reference": "VT0044PL", "detail": "500 × 400 × 50 mm" },
+      { "capacity": "50.000 mL", "reference": "VT0045PL", "detail": "500 × 450 × 50 mm" }
+    ],
+    "range": "5.000 mL a 50.000 mL",
+    "optionCount": "6 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "5.000 mL a 50.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/bandeja-de-aco-inox",
+    "image": "assets/inox-aluminio/bandeja-de-aco-inox.webp",
+    "imageAlt": "Bandeja de aço inox",
+    "imageSource": "Aço Inox e Alumínio 2.0.pdf, p. 2",
+    "storeLabel": "Ver bandejas na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-banqueta-de-aco-inox",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Banqueta de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Banqueta de bancada com assento de 30 cm, altura ajustável de 47 a 65 cm e pés com ponteiras de borracha.",
+    "sourceName": "BANQUETA DE AÇO INOX (MOCHO)",
+    "aliases": [
+      "PLF007"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF007"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Altura de 47 a 65 cm", "reference": "VT0048PL", "detail": "Assento Ø 30 cm" }
+    ],
+    "range": "Assento Ø 30 cm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Dimensões do assento e altura",
+    "availabilitySummary": "Assento Ø 30 cm",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/banqueta-de-aco-inox",
+    "image": "assets/inox-aluminio/banqueta-de-aco-inox.webp",
+    "imageAlt": "Banqueta de aço inox",
+    "imageSource": "Aço Inox e Alumínio 2.0.pdf, p. 2",
+    "storeLabel": "Ver banquetas na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-barril-de-aco-inox",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Barril de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Recipiente para acondicionar líquidos, com opções de 5 a 50 litros. A lista relaciona a capacidade e as dimensões de cada modelo.",
+    "sourceName": "BARRIL DE AÇO INOX",
+    "aliases": [
+      "PLF008"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF008"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5.000 mL", "reference": "VT0050PL", "detail": "180 × 240 mm" },
+      { "capacity": "10.000 mL", "reference": "VT0055PL", "detail": "220 × 300 mm" },
+      { "capacity": "15.000 mL", "reference": "VT0060PL", "detail": "250 × 330 mm" },
+      { "capacity": "20.000 mL", "reference": "VT0065PL", "detail": "300 × 330 mm" },
+      { "capacity": "25.000 mL", "reference": "VT0070PL", "detail": "300 × 380 mm" },
+      { "capacity": "50.000 mL", "reference": "VT0075PL", "detail": "380 × 480 mm" }
+    ],
+    "range": "5.000 mL a 50.000 mL",
+    "optionCount": "6 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "5.000 mL a 50.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/barril-de-aco-inox/barril-de-aco-inox",
+    "image": "assets/inox-aluminio/barril-de-aco-inox.webp",
+    "imageAlt": "Barril de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/barril-de-aco-inox/barril-de-aco-inox"
+  },
+  {
+    "id": "material-em-aco-inox-cadinho-de-aco-inox-com-opcoes-de-tampa",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Cadinho de aço inox e tampa avulsa",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Confira a capacidade, o diâmetro e a altura do cadinho. A lista traz também as tampas por capacidade compatível.",
+    "sourceName": "CADINHO DE AÇO INOX/ TAMPA PARA CADINHO",
+    "aliases": [
+      "PLF009"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF009"
+      ]
+    ],
+    "variants": [
+      { "capacity": "30 mL", "reference": "VT0100PL", "detail": "Ø 35 mm · Altura 38 mm" },
+      { "capacity": "50 mL", "reference": "VT0110PL", "detail": "Ø 45 mm · Altura 45 mm" },
+      { "capacity": "100 mL", "reference": "VT0120PL", "detail": "Ø 53 mm · Altura 60 mm" },
+      { "capacity": "150 mL", "reference": "VT0130PL", "detail": "Ø 60 mm · Altura 65 mm" },
+      { "capacity": "200 mL", "reference": "VT0140PL", "detail": "Ø 67 mm · Altura 67 mm" },
+      { "capacity": "250 mL", "reference": "VT0150PL", "detail": "Ø 67 mm · Altura 80 mm" },
+      { "capacity": "Tampa para 30 mL", "reference": "VT0100TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 50 mL", "reference": "VT0110TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 100 mL", "reference": "VT0120TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 150 mL", "reference": "VT0130TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 200 mL", "reference": "VT0140TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 250 mL", "reference": "VT0150TPL", "detail": "Aço inox 304" }
+    ],
+    "range": "30 a 250 mL e tampas",
+    "optionCount": "12 opções",
+    "availabilityLabel": "Capacidades, medidas e tampas",
+    "availabilitySummary": "30 a 250 mL e tampas",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/cadinho-de-aco-inox/cadinho-de-aco-inox",
+    "image": "assets/inox-aluminio/cadinho-de-aco-inox-com-opcoes-de-tampa.webp",
+    "imageAlt": "Cadinho de aço inox e tampa avulsa",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/cadinho-de-aco-inox/cadinho-de-aco-inox",
+    "imageCaption": "Foto de referência do cadinho."
+  },
+  {
+    "id": "material-em-aco-inox-cadinho-de-aluminio-com-opcoes-de-tampa",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Cadinho de alumínio e tampa avulsa",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Cadinho de alumínio com opções de capacidade e medidas. As referências das tampas de aço inox aparecem no mesmo painel.",
+    "sourceName": "CADINHO DE ALUMÍNIO / TAMPA PARA CADINHO",
+    "aliases": [
+      "PLF010"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF010"
+      ]
+    ],
+    "variants": [
+      { "capacity": "30 mL", "reference": "VT0160PL", "detail": "Ø 35 mm · Altura 38 mm" },
+      { "capacity": "50 mL", "reference": "VT0161PL", "detail": "Ø 45 mm · Altura 45 mm" },
+      { "capacity": "100 mL", "reference": "VT0162PL", "detail": "Ø 53 mm · Altura 60 mm" },
+      { "capacity": "150 mL", "reference": "VT0163PL", "detail": "Ø 60 mm · Altura 65 mm" },
+      { "capacity": "200 mL", "reference": "VT0164PL", "detail": "Ø 67 mm · Altura 67 mm" },
+      { "capacity": "250 mL", "reference": "VT0165PL", "detail": "Ø 67 mm · Altura 80 mm" },
+      { "capacity": "Tampa para 30 mL", "reference": "VT0160TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 50 mL", "reference": "VT0161TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 100 mL", "reference": "VT0162TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 150 mL", "reference": "VT0163TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 200 mL", "reference": "VT0164TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 250 mL", "reference": "VT0165TPL", "detail": "Aço inox 304" }
+    ],
+    "range": "30 a 250 mL e tampas",
+    "optionCount": "12 opções",
+    "availabilityLabel": "Capacidades, medidas e tampas",
+    "availabilitySummary": "30 a 250 mL e tampas",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/cadinho-de-aco-inox/cadinho-de-aluminio-tampa-para-cadinho",
+    "image": "assets/inox-aluminio/cadinho-de-aluminio-com-opcoes-de-tampa.webp",
+    "imageAlt": "Cadinho de alumínio e tampa avulsa",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/cadinho-de-aco-inox/cadinho-de-aluminio-tampa-para-cadinho",
+    "imageCaption": "Foto de referência do cadinho."
+  },
+  {
+    "id": "material-em-aco-inox-cadinho-de-ferro-com-opcoes-de-tampa",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Cadinho de ferro e tampa avulsa",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Compare os cadinhos de ferro por volume, dimensões e espessura. As tampas de aço inox têm referências próprias.",
+    "sourceName": "CADINHO DE FERRO / TAMPA PARA CADINHO",
+    "aliases": [
+      "PLF011"
+    ],
+    "features": [
+      [
+        "Material",
+        "Ferro"
+      ],
+      [
+        "Modelo na lista",
+        "PLF011"
+      ]
+    ],
+    "variants": [
+      { "capacity": "30 mL", "reference": "VT0170PL", "detail": "Ø 35 mm · Altura 38 mm · Parede 1,00 mm" },
+      { "capacity": "50 mL", "reference": "VT0171PL", "detail": "Ø 45 mm · Altura 45 mm · Parede 1,00 mm" },
+      { "capacity": "100 mL", "reference": "VT0172PL", "detail": "Ø 53 mm · Altura 60 mm · Parede 1,00 mm" },
+      { "capacity": "150 mL", "reference": "VT0173PL", "detail": "Ø 60 mm · Altura 65 mm · Parede 1,00 mm" },
+      { "capacity": "200 mL", "reference": "VT0174PL", "detail": "Ø 67 mm · Altura 67 mm · Parede 1,00 mm" },
+      { "capacity": "250 mL", "reference": "VT0175PL", "detail": "Ø 67 mm · Altura 80 mm · Parede 1,00 mm" },
+      { "capacity": "30 mL", "reference": "VT0176PL", "detail": "Ø 35 mm · Altura 38 mm · Parede 1,90 mm" },
+      { "capacity": "50 mL", "reference": "VT0177PL", "detail": "Ø 45 mm · Altura 45 mm · Parede 1,90 mm" },
+      { "capacity": "100 mL", "reference": "VT0178PL", "detail": "Ø 53 mm · Altura 60 mm · Parede 1,90 mm" },
+      { "capacity": "Tampa para 30 mL", "reference": "VT0170TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 50 mL", "reference": "VT0171TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 100 mL", "reference": "VT0172TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 150 mL", "reference": "VT0173TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 200 mL", "reference": "VT0174TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 250 mL", "reference": "VT0175TPL", "detail": "Aço inox 304" }
+    ],
+    "range": "30 a 250 mL e tampas",
+    "optionCount": "15 opções",
+    "availabilityLabel": "Capacidades, espessuras e tampas",
+    "availabilitySummary": "30 a 250 mL e tampas",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/cadinho-de-aco-inox/cadinho-de-ferro-tampa-para-cadinho",
+    "image": "assets/inox-aluminio/cadinho-de-ferro-com-opcoes-de-tampa.webp",
+    "imageAlt": "Cadinho de ferro e tampa avulsa",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/cadinho-de-aco-inox/cadinho-de-ferro-tampa-para-cadinho",
+    "imageCaption": "Foto de referência do cadinho."
+  },
+  {
+    "id": "material-em-aco-inox-cadinho-de-niquel-com-opcoes-de-tampa",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Cadinho de níquel e tampa avulsa",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Cadinho de níquel com opções de capacidade e dimensões. Consulte as referências correspondentes para as tampas.",
+    "sourceName": "CADINHO DE NIQUEL / TAMPA PARA CADINHO",
+    "aliases": [
+      "PLF012"
+    ],
+    "features": [
+      [
+        "Material",
+        "Níquel"
+      ],
+      [
+        "Modelo na lista",
+        "PLF012"
+      ]
+    ],
+    "variants": [
+      { "capacity": "30 mL", "reference": "VT0200PL", "detail": "Ø 35 mm · Altura 38 mm" },
+      { "capacity": "50 mL", "reference": "VT0210PL", "detail": "Ø 45 mm · Altura 45 mm" },
+      { "capacity": "100 mL", "reference": "VT0220PL", "detail": "Ø 53 mm · Altura 60 mm" },
+      { "capacity": "150 mL", "reference": "VT0230PL", "detail": "Ø 60 mm · Altura 65 mm" },
+      { "capacity": "200 mL", "reference": "VT0240PL", "detail": "Ø 67 mm · Altura 67 mm" },
+      { "capacity": "250 mL", "reference": "VT0250PL", "detail": "Ø 67 mm · Altura 80 mm" },
+      { "capacity": "Tampa para 30 mL", "reference": "VT0200TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 50 mL", "reference": "VT0210TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 100 mL", "reference": "VT0220TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 150 mL", "reference": "VT0230TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 200 mL", "reference": "VT0240TPL", "detail": "Aço inox 304" },
+      { "capacity": "Tampa para 250 mL", "reference": "VT0250TPL", "detail": "Aço inox 304" }
+    ],
+    "range": "30 a 250 mL e tampas",
+    "optionCount": "12 opções",
+    "availabilityLabel": "Capacidades, medidas e tampas",
+    "availabilitySummary": "30 a 250 mL e tampas",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/cadinho-de-aco-inox/cadinho-de-niquel-tampa-para-cadinho",
+    "image": "assets/inox-aluminio/cadinho-de-niquel-com-opcoes-de-tampa.webp",
+    "imageAlt": "Cadinho de níquel e tampa avulsa",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/cadinho-de-aco-inox/cadinho-de-niquel-tampa-para-cadinho",
+    "imageCaption": "Foto de referência do cadinho."
+  },
+  {
+    "id": "material-em-aco-inox-caixa-para-esterilizar-pipetas",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Caixa de aço inox para esterilizar pipetas",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Caixa com tampa, cantos retos e acabamento polido para acondicionar pipetas.",
+    "sourceName": "CAIXA DE AÇO INOX PARA ESTERILIZAR PIPETAS",
+    "aliases": [
+      "PLF0013"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0013"
+      ]
+    ],
+    "variants": [
+      { "capacity": "100 × 100 × 400 mm", "reference": "VT0260PL" }
+    ],
+    "range": "100 × 100 × 400 mm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "100 × 100 × 400 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/alca-de-drigalski/caixa-de-aco-inox/caixa-de-aco-inox-para-esterilizar-pipetas",
+    "image": "assets/inox-aluminio/caixa-para-esterilizar-pipetas.webp",
+    "imageAlt": "Caixa de aço inox para esterilizar pipetas",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/alca-de-drigalski/caixa-de-aco-inox/caixa-de-aco-inox-para-esterilizar-pipetas"
+  },
+  {
+    "id": "material-em-aco-inox-caneca-de-aco-inox",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Caneca de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Caneca cilíndrica com bico leve e alça lateral, disponível em diferentes capacidades.",
+    "sourceName": "CANECA DE AÇO INOX",
+    "aliases": [
+      "PLF0014"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0014"
+      ]
+    ],
+    "variants": [
+      { "capacity": "150 mL", "reference": "VT0266PL", "detail": "60 × 60 mm" },
+      { "capacity": "250 mL", "reference": "VT0267PL", "detail": "70 × 70 mm" },
+      { "capacity": "350 mL", "reference": "VT0268PL", "detail": "80 × 80 mm" },
+      { "capacity": "500 mL", "reference": "VT0269PL", "detail": "90 × 90 mm" },
+      { "capacity": "600 mL", "reference": "VT0270PL", "detail": "100 × 100 mm" },
+      { "capacity": "1.000 mL", "reference": "VT0271PL", "detail": "100 × 140 mm" },
+      { "capacity": "1.300 mL", "reference": "VT0272PL", "detail": "120 × 120 mm" },
+      { "capacity": "2.000 mL", "reference": "VT0273PL", "detail": "130 × 180 mm" },
+      { "capacity": "3.000 mL", "reference": "VT0274PL", "detail": "150 × 200 mm" },
+      { "capacity": "4.000 mL", "reference": "VT0275PL", "detail": "180 × 200 mm" },
+      { "capacity": "5.000 mL", "reference": "VT0276PL", "detail": "180 × 240 mm" }
+    ],
+    "range": "150 mL a 5.000 mL",
+    "optionCount": "11 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "150 mL a 5.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/caneca-de-aco-inox/caneca-de-aco-inox",
+    "image": "assets/inox-aluminio/caneca-de-aco-inox.webp",
+    "imageAlt": "Caneca de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/caneca-de-aco-inox/caneca-de-aco-inox"
+  },
+  {
+    "id": "material-em-aco-inox-caneca-de-aluminio",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Caneca de alumínio",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Caneca de alumínio para acondicionar e transferir líquidos. Compare a capacidade e as dimensões de cada opção.",
+    "sourceName": "CANECA DE ALUMÍNIO",
+    "aliases": [
+      "PLF0015"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0015"
+      ]
+    ],
+    "variants": [
+      { "capacity": "250 mL", "reference": "VT0261PL", "detail": "70 × 70 mm" },
+      { "capacity": "400 mL", "reference": "VT0262PL", "detail": "80 × 90 mm" },
+      { "capacity": "600 mL", "reference": "VT0263PL", "detail": "100 × 100 mm" },
+      { "capacity": "1.000 mL", "reference": "VT0264PL", "detail": "100 × 140 mm" },
+      { "capacity": "2.000 mL", "reference": "VT0265PL", "detail": "130 × 160 mm" }
+    ],
+    "range": "250 mL a 2.000 mL",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "250 mL a 2.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/caneca-aluminio/caneca-de-aluminio",
+    "image": "assets/inox-aluminio/caneca-de-aluminio.webp",
+    "imageAlt": "Caneca de alumínio",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/caneca-aluminio/caneca-de-aluminio"
+  },
+  {
+    "id": "material-em-aco-inox-capsula-de-aluminio-com-tampa",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Cápsula de alumínio com tampa",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Recipiente cilíndrico com tampa para acomodar amostras. Há capacidades repetidas em dimensões diferentes.",
+    "sourceName": "CÁPSULA DE ALUMÍNIO COM TAMPA",
+    "aliases": [
+      "PLF0016"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0016"
+      ]
+    ],
+    "variants": [
+      { "capacity": "20 mL", "reference": "VT0277PL", "detail": "40 × 20 mm" },
+      { "capacity": "50 mL", "reference": "VT0278PL", "detail": "40 × 55 mm" },
+      { "capacity": "60 mL", "reference": "VT0279PL", "detail": "50 × 35 mm" },
+      { "capacity": "70 mL", "reference": "VT0280PL", "detail": "55 × 30 mm" },
+      { "capacity": "80 mL", "reference": "VT0281PL", "detail": "55 × 40 mm" },
+      { "capacity": "110 mL", "reference": "VT0282PL", "detail": "60 × 45 mm" },
+      { "capacity": "90 mL", "reference": "VT0283PL", "detail": "65 × 30 mm" },
+      { "capacity": "140 mL", "reference": "VT0284PL", "detail": "65 × 50 mm" },
+      { "capacity": "85 mL", "reference": "VT0285PL", "detail": "70 × 25 mm" },
+      { "capacity": "120 mL", "reference": "VT0286PL", "detail": "70 × 35 mm" },
+      { "capacity": "120 mL", "reference": "VT0287PL", "detail": "75 × 30 mm" },
+      { "capacity": "140 mL", "reference": "VT0288PL", "detail": "80 × 30 mm" },
+      { "capacity": "230 mL", "reference": "VT0289PL", "detail": "80 × 50 mm" },
+      { "capacity": "330 mL", "reference": "VT0290PL", "detail": "80 × 70 mm" },
+      { "capacity": "430 mL", "reference": "VT0291PL", "detail": "80 × 90 mm" },
+      { "capacity": "140 mL", "reference": "VT0292PL", "detail": "90 × 25 mm" },
+      { "capacity": "450 mL", "reference": "VT0293PL", "detail": "110 × 50 mm" },
+      { "capacity": "550 mL", "reference": "VT0294PL", "detail": "120 × 50 mm" }
+    ],
+    "range": "20 mL a 550 mL",
+    "optionCount": "18 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "20 mL a 550 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/capsula-de-aluminio-com-tampa/capsula-de-aluminio-com-tampa",
+    "image": "assets/inox-aluminio/capsula-de-aluminio-com-tampa.webp",
+    "imageAlt": "Cápsula de alumínio com tampa",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/capsula-de-aluminio-com-tampa/capsula-de-aluminio-com-tampa"
+  },
+  {
+    "id": "material-em-aco-inox-capsula-de-aco-inox-para-evaporacao",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Cápsula de aço inox para evaporação",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Cápsula com bico e fundo arredondado para evaporação de líquidos e preparo de amostras.",
+    "sourceName": "CÁPSULA DE AÇO INOX PARA EVAPORAÇÃO",
+    "aliases": [
+      "PLF0017"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0017"
+      ]
+    ],
+    "variants": [
+      { "capacity": "50 mL", "reference": "VT0510PL", "detail": "65 × 30 mm" },
+      { "capacity": "60 mL", "reference": "VT0511PL", "detail": "70 × 30 mm" },
+      { "capacity": "80 mL", "reference": "VT0512PL", "detail": "80 × 30 mm" },
+      { "capacity": "90 mL", "reference": "VT0513PL", "detail": "85 × 30 mm" },
+      { "capacity": "100 mL", "reference": "VT0514PL", "detail": "90 × 30 mm" },
+      { "capacity": "180 mL", "reference": "VT0515PL", "detail": "100 × 40 mm" },
+      { "capacity": "200 mL", "reference": "VT0516PL", "detail": "110 × 35 mm" },
+      { "capacity": "250 mL", "reference": "VT0517PL", "detail": "115 × 50 mm" }
+    ],
+    "range": "50 mL a 250 mL",
+    "optionCount": "8 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "50 mL a 250 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/capsula-de-aco-inox/capsula-de-aco-inox-para-evaporacao",
+    "image": "assets/inox-aluminio/capsula-de-aco-inox-para-evaporacao.webp",
+    "imageAlt": "Cápsula de aço inox para evaporação",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/capsula-de-aco-inox/capsula-de-aco-inox-para-evaporacao"
+  },
+  {
+    "id": "material-em-aco-inox-capsula-de-aluminio-para-evaporacao",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Cápsula de alumínio para evaporação",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Cápsula para evaporação de líquidos, com medidas e referências organizadas por capacidade.",
+    "sourceName": "CÁPSULA DE ALUMÍNIO PARA EVAPORAÇÃO",
+    "aliases": [
+      "PLF0018"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0018"
+      ]
+    ],
+    "variants": [
+      { "capacity": "35 mL", "reference": "VT0501PL", "detail": "65 × 25 mm" },
+      { "capacity": "50 mL", "reference": "VT0502PL", "detail": "65 × 30 mm" },
+      { "capacity": "80 mL", "reference": "VT0503PL", "detail": "80 × 30 mm" },
+      { "capacity": "100 mL", "reference": "VT0504PL", "detail": "90 × 30 mm" },
+      { "capacity": "170 mL", "reference": "VT0505PL", "detail": "100 × 35 mm" },
+      { "capacity": "250 mL", "reference": "VT0506PL", "detail": "115 × 50 mm" },
+      { "capacity": "250 mL", "reference": "VT0507PL", "detail": "125 × 35 mm" },
+      { "capacity": "300 mL", "reference": "VT0508PL", "detail": "150 × 50 mm" }
+    ],
+    "range": "35 mL a 300 mL",
+    "optionCount": "8 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "35 mL a 300 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/capsula-de-aco-inox/capsula-de-aluminio-para-evaporacao",
+    "image": "assets/inox-aluminio/capsula-de-aluminio-para-evaporacao.webp",
+    "imageAlt": "Cápsula de alumínio para evaporação",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/capsula-de-aco-inox/capsula-de-aluminio-para-evaporacao"
+  },
+  {
+    "id": "material-em-aco-inox-capsula-de-niquel-para-evaporacao",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Cápsula de níquel para evaporação",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Cápsula de níquel para evaporação em bancada. A lista reúne quatro pares de capacidade e dimensões.",
+    "sourceName": "CÁPSULA DE NÍQUEL PARA EVAPORAÇÃO",
+    "aliases": [
+      "PLF0019"
+    ],
+    "features": [
+      [
+        "Material",
+        "Níquel"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0019"
+      ]
+    ],
+    "variants": [
+      { "capacity": "80 mL", "reference": "VT0520PL", "detail": "80 × 30 mm" },
+      { "capacity": "100 mL", "reference": "VT0521PL", "detail": "90 × 30 mm" },
+      { "capacity": "150 mL", "reference": "VT0522PL", "detail": "100 × 35 mm" },
+      { "capacity": "300 mL", "reference": "VT0523PL", "detail": "115 × 50 mm" }
+    ],
+    "range": "80 mL a 300 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "80 mL a 300 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/capsula-de-aco-inox/capsula-de-niquel-para-evaporacao",
+    "image": "assets/inox-aluminio/capsula-de-niquel-para-evaporacao.webp",
+    "imageAlt": "Cápsula de níquel para evaporação",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/capsula-de-aco-inox/capsula-de-niquel-para-evaporacao"
+  },
+  {
+    "id": "material-em-aco-inox-carrinho-de-aco-inox-com-bandejas",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Carrinho de aço inox com bandejas",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Carrinho para transporte de materiais com duas ou três bandejas. O conjunto varia em comprimento, largura e altura.",
+    "sourceName": "CARRINHO DE AÇO INOX (BANDEJAS)",
+    "aliases": [
+      "PLF0020"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0020"
+      ]
+    ],
+    "variants": [
+      { "capacity": "2 bandejas", "reference": "VT0585PL", "detail": "600 × 400 × 850 mm" },
+      { "capacity": "2 bandejas", "reference": "VT0586PL", "detail": "700 × 500 × 850 mm" },
+      { "capacity": "3 bandejas", "reference": "VT0587PL", "detail": "600 × 400 × 900 mm" },
+      { "capacity": "3 bandejas", "reference": "VT0588PL", "detail": "700 × 500 × 900 mm" }
+    ],
+    "range": "2 ou 3 bandejas",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "2 ou 3 bandejas",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/carrinho-de-aco-inox/carrinho-de-aco-inox-bandejas",
+    "image": "assets/inox-aluminio/carrinho-de-aco-inox-com-bandejas.webp",
+    "imageAlt": "Carrinho de aço inox com bandejas",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/carrinho-de-aco-inox/carrinho-de-aco-inox-bandejas"
+  },
+  {
+    "id": "material-em-aco-inox-carrinho-de-aco-inox-com-prateleiras",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Carrinho de aço inox com prateleiras",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Carrinho com duas ou três prateleiras para movimentar materiais. Compare as dimensões das quatro opções.",
+    "sourceName": "CARRINHO DE AÇO INOX (BANDEJAS)",
+    "aliases": [
+      "PLF0021"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0021"
+      ]
+    ],
+    "variants": [
+      { "capacity": "2 Prateleiras", "reference": "VT0589PL", "detail": "600 × 400 × 850 mm" },
+      { "capacity": "2 Prateleiras", "reference": "VT0590PL", "detail": "700 × 500 × 850 mm" },
+      { "capacity": "3 Prateleiras", "reference": "VT0591PL", "detail": "600 × 400 × 900 mm" },
+      { "capacity": "3 Prateleiras", "reference": "VT0592PL", "detail": "700 × 500 × 900 mm" }
+    ],
+    "range": "2 ou 3 prateleiras",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "2 ou 3 prateleiras",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/carrinho-de-aco-inox",
+    "image": "assets/inox-aluminio/carrinho-de-aco-inox-com-prateleiras.webp",
+    "imageAlt": "Carrinho de aço inox com prateleiras",
+    "imageSource": "Aço Inox e Alumínio 2.0.pdf, p. 5",
+    "imageCaption": "Foto de referência da prateleira na lista.",
+    "storeLabel": "Ver carrinhos na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-carrinho-de-aco-inox-com-plataformas",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Carrinho de aço inox com plataformas",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Carrinho para transporte de bancada com duas plataformas e rodízios. Está listado em dois tamanhos.",
+    "sourceName": "CARRINHO DE AÇO INOX (PLATAFORMA)",
+    "aliases": [
+      "PLF0022"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0022"
+      ]
+    ],
+    "variants": [
+      { "capacity": "2 plataformas", "reference": "VT0593PL", "detail": "600 × 400 × 1000 mm" },
+      { "capacity": "2 plataformas", "reference": "VT0594PL", "detail": "700 × 500 × 1000 mm" }
+    ],
+    "range": "2 plataformas",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "2 plataformas",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/carrinho-de-aco-inox",
+    "image": "assets/inox-aluminio/carrinho-de-aco-inox-com-plataformas.webp",
+    "imageAlt": "Carrinho de aço inox com plataformas",
+    "imageSource": "Aço Inox e Alumínio 2.0.pdf, p. 6",
+    "storeLabel": "Ver carrinhos na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-cesto-redondo-de-aco-inox",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Cesto redondo de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Cesto redondo para acomodar e movimentar materiais. A lista apresenta as dimensões de cada referência.",
+    "sourceName": "CESTO REDONDO",
+    "aliases": [
+      "PLF0023"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0023"
+      ]
+    ],
+    "variants": [
+      { "capacity": "120 × 120 mm", "reference": "VT0300PL" },
+      { "capacity": "150 × 150 mm", "reference": "VT0310PL" },
+      { "capacity": "150 × 200 mm", "reference": "VT0320PL" },
+      { "capacity": "200 × 150 mm", "reference": "VT0330PL" },
+      { "capacity": "200 × 200 mm", "reference": "VT0340PL" },
+      { "capacity": "200 × 250 mm", "reference": "VT0350PL" },
+      { "capacity": "250 × 250 mm", "reference": "VT0360PL" },
+      { "capacity": "250 × 300 mm", "reference": "VT0370PL" },
+      { "capacity": "300 × 300 mm", "reference": "VT0380PL" }
+    ],
+    "range": "120 × 120 mm a 300 × 300 mm",
+    "optionCount": "9 opções",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "120 × 120 mm a 300 × 300 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/cesto-em-aco-inox/cesto-redondo-em-aco-inox",
+    "image": "assets/inox-aluminio/cesto-redondo-de-aco-inox.webp",
+    "imageAlt": "Cesto redondo de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/cesto-em-aco-inox/cesto-redondo-em-aco-inox"
+  },
+  {
+    "id": "material-em-aco-inox-cesto-quadrado-ou-retangular",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Cesto quadrado ou retangular de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Cesto de aço inox em formato quadrado ou retangular, disponível em diferentes dimensões.",
+    "sourceName": "CESTO QUADRADO / RETANGULAR",
+    "aliases": [
+      "PLF0024"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0024"
+      ]
+    ],
+    "variants": [
+      { "capacity": "150 × 150 × 150 mm", "reference": "VT0400PL", "detail": "Quadrado" },
+      { "capacity": "200 × 200 × 200 mm", "reference": "VT0410PL", "detail": "Quadrado" },
+      { "capacity": "240 × 240 × 240 mm", "reference": "VT0420PL", "detail": "Quadrado" },
+      { "capacity": "250 × 350 × 100 mm", "reference": "VT0430PL", "detail": "Retangular" },
+      { "capacity": "300 × 340 × 70 mm", "reference": "VT0440PL", "detail": "Retangular" },
+      { "capacity": "350 × 300 × 100 mm", "reference": "VT0450PL", "detail": "Retangular" },
+      { "capacity": "400 × 460 × 100 mm", "reference": "VT0460PL", "detail": "Retangular" }
+    ],
+    "range": "Quadrado ou retangular",
+    "optionCount": "7 opções",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "Quadrado ou retangular",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/cesto-em-aco-inox/cesto-quadradoretangular-em-aco-inox",
+    "image": "assets/inox-aluminio/cesto-quadrado-ou-retangular.webp",
+    "imageAlt": "Cesto quadrado ou retangular de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/cesto-em-aco-inox/cesto-quadradoretangular-em-aco-inox"
+  },
+  {
+    "id": "material-em-aco-inox-cilindro-para-esterilizar-pipetas",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Cilindro de aço inox para esterilizar pipetas",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Recipiente cilíndrico para acondicionar pipetas. Escolha as dimensões conforme o tamanho das peças.",
+    "sourceName": "CILINDRO DE AÇO INOX PARA ESTERILIZAR PIPETAS",
+    "aliases": [
+      "PLF0025"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0025"
+      ]
+    ],
+    "variants": [
+      { "capacity": "50 × 400 mm", "reference": "VT0525PL" },
+      { "capacity": "50 × 490 mm", "reference": "VT0526PL" },
+      { "capacity": "60 × 360 mm", "reference": "VT0527PL" },
+      { "capacity": "60 × 400 mm", "reference": "VT0528PL" },
+      { "capacity": "90 × 360 mm", "reference": "VT0529PL" },
+      { "capacity": "90 × 400 mm", "reference": "VT0530PL" },
+      { "capacity": "90 × 480 mm", "reference": "VT0531PL" }
+    ],
+    "range": "50 × 400 mm a 90 × 480 mm",
+    "optionCount": "7 opções",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "50 × 400 mm a 90 × 480 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/cilindro-de-aco-inox/cilindro-de-aco-inox-p-esterilizar-pipetas",
+    "image": "assets/inox-aluminio/cilindro-para-esterilizar-pipetas.webp",
+    "imageAlt": "Cilindro de aço inox para esterilizar pipetas",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/cilindro-de-aco-inox/cilindro-de-aco-inox-p-esterilizar-pipetas"
+  },
+  {
+    "id": "material-em-aco-inox-cilindro-para-esterilizar-placas-de-petri",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Cilindro de aço inox para placas de Petri",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Cilindro para acondicionar placas de Petri. Cada opção informa o tamanho e a quantidade de placas compatíveis.",
+    "sourceName": "CILINDRO DE AÇO INOX PARA ESTERILIZAR PLACAS PETRI",
+    "aliases": [
+      "PLF0026"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0026"
+      ]
+    ],
+    "variants": [
+      { "capacity": "110 × 290 mm", "reference": "VT0535PL", "detail": "12 Placas de 100 × 20 mm" },
+      { "capacity": "130 × 130 mm", "reference": "VT0536PL", "detail": "08 Placas de 120 × 50 mm" }
+    ],
+    "range": "110 × 290 mm a 130 × 130 mm",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "110 × 290 mm a 130 × 130 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/cilindro-de-aco-inox/cilindro-de-aco-inox-p-esterilizar-placas-de-petri",
+    "image": "assets/inox-aluminio/cilindro-para-esterilizar-placas-de-petri.webp",
+    "imageAlt": "Cilindro de aço inox para placas de Petri",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/cilindro-de-aco-inox/cilindro-de-aco-inox-p-esterilizar-placas-de-petri"
+  },
+  {
+    "id": "material-em-aco-inox-concha-tipo-cereais",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Concha tipo cereais de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Concha com alça lateral para colher e transferir materiais granulados. Compare as opções por capacidade.",
+    "sourceName": "CONCHA TIPO CEREAIS DE AÇO INOX",
+    "aliases": [
+      "PLF0027"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0027"
+      ]
+    ],
+    "variants": [
+      { "capacity": "100 mL", "reference": "VT0540PL" },
+      { "capacity": "250 mL", "reference": "VT0541PL" },
+      { "capacity": "500 mL", "reference": "VT0542PL" },
+      { "capacity": "1.000 mL", "reference": "VT0543PL" },
+      { "capacity": "1.500 mL", "reference": "VT0544PL" },
+      { "capacity": "2.000 mL", "reference": "VT0545PL" },
+      { "capacity": "3.000 mL", "reference": "VT0546PL" },
+      { "capacity": "4.000 mL", "reference": "VT0547PL" },
+      { "capacity": "5.000 mL", "reference": "VT0548PL" }
+    ],
+    "range": "100 mL a 5.000 mL",
+    "optionCount": "9 opções",
+    "availabilityLabel": "Capacidades",
+    "availabilitySummary": "100 mL a 5.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/concha-tipo-cereais-em-aco-inox/concha-tipo-cereais-em-aco-inox",
+    "image": "assets/inox-aluminio/concha-tipo-cereais.webp",
+    "imageAlt": "Concha tipo cereais de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/concha-tipo-cereais-em-aco-inox/concha-tipo-cereais-em-aco-inox"
+  },
+  {
+    "id": "material-em-aco-inox-conjunto-de-filtracao-manifold",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Conjunto de filtração Manifold",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Sistema de filtração com versões para três ou seis provas. A lista distingue a base avulsa do conjunto completo.",
+    "sourceName": "CONJUNTO DE FILTRAÇÃO MANIFOLD",
+    "aliases": [
+      "PLF0028"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PLF0028"
+      ]
+    ],
+    "variants": [
+      { "capacity": "3 provas", "reference": "VT0500-3PL", "detail": "Somente a base" },
+      { "capacity": "3 provas", "reference": "VT0500-3CPL", "detail": "Conjunto completo com copos de 300 mL, presilhas, telas e rolhas" },
+      { "capacity": "6 provas", "reference": "VT0500-6PL", "detail": "Somente a base" },
+      { "capacity": "6 provas", "reference": "VT0500-6CPL", "detail": "Conjunto completo com copos de 300 mL, presilhas, telas e rolhas" }
+    ],
+    "range": "3 ou 6 provas",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Configurações do conjunto",
+    "availabilitySummary": "3 ou 6 provas",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/conjunto-de-filtracao-manifold/conjunto-de-filtracao-manifold",
+    "image": "assets/inox-aluminio/conjunto-de-filtracao-manifold.webp",
+    "imageAlt": "Conjunto de filtração Manifold",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/conjunto-de-filtracao-manifold/conjunto-de-filtracao-manifold"
+  },
+  {
+    "id": "material-em-aco-inox-copo-com-funil-para-filtracao",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Copo com funil para conjunto de filtração",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Conjunto com copo e funil, nas versões com presilha ou com encaixe por rosca.",
+    "sourceName": "COPO COM FUNIL PARA CONJUNTO DE FILTRAÇÃO",
+    "aliases": [
+      "PLF0029"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PLF0029"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Com presilha", "reference": "VT0580PL", "detail": "Copo de 300 mL, funil e presilha" },
+      { "capacity": "Com rosca", "reference": "VT0581PL", "detail": "Copo de 300 mL e funil" }
+    ],
+    "range": "Copo de 300 mL",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Configurações",
+    "availabilitySummary": "Copo de 300 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/conjunto-de-filtracao-em-aco-inox/copo-com-funil-para-conjunto-de-filtracao",
+    "image": "assets/inox-aluminio/copo-com-funil-para-filtracao.webp",
+    "imageAlt": "Copo com funil para conjunto de filtração",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/conjunto-de-filtracao-em-aco-inox/copo-com-funil-para-conjunto-de-filtracao"
+  },
+  {
+    "id": "material-em-aco-inox-copo-de-aco-inox",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Copo de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Copo para acondicionar e transferir líquidos, listado com capacidades e dimensões para diferentes rotinas de bancada.",
+    "sourceName": "COPO DE AÇO INOX",
+    "aliases": [
+      "PLF0030"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0030"
+      ]
+    ],
+    "variants": [
+      { "capacity": "150 mL", "reference": "VT0550PL", "detail": "60 × 60 mm" },
+      { "capacity": "250 mL", "reference": "VT0551PL", "detail": "70 × 70 mm" },
+      { "capacity": "350 mL", "reference": "VT0552PL", "detail": "80 × 80 mm" },
+      { "capacity": "500 mL", "reference": "VT0553PL", "detail": "90 × 90 mm" },
+      { "capacity": "600 mL", "reference": "VT0554PL", "detail": "100 × 100 mm" },
+      { "capacity": "1.000 mL", "reference": "VT0555PL", "detail": "100 × 140 mm" },
+      { "capacity": "1.300 mL", "reference": "VT0556PL", "detail": "120 × 120 mm" },
+      { "capacity": "2.000 mL", "reference": "VT0557PL", "detail": "130 × 180 mm" },
+      { "capacity": "3.000 mL", "reference": "VT0558PL", "detail": "150 × 200 mm" },
+      { "capacity": "4.000 mL", "reference": "VT0559PL", "detail": "180 × 200 mm" },
+      { "capacity": "5.000 mL", "reference": "VT0560PL", "detail": "180 × 240 mm" }
+    ],
+    "range": "150 mL a 5.000 mL",
+    "optionCount": "11 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "150 mL a 5.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/copo-de-aco-inox/copo-de-aco-inox",
+    "image": "assets/inox-aluminio/copo-de-aco-inox.webp",
+    "imageAlt": "Copo de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/copo-de-aco-inox/copo-de-aco-inox"
+  },
+  {
+    "id": "material-em-aco-inox-copo-de-aluminio-tipo-griffin",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Copo de alumínio tipo Griffin",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Copo cilíndrico de forma baixa com bico leve e fundo reto. A lista reúne oito capacidades.",
+    "sourceName": "COPO DE ALUMÍNIO TIPO GRIFFIN (FORMA BAIXA)",
+    "aliases": [
+      "PLF0031"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0031"
+      ]
+    ],
+    "variants": [
+      { "capacity": "50 mL", "reference": "VT0563PL", "detail": "40 × 50 mm" },
+      { "capacity": "100 mL", "reference": "VT0564PL", "detail": "50 × 50 mm" },
+      { "capacity": "150 mL", "reference": "VT0565PL", "detail": "60 × 60 mm" },
+      { "capacity": "250 mL", "reference": "VT0566PL", "detail": "70 × 70 mm" },
+      { "capacity": "400 mL", "reference": "VT0567PL", "detail": "80 × 90 mm" },
+      { "capacity": "600 mL", "reference": "VT0568PL", "detail": "100 × 100 mm" },
+      { "capacity": "1.000 mL", "reference": "VT0569PL", "detail": "100 × 140 mm" },
+      { "capacity": "2.000 mL", "reference": "VT0570PL", "detail": "130 × 160 mm" }
+    ],
+    "range": "50 mL a 2.000 mL",
+    "optionCount": "8 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "50 mL a 2.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/copo-de-aluminio/copo-de-aluminio-tipo-griffin-forma-baixa",
+    "image": "assets/inox-aluminio/copo-de-aluminio-tipo-griffin.webp",
+    "imageAlt": "Copo de alumínio tipo Griffin",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/copo-de-aluminio/copo-de-aluminio-tipo-griffin-forma-baixa"
+  },
+  {
+    "id": "material-em-aco-inox-copo-de-niquel",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Copo de níquel",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Copo de níquel para preparo e acondicionamento de amostras. As versões variam em capacidade e dimensões.",
+    "sourceName": "COPO DE NÍQUEL",
+    "aliases": [
+      "PLF0032"
+    ],
+    "features": [
+      [
+        "Material",
+        "Níquel"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0032"
+      ]
+    ],
+    "variants": [
+      { "capacity": "150 mL", "reference": "VT0561PL", "detail": "60 × 60 mm" },
+      { "capacity": "250 mL", "reference": "VT0562PL", "detail": "70 × 70 mm" }
+    ],
+    "range": "150 mL a 250 mL",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "150 mL a 250 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/copo-de-niquel/copo-de-niquel",
+    "image": "assets/inox-aluminio/copo-de-niquel.webp",
+    "imageAlt": "Copo de níquel",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/copo-de-niquel/copo-de-niquel"
+  },
+  {
+    "id": "material-em-aco-inox-ebuliometro",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Ebuliômetro",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Instrumento para medir o ponto de ebulição. A ficha reúne o kit e as referências de componentes avulsos da lista.",
+    "sourceName": "EBULIÔMETRO",
+    "aliases": [
+      "PLF0033"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PLF0033"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Kit Completo", "reference": "VT0700PL" },
+      { "capacity": "Caldeira com torneira", "reference": "VT0710PL" },
+      { "capacity": "Condensador", "reference": "VT0720PL" },
+      { "capacity": "Termômetro", "reference": "VT0730PL" },
+      { "capacity": "Régua", "reference": "VT0740PL" }
+    ],
+    "range": "Kit e peças avulsas",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Kit e componentes",
+    "availabilitySummary": "Kit e peças avulsas",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/ebuliometro/ebuliometro",
+    "image": "assets/inox-aluminio/ebuliometro.webp",
+    "imageAlt": "Ebuliômetro",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/ebuliometro/ebuliometro"
+  },
+  {
+    "id": "material-em-aco-inox-espatula-tipo-trapezio",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Espátula tipo trapézio",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Espátula para coletar e transferir materiais. A lista informa separadamente as dimensões da chapa e do cabo.",
+    "sourceName": "ESPÁTULA TIPO TRAPÉZIO",
+    "aliases": [
+      "PLF0034"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PLF0034"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Chapa: 120 × 120 mm", "reference": "VT9006PL", "detail": "Cabo: 25 × 100 mm" }
+    ],
+    "range": "Chapa de 120 × 120 mm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "Chapa de 120 × 120 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/espatula-tipo-trapezio/espatula-tipo-trapezio",
+    "image": "assets/inox-aluminio/espatula-tipo-trapezio.webp",
+    "imageAlt": "Espátula tipo trapézio",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/espatula-tipo-trapezio/espatula-tipo-trapezio"
+  },
+  {
+    "id": "material-em-aco-inox-estante-de-arame-para-tubos-de-ensaio",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Estante de arame para tubos de ensaio",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Estante para tubos com opções de 12 a 120 posições. Confira o acabamento e a faixa de diâmetros compatíveis.",
+    "sourceName": "ESTANTE DE ARAME PARA TUBOS DE ENSAIO",
+    "aliases": [
+      "PLF0035"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox ou aço carbono revestido de PVC"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0035"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 tubos", "reference": "VT0800PL", "detail": "Ø 13 a 25 mm · Aço carbono com PVC" },
+      { "capacity": "24 tubos", "reference": "VT0810PL", "detail": "Ø 13 a 25 mm · Aço carbono com PVC" },
+      { "capacity": "40 tubos", "reference": "VT0820PL", "detail": "Ø 13 a 25 mm · Aço carbono com PVC" },
+      { "capacity": "60 tubos", "reference": "VT0830PL", "detail": "Ø 13 a 25 mm · Aço carbono com PVC" },
+      { "capacity": "72 tubos", "reference": "VT0840PL", "detail": "Ø 13 a 25 mm · Aço carbono com PVC" },
+      { "capacity": "100 tubos", "reference": "VT0850PL", "detail": "Ø 13 a 25 mm · Aço carbono com PVC" },
+      { "capacity": "120 tubos", "reference": "VT0860PL", "detail": "Ø 13 a 25 mm · Aço carbono com PVC" },
+      { "capacity": "12 tubos", "reference": "VT0800IPL", "detail": "Ø 13 a 25 mm · Aço inox sem revestimento" },
+      { "capacity": "24 tubos", "reference": "VT0810IPL", "detail": "Ø 13 a 25 mm · Aço inox sem revestimento" },
+      { "capacity": "40 tubos", "reference": "VT0820IPL", "detail": "Ø 13 a 25 mm · Aço inox sem revestimento" },
+      { "capacity": "60 tubos", "reference": "VT0830IPL", "detail": "Ø 13 a 25 mm · Aço inox sem revestimento" },
+      { "capacity": "72 tubos", "reference": "VT0840IPL", "detail": "Ø 13 a 25 mm · Aço inox sem revestimento" },
+      { "capacity": "100 tubos", "reference": "VT0850IPL", "detail": "Ø 13 a 25 mm · Aço inox sem revestimento" },
+      { "capacity": "120 tubos", "reference": "VT0860IPL", "detail": "Ø 13 a 25 mm · Aço inox sem revestimento" }
+    ],
+    "range": "12 a 120 tubos",
+    "optionCount": "14 opções",
+    "availabilityLabel": "Capacidade e material",
+    "availabilitySummary": "12 a 120 tubos",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/estantes-para-tubos-de-ensaio/estante-para-tubo-em-arame-de-aco-inox",
+    "image": "assets/inox-aluminio/estante-de-arame-para-tubos-de-ensaio.webp",
+    "imageAlt": "Estante de arame para tubos de ensaio",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/estantes-para-tubos-de-ensaio/estante-para-tubo-em-arame-de-aco-inox",
+    "imageCaption": "Foto de referência da versão em aço inox.",
+    "storeLabel": "Ver estantes na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-funil-de-aco-inox",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Funil de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Funil com alça e haste de saída tubular. A ficha relaciona capacidade, dimensões do corpo e diâmetro da haste.",
+    "sourceName": "FUNIL DE AÇO INOX",
+    "aliases": [
+      "PLF0036"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0036"
+      ]
+    ],
+    "variants": [
+      { "capacity": "250 mL", "reference": "VT0870PL", "detail": "110 × 90 mm (haste Ø 20 mm)" },
+      { "capacity": "500 mL", "reference": "VT0871PL", "detail": "140 × 110 mm (haste Ø 20 mm)" },
+      { "capacity": "1.000 mL", "reference": "VT0872PL", "detail": "170 × 140 mm (haste Ø 20 mm)" },
+      { "capacity": "2.000 mL", "reference": "VT0873PL", "detail": "210 × 180 mm (haste Ø 20 mm)" },
+      { "capacity": "3.000 mL", "reference": "VT0874PL", "detail": "250 × 220 mm (haste Ø 20 mm)" },
+      { "capacity": "5.000 mL", "reference": "VT0875PL", "detail": "290 × 250 mm (haste Ø 25 mm)" },
+      { "capacity": "10.000 mL", "reference": "VT0876PL", "detail": "370 × 330 mm (haste Ø 25 mm)" }
+    ],
+    "range": "250 mL a 10.000 mL",
+    "optionCount": "7 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "250 mL a 10.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/funil-em-aco-inox/funil-em-aco-inox",
+    "image": "assets/inox-aluminio/funil-de-aco-inox.webp",
+    "imageAlt": "Funil de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/funil-em-aco-inox/funil-em-aco-inox"
+  },
+  {
+    "id": "material-em-aco-inox-funil-de-buchner-de-aco-inox",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Funil de Büchner de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Funil para filtração com opções de dimensões. O diâmetro da haste vem indicado em cada referência.",
+    "sourceName": "FUNIL BUCHNER DE AÇO INOX",
+    "aliases": [
+      "PLF0037"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0037"
+      ]
+    ],
+    "variants": [
+      { "capacity": "110 × 70 mm (haste Ø 25 mm)", "reference": "VT0880PL" },
+      { "capacity": "125 × 70 mm (haste Ø 25 mm)", "reference": "VT0881PL" },
+      { "capacity": "150 × 70 mm (haste Ø 25 mm)", "reference": "VT0882PL" },
+      { "capacity": "185 × 70 mm (haste Ø 25 mm)", "reference": "VT0883PL" },
+      { "capacity": "240 × 70 mm (haste Ø 25 mm)", "reference": "VT0884PL" }
+    ],
+    "range": "110 × 70 mm (haste Ø 25 mm) a 240 × 70 mm (haste Ø 25 mm)",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "110 × 70 mm (haste Ø 25 mm) a 240 × 70 mm (haste Ø 25 mm)",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/funil-em-aco-inox/funil-em-aco-inox-com-ou-sem-alca",
+    "image": "assets/inox-aluminio/funil-de-buchner-de-aco-inox.webp",
+    "imageAlt": "Funil de Büchner de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/funil-em-aco-inox/funil-em-aco-inox-com-ou-sem-alca"
+  },
+  {
+    "id": "material-em-aco-inox-garrafa-saca-amostra",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Garrafa saca-amostra",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Garrafa de 1.000 mL para coleta de amostras líquidas. Compare material, acabamento e tipo de vedação.",
+    "sourceName": "GARRAFA SACA AMOSTRA",
+    "aliases": [
+      "PLF0038"
+    ],
+    "features": [
+      [
+        "Material",
+        "Latão ou aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0038"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Ø 20 mm - Rolha PP", "reference": "VT0900PL", "detail": "Latão · Polido" },
+      { "capacity": "Ø 20 mm - Rolha PP", "reference": "VT0910PL", "detail": "Latão · Cromado" },
+      { "capacity": "Ø 37 mm - Rolha PP", "reference": "VT0920PL", "detail": "Latão · Polido" },
+      { "capacity": "Ø 37 mm - Rolha PP", "reference": "VT0930PL", "detail": "Latão · Cromado" },
+      { "capacity": "Ø 27 mm - Tampa rosqueável", "reference": "VT0940PL", "detail": "Latão · Polido" },
+      { "capacity": "Ø 27 mm - Tampa rosqueável", "reference": "VT0950PL", "detail": "Latão · Cromado" },
+      { "capacity": "Ø 20 mm - Rolha PP", "reference": "VT0900IPL", "detail": "Aço inox 304 · Polido" },
+      { "capacity": "Ø 37 mm - Rolha PP", "reference": "VT0920IPL", "detail": "Aço inox 304 · Polido" },
+      { "capacity": "Ø 27 mm - Tampa rosqueável", "reference": "VT0940IPL", "detail": "Aço inox 304 · Polido" }
+    ],
+    "range": "1.000 mL",
+    "optionCount": "9 opções",
+    "availabilityLabel": "Vedação e acabamento",
+    "availabilitySummary": "1.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/garrafa-saca-amostra/copia-garrafa-em-saca-amostra-em-chapa-de-aluminio",
+    "image": "assets/inox-aluminio/garrafa-saca-amostra.webp",
+    "imageAlt": "Garrafa saca-amostra",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/garrafa-saca-amostra/copia-garrafa-em-saca-amostra-em-chapa-de-aluminio",
+    "imageCaption": "Foto de referência da versão em aço inox.",
+    "storeLabel": "Ver versão em inox na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-modelo-plf0039",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Modelo PLF0039",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "A lista indica duas capacidades e três pavios de 50 mm. Confirme a denominação do item com a equipe ao consultar a referência.",
+    "sourceName": "GARRAFA SACA AMOSTRA",
+    "aliases": [
+      "PLF0039"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0039"
+      ]
+    ],
+    "variants": [
+      { "capacity": "60 mL", "reference": "VT0885PL" },
+      { "capacity": "150 mL", "reference": "VT0886PL" }
+    ],
+    "range": "60 mL a 150 mL",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidades",
+    "availabilitySummary": "60 mL a 150 mL",
+    "variantNote": "A denominação do modelo PLF0039 fica sob consulta.",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox",
+    "image": "assets/inox-aluminio/modelo-plf0039.webp",
+    "imageAlt": "Imagem associada ao modelo PLF0039 na lista",
+    "imageSource": "Aço Inox e Alumínio 2.0.pdf, p. 9",
+    "imageCaption": "Imagem associada ao modelo PLF0039 na lista.",
+    "storeLabel": "Ver a linha na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-lavador-automatico-de-pipetas",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Lavador automático de pipetas",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Lavador com cesto e alça para pipetas. Confira as dimensões totais e a área útil do recipiente.",
+    "sourceName": "LAVADOR AUTOMÁTICO DE PIPETAS",
+    "aliases": [
+      "PLF0040"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0040"
+      ]
+    ],
+    "variants": [
+      { "capacity": "150 × 520 mm", "reference": "VT0889PL", "detail": "Área útil de 150 × 420 mm" }
+    ],
+    "range": "150 × 520 mm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "150 × 520 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/lavador-automatico-de-pipetas/lavador-automatico-de-pipetas",
+    "image": "assets/inox-aluminio/lavador-automatico-de-pipetas.webp",
+    "imageAlt": "Lavador automático de pipetas",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/lavador-automatico-de-pipetas/lavador-automatico-de-pipetas"
+  },
+  {
+    "id": "material-em-aco-inox-percolador",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Percolador",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Recipiente listado em oito capacidades. Consulte a equipe para confirmar o material do modelo.",
+    "sourceName": "PERCOLADOR EM AÇO INOX",
+    "aliases": [
+      "PLF0041"
+    ],
+    "features": [
+      [
+        "Material",
+        "Sob consulta"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0041"
+      ]
+    ],
+    "variants": [
+      { "capacity": "500 mL", "reference": "VT0960PL" },
+      { "capacity": "1.000 mL", "reference": "VT0961PL" },
+      { "capacity": "2.000 mL", "reference": "VT0962PL" },
+      { "capacity": "3.000 mL", "reference": "VT0963PL" },
+      { "capacity": "4.000 mL", "reference": "VT0964PL" },
+      { "capacity": "5.000 mL", "reference": "VT0965PL" },
+      { "capacity": "10.000 mL", "reference": "VT0966PL" },
+      { "capacity": "20.000 mL", "reference": "VT0967PL" }
+    ],
+    "range": "500 mL a 20.000 mL",
+    "optionCount": "8 opções",
+    "availabilityLabel": "Capacidades",
+    "availabilitySummary": "500 mL a 20.000 mL",
+    "variantNote": "Consulte a equipe para confirmar o material.",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox",
+    "image": "assets/inox-aluminio/percolador.webp",
+    "imageAlt": "Percolador",
+    "imageSource": "Aço Inox e Alumínio 2.0.pdf, p. 10",
+    "storeLabel": "Ver a linha na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-pesa-filtro-de-aluminio-com-tampa",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Pesa-filtro de alumínio com tampa",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Recipiente com tampa para acondicionar amostras durante a pesagem. A lista reúne formas alta e baixa.",
+    "sourceName": "PESA FILTRO EM ALUMÍNIO COM TAMPA",
+    "aliases": [
+      "PLF0042"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0042"
+      ]
+    ],
+    "variants": [
+      { "capacity": "18 mL", "reference": "VT0970PL", "detail": "Forma Alta · 25 × 40 mm" },
+      { "capacity": "25 mL", "reference": "VT0971PL", "detail": "Forma Alta · 30 × 40 mm" },
+      { "capacity": "40 mL", "reference": "VT0972PL", "detail": "Forma Alta · 30 × 60 mm" },
+      { "capacity": "60 mL", "reference": "VT0973PL", "detail": "Forma Alta · 40 × 50 mm" },
+      { "capacity": "70 mL", "reference": "VT0974PL", "detail": "Forma Alta · 40 × 60 mm" },
+      { "capacity": "80 mL", "reference": "VT0975PL", "detail": "Forma Alta · 40 × 70 mm" },
+      { "capacity": "20 mL", "reference": "VT0980PL", "detail": "Forma Baixa · 40 × 20 mm" },
+      { "capacity": "50 mL", "reference": "VT0981PL", "detail": "Forma Baixa · 50 × 30 mm" },
+      { "capacity": "50 mL", "reference": "VT0982PL", "detail": "Forma Baixa · 55 × 25 mm" },
+      { "capacity": "80 mL", "reference": "VT0983PL", "detail": "Forma Baixa · 55 × 40 mm" },
+      { "capacity": "80 mL", "reference": "VT0984PL", "detail": "Forma Baixa · 60 × 30 mm" },
+      { "capacity": "150 mL", "reference": "VT0985PL", "detail": "Forma Baixa · 65 × 50 mm" },
+      { "capacity": "110 mL", "reference": "VT0986PL", "detail": "Forma Baixa · 70 × 30 mm" },
+      { "capacity": "250 mL", "reference": "VT0987PL", "detail": "Forma Baixa · 80 × 50 mm" },
+      { "capacity": "350 mL", "reference": "VT0988PL", "detail": "Forma Baixa · 80 × 70 mm" }
+    ],
+    "range": "18 mL a 350 mL",
+    "optionCount": "15 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "18 mL a 350 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox",
+    "storeLabel": "Ver a linha na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-picnometro-com-tampa",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Picnômetro com tampa",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Recipiente com tampa de orifício central para determinar massa específica ou densidade. Consulte as capacidades em quatro materiais.",
+    "sourceName": "PICNÔMETRO COM TAMPA",
+    "aliases": [
+      "PLF0043"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PLF0043"
+      ]
+    ],
+    "variants": [
+      { "capacity": "25 mL", "reference": "VT1000PL", "detail": "Aço Inox 304" },
+      { "capacity": "50 mL", "reference": "VT1010PL", "detail": "Aço Inox 304" },
+      { "capacity": "100 mL", "reference": "VT1020PL", "detail": "Aço Inox 304" },
+      { "capacity": "25 mL", "reference": "VT1030PL", "detail": "Alumínio" },
+      { "capacity": "50 mL", "reference": "VT1040PL", "detail": "Alumínio" },
+      { "capacity": "100 mL", "reference": "VT1050PL", "detail": "Alumínio" },
+      { "capacity": "25 mL", "reference": "VT1060PL", "detail": "Latão" },
+      { "capacity": "50 mL", "reference": "VT1070PL", "detail": "Latão" },
+      { "capacity": "100 mL", "reference": "VT1080PL", "detail": "Latão" },
+      { "capacity": "25 mL", "reference": "VT1090PL", "detail": "Bronze" },
+      { "capacity": "50 mL", "reference": "VT1100PL", "detail": "Bronze" },
+      { "capacity": "100 mL", "reference": "VT1110PL", "detail": "Bronze" }
+    ],
+    "range": "25 mL a 100 mL",
+    "optionCount": "12 opções",
+    "availabilityLabel": "Capacidades e materiais",
+    "availabilitySummary": "25 mL a 100 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/picnometro-com-tampa/picnometro-com-tampa",
+    "image": "assets/inox-aluminio/picnometro-com-tampa.webp",
+    "imageAlt": "Picnômetro com tampa",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/picnometro-com-tampa/picnometro-com-tampa"
+  },
+  {
+    "id": "material-em-aco-inox-pinca-dupla-para-bureta-tipo-castaloy",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Pinça dupla tipo Castaloy para bureta",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Pinça com molas de pressão, mufa e manípulo para fixar buretas ao suporte.",
+    "sourceName": "PINÇA DUPLA PARA BURETA TIPO CASTALOY",
+    "aliases": [
+      "PLF0044"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PLF0044"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Tamanho único", "reference": "VT1115PL" }
+    ],
+    "range": "Tamanho único",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "Tamanho único",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-dupla-para-bureta-tipo-castaloy",
+    "image": "assets/inox-aluminio/pinca-dupla-para-bureta-tipo-castaloy.webp",
+    "imageAlt": "Pinça dupla tipo Castaloy para bureta",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-dupla-para-bureta-tipo-castaloy"
+  },
+  {
+    "id": "material-em-aco-inox-placa-de-petri-com-tampa",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Placa de Petri com tampa",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Placa circular de fundo reto com tampa de encaixe externo. Compare as opções por dimensões e material.",
+    "sourceName": "PLACA PETRI COM TAMPA",
+    "aliases": [
+      "PLF0045"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox ou alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0045"
+      ]
+    ],
+    "variants": [
+      { "capacity": "60 × 20 mm", "reference": "VT1120PL", "detail": "Aço Inox" },
+      { "capacity": "80 × 20 mm", "reference": "VT1121PL", "detail": "Aço Inox" },
+      { "capacity": "100 × 20 mm", "reference": "VT1122PL", "detail": "Aço Inox" },
+      { "capacity": "120 × 20 mm", "reference": "VT1123PL", "detail": "Aço Inox" },
+      { "capacity": "60 × 20 mm", "reference": "VT1124PL", "detail": "Alumínio" },
+      { "capacity": "80 × 20 mm", "reference": "VT1125PL", "detail": "Alumínio" },
+      { "capacity": "100 × 20 mm", "reference": "VT1126PL", "detail": "Alumínio" },
+      { "capacity": "120 × 20 mm", "reference": "VT1127PL", "detail": "Alumínio" }
+    ],
+    "range": "Inox ou alumínio",
+    "optionCount": "8 opções",
+    "availabilityLabel": "Dimensões e materiais",
+    "availabilitySummary": "Inox ou alumínio",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/placa-petri-com-tampa/placa-petri-com-tampa-aco-inox",
+    "image": "assets/inox-aluminio/placa-de-petri-com-tampa.webp",
+    "imageAlt": "Placa de Petri com tampa",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/placa-petri-com-tampa/placa-petri-com-tampa-aco-inox",
+    "imageCaption": "Foto de referência da versão em aço inox.",
+    "storeLabel": "Ver versão em inox na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-pluviometro-ville-de-paris",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Pluviômetro Ville de Paris",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Coletor de precipitação com área de captação de 400 cm² e peneira de aço inox.",
+    "sourceName": "PLUVIÔMETRO VILLE DE PARIS",
+    "aliases": [
+      "PLF0046"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0046"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Captação de 400 cm²", "reference": "VT1210PL" }
+    ],
+    "range": "Captação de 400 cm²",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "Captação de 400 cm²",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox",
+    "storeLabel": "Ver a linha na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-presilha-para-conjunto-de-filtracao",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Presilha para conjunto de filtração",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Presilha para fixar os componentes de um conjunto de filtração. Consulte a compatibilidade com a sua montagem.",
+    "sourceName": "PRESILHA DE AÇO INOX PARA CONJUNTO DE FILTRAÇÃO",
+    "aliases": [
+      "PLF0047"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0047"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Presilha de aço inox", "reference": "VT1200PL" }
+    ],
+    "range": "Presilha de aço inox",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "Presilha de aço inox",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/placa-petri-com-tampa/presilha-de-aco-inox-para-conjunto-de-filtracao",
+    "image": "assets/inox-aluminio/presilha-para-conjunto-de-filtracao.webp",
+    "imageAlt": "Presilha para conjunto de filtração",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/placa-petri-com-tampa/presilha-de-aco-inox-para-conjunto-de-filtracao"
+  },
+  {
+    "id": "material-em-aco-inox-protetor-para-termometro",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Protetor para termômetro",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Acessório de proteção para termômetros de laboratório. A lista distingue os modelos pelo formato e pela base.",
+    "sourceName": "PROTETOR PARA TERMÔMETRO",
+    "aliases": [
+      "PLF0046"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PLF0046"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Cilíndrico", "reference": "VT1300PL", "detail": "Polido" },
+      { "capacity": "Cilíndrico", "reference": "VT1310PL", "detail": "Cromado" },
+      { "capacity": "Base de madeira", "reference": "VT1320PL" }
+    ],
+    "range": "Três configurações",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Formatos e acabamentos",
+    "availabilitySummary": "Três configurações",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/presilha-de-aco-inox/presilha-de-aco-inox-para-conjunto-de-filtracao-chapa-e-tubo-de-latao",
+    "image": "assets/inox-aluminio/protetor-para-termometro.webp",
+    "imageAlt": "Protetor para termômetro",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/presilha-de-aco-inox/presilha-de-aco-inox-para-conjunto-de-filtracao-chapa-e-tubo-de-latao"
+  },
+  {
+    "id": "material-em-aco-inox-quarteador-de-amostras",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Quarteador de amostras de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Quarteador para dividir amostras em porções. As opções variam pela quantidade e largura dos planos.",
+    "sourceName": "QUARTEADOR DE AMOSTRAS EM AÇO INOX",
+    "aliases": [
+      "PLF0047"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0047"
+      ]
+    ],
+    "variants": [
+      { "capacity": "8 Planos de 13 mm", "reference": "VT1330PL" },
+      { "capacity": "8 Planos de 16 mm", "reference": "VT1331PL" },
+      { "capacity": "8 Planos de 25 mm", "reference": "VT1332PL" },
+      { "capacity": "16 Planos de 13 mm", "reference": "VT1333PL" },
+      { "capacity": "16 Planos de 25 mm", "reference": "VT1334PL" }
+    ],
+    "range": "8 ou 16 planos",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Quantidade e medidas dos planos",
+    "availabilitySummary": "8 ou 16 planos",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/quartetador-de-amostras-em-aco-inox/quartetador-de-amostras-em-aco-inox",
+    "image": "assets/inox-aluminio/quarteador-de-amostras.webp",
+    "imageAlt": "Quarteador de amostras de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/quartetador-de-amostras-em-aco-inox/quartetador-de-amostras-em-aco-inox"
+  },
+  {
+    "id": "material-em-aco-inox-sonda-saca-amostra",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Sonda saca-amostra de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Sonda para coleta de amostras com ponteira maciça e tubo interno giratório. A lista reúne modelos simples e com cavidades.",
+    "sourceName": "SONDA SACA AMOSTRA EM AÇO INOX",
+    "aliases": [
+      "PLF0048"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0048"
+      ]
+    ],
+    "variants": [
+      { "capacity": "942 mm", "reference": "VT1400PL", "detail": "6 Cavidades" },
+      { "capacity": "400 mm", "reference": "VT1410PL", "detail": "3 Cavidades" },
+      { "capacity": "400 mm", "reference": "VT1420PL", "detail": "Modelo simples" },
+      { "capacity": "300 mm", "reference": "VT1430PL", "detail": "Modelo simples" }
+    ],
+    "range": "942 mm a 300 mm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Comprimentos e configuração",
+    "availabilitySummary": "942 mm a 300 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/sonda-saca-amostra/sonda-saca-amostra-em-aco-inox",
+    "image": "assets/inox-aluminio/sonda-saca-amostra.webp",
+    "imageAlt": "Sonda saca-amostra de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/sonda-saca-amostra/sonda-saca-amostra-em-aco-inox"
+  },
+  {
+    "id": "material-em-aco-inox-suporte-para-garrafa-saca-amostra",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Suporte para garrafa saca-amostra",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Suporte com alça articulável e trava para garrafa tipo reagente de 1.000 mL. A vidraria é fornecida separadamente.",
+    "sourceName": "SUPORTE PARA GARRAFA SACA AMOSTRA",
+    "aliases": [
+      "PLF0049"
+    ],
+    "features": [
+      [
+        "Material",
+        "Latão ou aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0049"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Latão polido", "reference": "VT1450PL" },
+      { "capacity": "Aço inox 304", "reference": "VT1450IPL" }
+    ],
+    "range": "Latão polido a Aço inox 304",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Materiais",
+    "availabilitySummary": "Latão polido a Aço inox 304",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/suporte-para-garrafa-saca-amostra/suporte-para-garrafa-saca-amostra",
+    "image": "assets/inox-aluminio/suporte-para-garrafa-saca-amostra.webp",
+    "imageAlt": "Suporte para garrafa saca-amostra",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/suporte-para-garrafa-saca-amostra/suporte-para-garrafa-saca-amostra"
+  },
+  {
+    "id": "material-em-aco-inox-tacho-de-aco-inox",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Tacho de aço inox",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Recipiente de bancada, disponível em seis combinações de capacidade e dimensões.",
+    "sourceName": "TACHO DE AÇO INOX",
+    "aliases": [
+      "PLF0048"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0048"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5.000 mL", "reference": "VT0010TPL", "detail": "180 × 240 mm" },
+      { "capacity": "10.000 mL", "reference": "VT0015TPL", "detail": "220 × 300 mm" },
+      { "capacity": "15.000 mL", "reference": "VT0020TPL", "detail": "250 × 330 mm" },
+      { "capacity": "20.000 mL", "reference": "VT0025TPL", "detail": "300 × 330 mm" },
+      { "capacity": "25.000 mL", "reference": "VT0030TPL", "detail": "300 × 380 mm" },
+      { "capacity": "50.000 mL", "reference": "VT0035TPL", "detail": "380 × 480 mm" }
+    ],
+    "range": "5.000 mL a 50.000 mL",
+    "optionCount": "6 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "5.000 mL a 50.000 mL",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/tacho-de-aco-inox/tacho-de-aco-inox",
+    "image": "assets/inox-aluminio/tacho-de-aco-inox.webp",
+    "imageAlt": "Tacho de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/tacho-de-aco-inox/tacho-de-aco-inox"
+  },
+  {
+    "id": "material-em-aco-inox-tampa-de-aco-inox-para-tubos-de-ensaio",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Tampa de aço inox para tubos de ensaio",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Compare a dimensão da tampa com o diâmetro externo do tubo de ensaio.",
+    "sourceName": "TAMPA DE AÇO INOX PARA TUBO DE ENSAIO",
+    "aliases": [
+      "PLF0049"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0049"
+      ]
+    ],
+    "variants": [
+      { "capacity": "15 mm", "reference": "VT1500PL", "detail": "Para tubo de 13/14 mm (externo)" },
+      { "capacity": "17 mm", "reference": "VT1510PL", "detail": "Para tubo de 15/16 mm (externo)" },
+      { "capacity": "20 mm", "reference": "VT1520PL", "detail": "Para tubo de 18/19 mm (externo)" },
+      { "capacity": "23 mm", "reference": "VT1530PL", "detail": "Para tubo de 20/22 mm (externo)" },
+      { "capacity": "26 mm", "reference": "VT1540PL", "detail": "Para tubo de 23/24 mm (externo)" },
+      { "capacity": "38 mm", "reference": "VT1550PL", "detail": "Para tubo de 35/36 mm (externo)" },
+      { "capacity": "40 mm", "reference": "VT1560PL", "detail": "Para tubo de 37/38 mm (externo)" },
+      { "capacity": "42 mm", "reference": "VT1570PL", "detail": "Para tubo de 39/40 mm (externo)" }
+    ],
+    "range": "15 a 42 mm",
+    "optionCount": "8 opções",
+    "availabilityLabel": "Medidas da tampa e do tubo",
+    "availabilitySummary": "15 a 42 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/tacho-de-aco-inox/tacho-de-aco-inox-para-tubo-de-ensaio",
+    "image": "assets/inox-aluminio/tampa-de-aco-inox-para-tubos-de-ensaio.webp",
+    "imageAlt": "Tampa de aço inox para tubos de ensaio",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/tacho-de-aco-inox/tacho-de-aco-inox-para-tubo-de-ensaio"
+  },
+  {
+    "id": "material-em-aco-inox-tela-de-arame-com-refratario",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Tela de arame com refratário",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Tela com disco refratário para apoiar recipientes em uma montagem de bancada. As opções são organizadas pelas dimensões.",
+    "sourceName": "TELA DE ARAME COM REFRATÁRIO",
+    "aliases": [
+      "PLF0050"
+    ],
+    "features": [
+      [
+        "Modelo na lista",
+        "PLF0050"
+      ]
+    ],
+    "variants": [
+      { "capacity": "100 × 100 mm", "reference": "VT1600PL" },
+      { "capacity": "120 × 120 mm", "reference": "VT1610PL" },
+      { "capacity": "140 × 140 mm", "reference": "VT1620PL" },
+      { "capacity": "160 × 160 mm", "reference": "VT1630PL" },
+      { "capacity": "180 × 180 mm", "reference": "VT1640PL" },
+      { "capacity": "200 × 200 mm", "reference": "VT1650PL" },
+      { "capacity": "220 × 220 mm", "reference": "VT1660PL" },
+      { "capacity": "240 × 240 mm", "reference": "VT1670PL" },
+      { "capacity": "260 × 260 mm", "reference": "VT1680PL" },
+      { "capacity": "280 × 280 mm", "reference": "VT1790PL" },
+      { "capacity": "300 × 300 mm", "reference": "VT1700PL" }
+    ],
+    "range": "100 × 100 mm a 300 × 300 mm",
+    "optionCount": "11 opções",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "100 × 100 mm a 300 × 300 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/telas-de-arame-com-disco-refratario-no-centro",
+    "image": "assets/inox-aluminio/tela-de-arame-com-refratario.webp",
+    "imageAlt": "Tela de arame com refratário",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/telas-de-arame-com-disco-refratario-no-centro",
+    "storeLabel": "Ver telas na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-tripe-com-aro-trefilado",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Tripé com aro trefilado",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Tripé para apoiar telas e recipientes. As quatro opções variam pelas medidas de largura e altura.",
+    "sourceName": "TRIPÉ COM ARO TREFILADO",
+    "aliases": [
+      "PLF0051"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço carbono zincado"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0051"
+      ]
+    ],
+    "variants": [
+      { "capacity": "100 × 180 mm", "reference": "VT1800PL" },
+      { "capacity": "120 × 200 mm", "reference": "VT1810PL" },
+      { "capacity": "150 × 260 mm", "reference": "VT1820PL" },
+      { "capacity": "180 × 230 mm", "reference": "VT1830PL" }
+    ],
+    "range": "100 × 180 mm a 180 × 230 mm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Dimensões e referências",
+    "availabilitySummary": "100 × 180 mm a 180 × 230 mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/tripes-para-laboratorios",
+    "image": "assets/inox-aluminio/tripe-com-aro-trefilado.webp",
+    "imageAlt": "Tripé com aro trefilado",
+    "imageSource": "Aço Inox e Alumínio 2.0.pdf, p. 13",
+    "storeLabel": "Ver tripés na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-viscosimetro-cup-ford",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Viscosímetro Cup Ford",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Copo para avaliação da viscosidade pelo tempo de escoamento. A lista também distingue kits e peças avulsas.",
+    "sourceName": "VISCOSÍMETRO CUP FORD",
+    "aliases": [
+      "PLF0052"
+    ],
+    "features": [
+      [
+        "Material",
+        "Copo de alumínio ou aço inox 304"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0052"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Alumínio", "reference": "VT2000PL", "detail": "Acompanha orifício nº 2" },
+      { "capacity": "Alumínio", "reference": "VT2010PL", "detail": "Acompanha orifício nº 3" },
+      { "capacity": "Alumínio", "reference": "VT2020PL", "detail": "Acompanha orifício nº 4" },
+      { "capacity": "Alumínio", "reference": "VT2030PL", "detail": "Acompanha orifício nº 5" },
+      { "capacity": "Alumínio", "reference": "VT2040PL", "detail": "Acompanha orifício nº 6" },
+      { "capacity": "Alumínio", "reference": "VT2050PL", "detail": "Acompanha orifício nº 7" },
+      { "capacity": "Aço inox 304", "reference": "VT2000IPL", "detail": "Acompanha orifício nº 2" },
+      { "capacity": "Aço inox 304", "reference": "VT2010IPL", "detail": "Acompanha orifício nº 3" },
+      { "capacity": "Aço inox 304", "reference": "VT2020IPL", "detail": "Acompanha orifício nº 4" },
+      { "capacity": "Aço inox 304", "reference": "VT2030IPL", "detail": "Acompanha orifício nº 5" },
+      { "capacity": "Aço inox 304", "reference": "VT2040IPL", "detail": "Acompanha orifício nº 6" },
+      { "capacity": "Aço inox 304", "reference": "VT2040IPL", "detail": "Acompanha orifício nº 7" },
+      { "capacity": "Kit com copo de alumínio", "reference": "VT2070PL", "detail": "Tripé e sapatas de alumínio, nível de bolha, lâmina de vidro e orifícios nº 2, 3, 4, 5, 6 e 8" },
+      { "capacity": "Kit com copo de aço inox", "reference": "VT2070IPL", "detail": "Tripé e sapatas de alumínio, nível de bolha, lâmina de vidro e orifícios nº 2, 3, 4, 5, 6 e 8" },
+      { "capacity": "Orifício nº 2", "reference": "VT2060-2PL" },
+      { "capacity": "Orifício nº 3", "reference": "VT2060-3PL" },
+      { "capacity": "Orifício nº 4", "reference": "VT2060-4PL" },
+      { "capacity": "Orifício nº 5", "reference": "VT2060-5PL" },
+      { "capacity": "Orifício nº 6", "reference": "VT2060-6PL" },
+      { "capacity": "Orifício nº 7", "reference": "VT2060-7PL" },
+      { "capacity": "Orifício nº 8", "reference": "VT2060-8PL" }
+    ],
+    "range": "Copos, kits e orifícios",
+    "optionCount": "21 opções",
+    "availabilityLabel": "Copos, kits e peças avulsas",
+    "availabilitySummary": "Copos, kits e orifícios",
+    "variantNote": "A referência VT2040IPL aparece para os orifícios nº 6 e nº 7. Confirme a referência ao consultar a equipe.",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/viscosimetro-cup-ford",
+    "image": "assets/inox-aluminio/viscosimetro-cup-ford.webp",
+    "imageAlt": "Viscosímetro Cup Ford",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/viscosimetro-cup-ford/viscosimetro-cup-ford",
+    "imageCaption": "Foto de referência da versão com tripé.",
+    "storeLabel": "Ver viscosímetros na loja virtual"
+  },
+  {
+    "id": "material-em-aco-inox-viscosimetro-zahn",
+    "type": "material-em-aco-inox",
+    "category": "Materiais em inox e alumínio",
+    "name": "Viscosímetro Zahn",
+    "subtitle": "Materiais em inox e alumínio",
+    "description": "Copo de imersão para avaliação da viscosidade pelo tempo de escoamento. A lista traz modelos numerados de 1 a 5 em dois materiais.",
+    "sourceName": "VISCOSÍMETRO ZAHN",
+    "aliases": [
+      "PLF0053"
+    ],
+    "features": [
+      [
+        "Material",
+        "Latão ou alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0053"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Copo nº 1", "reference": "VT2300PL", "detail": "Latão usinado" },
+      { "capacity": "Copo nº 2", "reference": "VT2310PL", "detail": "Latão usinado" },
+      { "capacity": "Copo nº 3", "reference": "VT2320PL", "detail": "Latão usinado" },
+      { "capacity": "Copo nº 4", "reference": "VT2330PL", "detail": "Latão usinado" },
+      { "capacity": "Copo nº 5", "reference": "VT2340PL", "detail": "Latão usinado" },
+      { "capacity": "Copo nº 1", "reference": "VT2500PL", "detail": "Alumínio usinado" },
+      { "capacity": "Copo nº 2", "reference": "VT2510PL", "detail": "Alumínio usinado" },
+      { "capacity": "Copo nº 3", "reference": "VT2520PL", "detail": "Alumínio usinado" },
+      { "capacity": "Copo nº 4", "reference": "VT2530PL", "detail": "Alumínio usinado" },
+      { "capacity": "Copo nº 5", "reference": "VT2540PL", "detail": "Alumínio usinado" }
+    ],
+    "range": "Copos nº 1 a 5",
+    "optionCount": "10 opções",
+    "availabilityLabel": "Numeração e materiais",
+    "availabilitySummary": "Copos nº 1 a 5",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/viscosimetro-zahn/viscosimetro-zahn-latao-ou-aluminio",
+    "image": "assets/inox-aluminio/viscosimetro-zahn.webp",
+    "imageAlt": "Viscosímetro Zahn",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/viscosimetro-zahn/viscosimetro-zahn-latao-ou-aluminio"
+  }
+]

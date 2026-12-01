@@ -1,0 +1,1254 @@
+[
+  {
+    "id": "porcelanas-gral-com-pistilo",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Gral com pistilo",
+    "subtitle": "Porcelanas",
+    "description": "O conjunto Chiarotti é indicado para triturar, moer e misturar sólidos no preparo de amostras. O acabamento esmaltado facilita a limpeza das superfícies revestidas.",
+    "sourceName": "Gral com pistilo",
+    "aliases": [
+      "almofariz",
+      "graal",
+      "Chiarotti"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Itens inclusos",
+        "1 gral e 1 pistilo"
+      ]
+    ],
+    "variants": [
+      { "capacity": "60 mL", "reference": "PL1-60", "detail": "Ø 72 mm" },
+      { "capacity": "80 mL", "reference": "PL1-80", "detail": "Ø 90 mm" },
+      { "capacity": "100 mL", "reference": "PL1-100", "detail": "Ø 92 mm" },
+      { "capacity": "160 mL", "reference": "PL1-160", "detail": "Ø 100 mm" },
+      { "capacity": "180 mL", "reference": "PL1-180", "detail": "Ø 103 mm" },
+      { "capacity": "305 mL", "reference": "PL1-305", "detail": "Ø 120 mm" },
+      { "capacity": "500 mL", "reference": "PL1-500", "detail": "Ø 148 mm" },
+      { "capacity": "610 mL", "reference": "PL1-610", "detail": "Ø 151 mm" },
+      { "capacity": "1.160 mL", "reference": "PL1-1160", "detail": "Ø 185 mm" },
+      { "capacity": "1.735 mL", "reference": "PL1-1735", "detail": "Ø 225 mm" },
+      { "capacity": "2.500 mL", "reference": "PL1-2500", "detail": "Ø 250 mm" },
+      { "capacity": "4.170 mL", "reference": "PL1-4170", "detail": "Ø 280 mm" },
+      { "capacity": "7.000 mL", "reference": "PL1-7000", "detail": "Ø 317 mm" },
+      { "capacity": "10.000 mL", "reference": "PL1-10.000", "detail": "Ø 390 mm" }
+    ],
+    "range": "60 mL a 10.000 mL",
+    "optionCount": "14 capacidades",
+    "image": "assets/porcelana-gral-pistilo.jpg",
+    "imageAlt": "Conjuntos de gral e pistilo de porcelana em diferentes tamanhos",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/gral-com-pistilo",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/gral-com-pistilo",
+    "availabilityLabel": "Capacidades e diâmetros",
+    "availabilitySummary": "60 mL a 10.000 mL"
+  },
+  {
+    "id": "porcelanas-pistilo-com-cabo-de-madeira",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Pistilo com cabo de madeira",
+    "subtitle": "Porcelanas",
+    "description": "A extremidade de porcelana trabalha com o gral para triturar e misturar sólidos. O cabo de madeira está disponível em seis comprimentos para uso com gral de diferentes tamanhos.",
+    "sourceName": "Pistilo com cabo de madeira",
+    "aliases": [
+      "pistilo madeira",
+      "PL2A-0",
+      "PL2A-1",
+      "PL2A-2",
+      "PL2A-3",
+      "PL2A-4",
+      "PL2A-5"
+    ],
+    "features": [
+      [
+        "Extremidade",
+        "Porcelana"
+      ],
+      [
+        "Cabo",
+        "Madeira"
+      ]
+    ],
+    "variants": [
+      { "capacity": "120 mm", "reference": "P2A-0" },
+      { "capacity": "175 mm", "reference": "P2A-1" },
+      { "capacity": "220 mm", "reference": "P2A-2" },
+      { "capacity": "250 mm", "reference": "P2A-3" },
+      { "capacity": "310 mm", "reference": "P2A-4" },
+      { "capacity": "360 mm", "reference": "P2A-5" }
+    ],
+    "range": "120 mm a 360 mm",
+    "optionCount": "6 comprimentos",
+    "image": "assets/porcelana-pistilo-madeira.png",
+    "imageAlt": "Pistilo com cabo de madeira",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/pistilo-com-cabo-de-madeira",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/pistilo-com-cabo-de-madeira",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "120 mm a 360 mm"
+  },
+  {
+    "id": "porcelanas-pistilo-de-porcelana",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Pistilo de porcelana",
+    "subtitle": "Porcelanas",
+    "description": "Pistilo de porcelana para moagem manual, pulverização e mistura de sólidos no gral. Escolha o comprimento de acordo com o tamanho do recipiente e o material a preparar.",
+    "sourceName": "Pistilo de porcelana",
+    "aliases": [
+      "pistilo inteiro de porcelana"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Uso",
+        "Moagem manual"
+      ]
+    ],
+    "variants": [
+      { "capacity": "100 mm", "reference": "PL2B-0" },
+      { "capacity": "110 mm", "reference": "PL2B-1" },
+      { "capacity": "170 mm", "reference": "PL2B-2" },
+      { "capacity": "220 mm", "reference": "PL2B-3" },
+      { "capacity": "245 mm", "reference": "PL2B-4" },
+      { "capacity": "260 mm", "reference": "PL2B-5" }
+    ],
+    "range": "100 mm a 260 mm",
+    "optionCount": "6 comprimentos",
+    "image": "assets/porcelana-pistilo.png",
+    "imageAlt": "Pistilo de porcelana",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/pistilo-de-porcelana",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/pistilo-de-porcelana",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "100 mm a 260 mm"
+  },
+  {
+    "id": "porcelanas-funil-de-buchner",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Funil de Büchner",
+    "subtitle": "Porcelanas",
+    "description": "Funil de porcelana com placa perfurada para filtração a vácuo. A placa apoia o papel de filtro, e a haste permite o encaixe na montagem de filtração.",
+    "sourceName": "Funil de Büchner",
+    "aliases": [
+      "funil buchner",
+      "funil buechner",
+      "funil de porcelana"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Uso",
+        "Filtração a vácuo"
+      ]
+    ],
+    "variants": [
+      { "capacity": "6 mL", "reference": "PL3-20", "detail": "Ø 20 mm" },
+      { "capacity": "35 mL", "reference": "PL3-45", "detail": "Ø 45 mm" },
+      { "capacity": "73 mL", "reference": "PL3-55", "detail": "Ø 55 mm" },
+      { "capacity": "100 mL", "reference": "PL3-70", "detail": "Ø 70 mm" },
+      { "capacity": "230 mL", "reference": "PL3-90", "detail": "Ø 90 mm" },
+      { "capacity": "460 mL", "reference": "PL3-115", "detail": "Ø 115 mm" },
+      { "capacity": "580 mL", "reference": "PL3-125", "detail": "Ø 125 mm" },
+      { "capacity": "950 mL", "reference": "PL3-150", "detail": "Ø 150 mm" },
+      { "capacity": "1.700 mL", "reference": "PL3-185", "detail": "Ø 185 mm" },
+      { "capacity": "3.700 mL", "reference": "PL3-240", "detail": "Ø 240 mm" },
+      { "capacity": "7.500 mL", "reference": "PL3-320", "detail": "Ø 320 mm" }
+    ],
+    "range": "6 mL a 7.500 mL",
+    "optionCount": "11 capacidades",
+    "image": "assets/porcelanas/funil-de-buchner.webp",
+    "imageAlt": "Funil de Büchner",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/funil-de-buchner",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/funil-de-buchner",
+    "availabilityLabel": "Capacidades e diâmetros",
+    "availabilitySummary": "6 mL a 7.500 mL"
+  },
+  {
+    "id": "porcelanas-caneca-graduada",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Caneca graduada",
+    "subtitle": "Porcelanas",
+    "description": "Caneca de porcelana com alça, bico e graduação interna. Serve para preparar e transferir líquidos na bancada, com marcações para acompanhar o volume.",
+    "sourceName": "Caneca graduada",
+    "aliases": [
+      "caneca de porcelana"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Formato",
+        "Graduada, com bico e alça"
+      ]
+    ],
+    "variants": [
+      { "capacity": "125 mL", "reference": "PL4-125" },
+      { "capacity": "250 mL", "reference": "PL4-250" },
+      { "capacity": "500 mL", "reference": "PL4-500" },
+      { "capacity": "1.000 mL", "reference": "PL4-1000" },
+      { "capacity": "2.000 mL", "reference": "PL4-2000" }
+    ],
+    "range": "125 mL a 2.000 mL",
+    "optionCount": "5 capacidades",
+    "image": "assets/porcelanas/caneca-graduada.webp",
+    "imageAlt": "Caneca graduada",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/caneca-graduada",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/caneca-graduada",
+    "availabilityLabel": "Capacidades",
+    "availabilitySummary": "125 mL a 2.000 mL"
+  },
+  {
+    "id": "porcelanas-capsula-fundo-redondo",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Cápsula de evaporação de fundo redondo",
+    "subtitle": "Porcelanas",
+    "description": "Cápsula de porcelana para evaporar líquidos e concentrar amostras. O fundo arredondado reúne o conteúdo no centro e o bico facilita a transferência.",
+    "sourceName": "Cápsula de evaporação de fundo redondo",
+    "aliases": [
+      "cápsula de porcelana",
+      "cápsula redonda"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Formato",
+        "Fundo redondo"
+      ]
+    ],
+    "variants": [
+      { "capacity": "4 mL", "reference": "PL5-27", "detail": "Ø 27 mm" },
+      { "capacity": "10 mL", "reference": "PL5-40", "detail": "Ø 40 mm" },
+      { "capacity": "25 mL", "reference": "PL5-50", "detail": "Ø 50 mm" },
+      { "capacity": "35 mL", "reference": "PL5-60", "detail": "Ø 60 mm" },
+      { "capacity": "50 mL", "reference": "PL5-70", "detail": "Ø 70 mm" },
+      { "capacity": "75 mL", "reference": "PL5-80", "detail": "Ø 80 mm" },
+      { "capacity": "95 mL", "reference": "PL5-85", "detail": "Ø 85 mm" },
+      { "capacity": "115 mL", "reference": "PL5-95", "detail": "Ø 95 mm" },
+      { "capacity": "170 mL", "reference": "PL5-105", "detail": "Ø 105 mm" },
+      { "capacity": "225 mL", "reference": "PL5-110", "detail": "Ø 110 mm" },
+      { "capacity": "285 mL", "reference": "PL5-120", "detail": "Ø 120 mm" },
+      { "capacity": "300 mL", "reference": "PL5-130", "detail": "Ø 130 mm" },
+      { "capacity": "350 mL", "reference": "PL-140", "detail": "Ø 140 mm" },
+      { "capacity": "420 mL", "reference": "PL5-150", "detail": "Ø 150 mm" },
+      { "capacity": "580 mL", "reference": "PL5-160", "detail": "Ø 160 mm" },
+      { "capacity": "700 mL", "reference": "PL5-180", "detail": "Ø 180 mm" },
+      { "capacity": "850 mL", "reference": "PL5-190", "detail": "Ø 190 mm" },
+      { "capacity": "1.000 mL", "reference": "PL5-200", "detail": "Ø 200 mm" },
+      { "capacity": "1.255 mL", "reference": "PL5-210", "detail": "Ø 210 mm" },
+      { "capacity": "1.500 mL", "reference": "PL5-240", "detail": "Ø 240 mm" },
+      { "capacity": "3.000 mL", "reference": "PL5-300", "detail": "Ø 300 mm" },
+      { "capacity": "5.000 mL", "reference": "PL5-355", "detail": "Ø 355 mm" },
+      { "capacity": "8.500 mL", "reference": "PL5-400", "detail": "Ø 400 mm" },
+      { "capacity": "1.500 mL", "reference": "PL5-470", "detail": "Ø 470 mm" }
+    ],
+    "range": "4 mL a 8.500 mL",
+    "optionCount": "24 medidas",
+    "image": "assets/porcelanas/capsula-fundo-redondo.webp",
+    "imageAlt": "Cápsula de evaporação de fundo redondo",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/capsula-de-evaporacao",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/capsula-de-evaporacao",
+    "availabilityLabel": "Capacidades e diâmetros",
+    "availabilitySummary": "4 mL a 8.500 mL"
+  },
+  {
+    "id": "porcelanas-capsula-fundo-chato",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Cápsula de evaporação de fundo chato",
+    "subtitle": "Porcelanas",
+    "description": "Cápsula de porcelana para evaporar líquidos e concentrar amostras. A base plana dá apoio à peça na bancada e o bico ajuda a verter o conteúdo.",
+    "sourceName": "Cápsula de evaporação de fundo chato",
+    "aliases": [
+      "cápsula de porcelana",
+      "cápsula fundo plano"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Formato",
+        "Fundo chato"
+      ]
+    ],
+    "variants": [
+      { "capacity": "4 mL", "reference": "PL5C-27", "detail": "Ø 27 mm" },
+      { "capacity": "10 mL", "reference": "PL5C-40", "detail": "Ø 40 mm" },
+      { "capacity": "25 mL", "reference": "PL5C-50", "detail": "Ø 50 mm" },
+      { "capacity": "35 mL", "reference": "PL5C-60", "detail": "Ø 60 mm" },
+      { "capacity": "50 mL", "reference": "PL5C-70", "detail": "Ø 70 mm" },
+      { "capacity": "75 mL", "reference": "PL5C-80", "detail": "Ø 80 mm" },
+      { "capacity": "95 mL", "reference": "PL5C-85", "detail": "Ø 85 mm" },
+      { "capacity": "115 mL", "reference": "PL5C-95", "detail": "Ø 95 mm" },
+      { "capacity": "170 mL", "reference": "PL5C-105", "detail": "Ø 105 mm" },
+      { "capacity": "225 mL", "reference": "PL5C-110", "detail": "Ø 110 mm" },
+      { "capacity": "285 mL", "reference": "PL5C-120", "detail": "Ø 120 mm" },
+      { "capacity": "300 mL", "reference": "PL5C-130", "detail": "Ø 130 mm" },
+      { "capacity": "350 mL", "reference": "PLC-140", "detail": "Ø 140 mm" },
+      { "capacity": "420 mL", "reference": "PL5C-150", "detail": "Ø 150 mm" },
+      { "capacity": "580 mL", "reference": "PL5C-160", "detail": "Ø 160 mm" },
+      { "capacity": "700 mL", "reference": "PL5C-180", "detail": "Ø 180 mm" },
+      { "capacity": "850 mL", "reference": "PL5C-190", "detail": "Ø 190 mm" },
+      { "capacity": "1.000 mL", "reference": "PL5C-200", "detail": "Ø 200 mm" },
+      { "capacity": "1.255 mL", "reference": "PL5C-210", "detail": "Ø 210 mm" },
+      { "capacity": "1.500 mL", "reference": "PL5C-240", "detail": "Ø 240 mm" }
+    ],
+    "range": "4 mL a 1.500 mL",
+    "optionCount": "20 capacidades",
+    "image": "assets/porcelanas/capsula-fundo-chato.webp",
+    "imageAlt": "Cápsula de evaporação de fundo chato",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/capsula-de-evaporacao/capsula-de-evaporacao-fundo-chato",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/capsula-de-evaporacao/capsula-de-evaporacao-fundo-chato",
+    "availabilityLabel": "Capacidades e diâmetros",
+    "availabilitySummary": "4 mL a 1.500 mL"
+  },
+  {
+    "id": "porcelanas-cadinho-fusao-forma-alta",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Cadinho de fusão de forma alta",
+    "subtitle": "Porcelanas",
+    "description": "Cadinho de porcelana de perfil alto para procedimentos de aquecimento e fusão de amostras. A tabela reúne as capacidades e os dois diâmetros indicados para cada modelo.",
+    "sourceName": "Cadinho de fusão de forma alta",
+    "aliases": [
+      "cadinho alto",
+      "cadinho 6A"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Formato",
+        "Forma alta"
+      ]
+    ],
+    "variants": [
+      { "capacity": "9 mL", "reference": "PL6A-29", "detail": "Ø 30 e 16 mm" },
+      { "capacity": "13 mL", "reference": "PL6A-33", "detail": "Ø 32 e 19 mm" },
+      { "capacity": "20 mL", "reference": "PL6A-37", "detail": "Ø 35 e 19 mm" },
+      { "capacity": "25 mL", "reference": "PL6A-40", "detail": "Ø 41 e 23 mm" },
+      { "capacity": "30 mL", "reference": "PL6A-45", "detail": "Ø 42 e 25 mm" },
+      { "capacity": "35 mL", "reference": "PL6A-48", "detail": "Ø 44 e 24 mm" },
+      { "capacity": "45 mL", "reference": "PL6A-49", "detail": "Ø 46 e 22 mm" },
+      { "capacity": "55 mL", "reference": "PL6A-53", "detail": "Ø 51 e 29 mm" },
+      { "capacity": "75 mL", "reference": "PL6A-61", "detail": "Ø 56 e 29 mm" },
+      { "capacity": "125 mL", "reference": "PL6A-70", "detail": "Ø 65 e 34 mm" },
+      { "capacity": "250 mL", "reference": "PL6A-100", "detail": "Ø 73 e 49 mm" }
+    ],
+    "range": "9 mL a 250 mL",
+    "optionCount": "11 capacidades",
+    "image": "assets/porcelanas/cadinho-fusao-forma-alta.webp",
+    "imageAlt": "Cadinho de fusão de forma alta",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/cadinho-de-fusao/cadinho-de-fusao",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/cadinho-de-fusao/cadinho-de-fusao",
+    "availabilityLabel": "Capacidades e diâmetros",
+    "availabilitySummary": "9 mL a 250 mL"
+  },
+  {
+    "id": "porcelanas-cadinho-fusao-forma-baixa",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Cadinho de fusão de forma baixa",
+    "subtitle": "Porcelanas",
+    "description": "Cadinho de porcelana com corpo raso para aquecimento e fusão de amostras. As medidas da abertura e da base ajudam a escolher a peça para a montagem.",
+    "sourceName": "Cadinho de fusão de forma baixa",
+    "aliases": [
+      "cadinho baixo",
+      "cadinho 6B"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Formato",
+        "Forma baixa"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 mL", "reference": "PL6B-23", "detail": "Ø sup. 34 mm · Ø inf. 17 mm" },
+      { "capacity": "15 mL", "reference": "PL6B-25", "detail": "Ø sup. 41 mm · Ø inf. 23 mm" },
+      { "capacity": "20 mL", "reference": "PL6B-27", "detail": "Ø sup. 43 mm · Ø inf. 23 mm" },
+      { "capacity": "25 mL", "reference": "PL6B-30", "detail": "Ø sup. 45 mm · Ø inf. 18 mm" },
+      { "capacity": "30 mL", "reference": "", "detail": "Ø sup. 48 mm · Ø inf. 20 mm" },
+      { "capacity": "35 mL", "reference": "PL6B-32", "detail": "Ø sup. 50 mm · Ø inf. 29 mm" },
+      { "capacity": "50 mL", "reference": "PL6B-36", "detail": "Ø sup. 59 mm · Ø inf. 30 mm" },
+      { "capacity": "75 mL", "reference": "PL6B-43", "detail": "Ø sup. 65 mm · Ø inf. 27 mm" },
+      { "capacity": "150 mL", "reference": "PL6B-50", "detail": "Ø sup. 80 mm · Ø inf. 50 mm" }
+    ],
+    "range": "10 mL a 150 mL",
+    "optionCount": "9 capacidades",
+    "image": "assets/porcelanas/cadinho-fusao-forma-baixa.webp",
+    "imageAlt": "Cadinho de fusão de forma baixa",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/cadinho-de-fusao-forma-baixa",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/cadinho-de-fusao-forma-baixa",
+    "availabilityLabel": "Capacidades e diâmetros",
+    "availabilitySummary": "10 mL a 150 mL"
+  },
+  {
+    "id": "porcelanas-cadinho-fusao-forma-media",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Cadinho de fusão de forma média",
+    "subtitle": "Porcelanas",
+    "description": "Cadinho de porcelana de perfil intermediário para aquecimento e fusão de amostras. As opções combinam diferentes volumes e diâmetros de abertura e base.",
+    "sourceName": "Cadinho de fusão de forma média",
+    "aliases": [
+      "cadinho médio",
+      "cadinho 6M"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Formato",
+        "Forma média"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 mL", "reference": "PL6M-22", "detail": "Ø sup. 30 mm · Ø inf. 19 mm" },
+      { "capacity": "9 mL", "reference": "PL6M-26", "detail": "Ø sup. 33 mm · Ø inf. 17 mm" },
+      { "capacity": "14 mL", "reference": "PL6M-29", "detail": "Ø sup. 34 mm · Ø inf. 19 mm" },
+      { "capacity": "18 mL", "reference": "PL6M-31", "detail": "Ø sup. 37 mm · Ø inf. 18 mm" },
+      { "capacity": "25 mL", "reference": "PL6M-34", "detail": "Ø sup. 42 mm · Ø inf. 22 mm" },
+      { "capacity": "30 mL", "reference": "PL6M-37", "detail": "Ø sup. 45 mm · Ø inf. 24 mm" },
+      { "capacity": "40 mL", "reference": "PL6M-40", "detail": "Ø sup. 47 mm · Ø inf. 27 mm" },
+      { "capacity": "50 mL", "reference": "PL6M-43", "detail": "Ø sup. 53 mm · Ø inf. 30 mm" },
+      { "capacity": "60 mL", "reference": "PL6M-46", "detail": "Ø sup. 46 mm · Ø inf. 29 mm" },
+      { "capacity": "100 mL", "reference": "PL6M-55", "detail": "Ø sup. 70 mm · Ø inf. 40 mm" }
+    ],
+    "range": "5 mL a 100 mL",
+    "optionCount": "10 capacidades",
+    "image": "assets/porcelanas/cadinho-fusao-forma-media.webp",
+    "imageAlt": "Cadinho de fusão de forma média",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/cadinho-de-fusao-forma-media",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/cadinho-de-fusao-forma-media",
+    "availabilityLabel": "Capacidades e diâmetros",
+    "availabilitySummary": "5 mL a 100 mL"
+  },
+  {
+    "id": "porcelanas-cadinho-gooch-forma-alta",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Cadinho de Gooch de forma alta",
+    "subtitle": "Porcelanas",
+    "description": "Cadinho Gooch de porcelana com fundo perfurado para filtração e coleta de sólidos. O perfil alto está disponível em diferentes combinações de altura e capacidade.",
+    "sourceName": "Cadinho de Gooch de forma alta",
+    "aliases": [
+      "gooch alto",
+      "cadinho 7A"
+    ],
+    "features": [
+      [
+        "Fundo",
+        "Perfurado"
+      ],
+      [
+        "Formato",
+        "Forma alta"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 mL", "reference": "PL7A-30", "detail": "Altura 30 mm" },
+      { "capacity": "17 mL", "reference": "PL7A-36", "detail": "Altura 36 mm" },
+      { "capacity": "25 mL", "reference": "PL7A-40", "detail": "Altura 40 mm" },
+      { "capacity": "30 mL", "reference": "PL7A-45", "detail": "Altura 45 mm" },
+      { "capacity": "35 mL", "reference": "PL7A-48", "detail": "Altura 48 mm" },
+      { "capacity": "45 mL", "reference": "PL7A-49", "detail": "Altura 49 mm" },
+      { "capacity": "55 mL", "reference": "PL7A-53", "detail": "Altura 53 mm" },
+      { "capacity": "75 mL", "reference": "PL7A-61", "detail": "Altura 61 mm" },
+      { "capacity": "125 mL", "reference": "PL7A-70", "detail": "Altura 70 mm" },
+      { "capacity": "250 mL", "reference": "PL7A-100", "detail": "Altura 100 mm" }
+    ],
+    "range": "10 mL a 250 mL",
+    "optionCount": "10 capacidades",
+    "image": "assets/porcelanas/cadinho-gooch-forma-alta.webp",
+    "imageAlt": "Cadinho de Gooch de forma alta",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/cadinho-de-gooch-forma-alta",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/cadinho-de-gooch-forma-alta",
+    "availabilityLabel": "Capacidades e alturas",
+    "availabilitySummary": "10 mL a 250 mL"
+  },
+  {
+    "id": "porcelanas-cadinho-gooch-forma-baixa",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Cadinho de Gooch de forma baixa",
+    "subtitle": "Porcelanas",
+    "description": "Cadinho Gooch de porcelana com fundo perfurado para separar sólidos de líquidos. O corpo baixo pode ser escolhido pela altura e pela capacidade da montagem de filtração.",
+    "sourceName": "Cadinho de Gooch de forma baixa",
+    "aliases": [
+      "gooch baixo",
+      "cadinho 7B"
+    ],
+    "features": [
+      [
+        "Fundo",
+        "Perfurado"
+      ],
+      [
+        "Formato",
+        "Forma baixa"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 mL", "reference": "PL7B-23", "detail": "Altura 23 mm" },
+      { "capacity": "15 mL", "reference": "PL7B-25", "detail": "Altura 25 mm" },
+      { "capacity": "20 mL", "reference": "PL7B-35", "detail": "Altura 35 mm" },
+      { "capacity": "25 mL", "reference": "PL7B-40", "detail": "Altura 40 mm" },
+      { "capacity": "35 mL", "reference": "PL7B-42", "detail": "Altura 42 mm" },
+      { "capacity": "40 mL", "reference": "PL7B-47", "detail": "Altura 47 mm" },
+      { "capacity": "50 mL", "reference": "PL7B-36", "detail": "Altura 36 mm" },
+      { "capacity": "75 mL", "reference": "PL7B-43", "detail": "Altura 43 mm" },
+      { "capacity": "150 mL", "reference": "PL7B-50", "detail": "Altura 50 mm" }
+    ],
+    "range": "10 mL a 150 mL",
+    "optionCount": "9 capacidades",
+    "image": "assets/porcelanas/cadinho-gooch-forma-baixa.webp",
+    "imageAlt": "Cadinho de Gooch de forma baixa",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/cadinho-de-gooch-forma-baixa",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/cadinho-de-gooch-forma-baixa",
+    "availabilityLabel": "Capacidades e alturas",
+    "availabilitySummary": "10 mL a 150 mL"
+  },
+  {
+    "id": "porcelanas-cadinho-gooch-forma-media",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Cadinho de Gooch de forma média",
+    "subtitle": "Porcelanas",
+    "description": "Cadinho Gooch de porcelana com corpo de altura intermediária e fundo perfurado para filtração. Consulte a altura e a capacidade de cada referência para selecionar a peça.",
+    "sourceName": "Cadinho de Gooch de forma média",
+    "aliases": [
+      "gooch médio",
+      "cadinho 7M"
+    ],
+    "features": [
+      [
+        "Fundo",
+        "Perfurado"
+      ],
+      [
+        "Formato",
+        "Forma média"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 mL", "reference": "PL7M-22", "detail": "Altura 22 mm" },
+      { "capacity": "9 mL", "reference": "PL7M-26", "detail": "Altura 26 mm" },
+      { "capacity": "14 mL", "reference": "PL7M-29", "detail": "Altura 29 mm" },
+      { "capacity": "18 mL", "reference": "PL7M-31", "detail": "Altura 31 mm" },
+      { "capacity": "25 mL", "reference": "PL7M-34", "detail": "Altura 34 mm" },
+      { "capacity": "30 mL", "reference": "PL7M-37", "detail": "Altura 37 mm" },
+      { "capacity": "40 mL", "reference": "PL7M-40", "detail": "Altura 40 mm" },
+      { "capacity": "50 mL", "reference": "PL7M-43", "detail": "Altura 43 mm" },
+      { "capacity": "60 mL", "reference": "PL7M-46", "detail": "Altura 46 mm" },
+      { "capacity": "100 mL", "reference": "PL7M-55", "detail": "Altura 55 mm" }
+    ],
+    "range": "5 mL a 100 mL",
+    "optionCount": "10 capacidades",
+    "image": "assets/porcelanas/cadinho-gooch-forma-media.webp",
+    "imageAlt": "Vista superior de um cadinho de porcelana em formato médio",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/cadinho-de-gooch-forma-media",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/cadinho-de-gooch-forma-media",
+    "availabilityLabel": "Capacidades e alturas",
+    "availabilitySummary": "5 mL a 100 mL",
+    "imageCaption": "Foto de referência do formato médio."
+  },
+  {
+    "id": "porcelanas-cadinho-fundo-poroso",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Cadinho de fundo poroso",
+    "subtitle": "Porcelanas",
+    "description": "Cadinho de porcelana para filtração em rotinas laboratoriais, com fundo poroso integrado à peça. A lista relaciona a altura, a capacidade e a referência de cada modelo.",
+    "sourceName": "Cadinho de fundo poroso",
+    "aliases": [
+      "cadinho poroso",
+      "cadinho 7P"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Fundo",
+        "Poroso"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 mL", "reference": "PL7P-27", "detail": "Altura 27 mm" },
+      { "capacity": "15 mL", "reference": "PL7P-30", "detail": "Altura 30 mm" },
+      { "capacity": "30 mL", "reference": "PL7P-37", "detail": "Altura 37 mm" },
+      { "capacity": "43 mL", "reference": "PL7P-42", "detail": "Altura 42 mm" },
+      { "capacity": "50 mL", "reference": "PL7P-43", "detail": "Altura 43 mm" },
+      { "capacity": "55 mL", "reference": "PL7P-55", "detail": "Altura 55 mm" }
+    ],
+    "range": "10 mL a 55 mL",
+    "optionCount": "6 capacidades",
+    "image": "assets/porcelanas/cadinho-fundo-poroso.webp",
+    "imageAlt": "Cadinho de fundo poroso",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/cadinho-fundo-poroso",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/cadinho-fundo-poroso",
+    "availabilityLabel": "Capacidades e alturas",
+    "availabilitySummary": "10 mL a 55 mL"
+  },
+  {
+    "id": "porcelanas-tampa-para-cadinho",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Tampa de porcelana para cadinho",
+    "subtitle": "Porcelanas",
+    "description": "Tampa de porcelana avulsa para cobrir o cadinho. Para solicitar a peça, confira o código do seu cadinho e encontre a referência da tampa na lista de compatibilidade.",
+    "sourceName": "Tampa de porcelana para cadinho",
+    "aliases": [
+      "tampas para cadinhos",
+      "tampa cadinho",
+      "reposição"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Fornecimento",
+        "Tampa avulsa"
+      ]
+    ],
+    "variants": [
+      { "capacity": "PL007", "reference": "PL007", "detail": "Para cadinho PL6M-26" },
+      { "capacity": "PL008", "reference": "PL008", "detail": "Para cadinho PL6M-37" },
+      { "capacity": "PL009", "reference": "PL009", "detail": "Para cadinho PL6M-29" },
+      { "capacity": "PL0010", "reference": "PL0010", "detail": "Para cadinho PL6M-34" },
+      { "capacity": "PL0011", "reference": "PL0011", "detail": "Para cadinho PL6M-43" },
+      { "capacity": "PL0012", "reference": "PL0012", "detail": "Para cadinho PL6M-55" },
+      { "capacity": "PL0013", "reference": "PL0013", "detail": "Para cadinho PL6M-31" },
+      { "capacity": "PL0014", "reference": "PL0014", "detail": "Para cadinho PL6M-46" },
+      { "capacity": "PL0015", "reference": "PL0015", "detail": "Para cadinho PL6M-22" },
+      { "capacity": "PL0016", "reference": "PL0016", "detail": "Para cadinho PL6M-40" },
+      { "capacity": "PL0017", "reference": "PL0017", "detail": "Para cadinho PL6A-29" },
+      { "capacity": "PL0018", "reference": "PL0018", "detail": "Para cadinho PL6A-33" },
+      { "capacity": "PL0019", "reference": "PL0019", "detail": "Para cadinho PL6A-37" },
+      { "capacity": "PL0020", "reference": "PL0020", "detail": "Para cadinho PL6A-40" },
+      { "capacity": "PL0021", "reference": "PL0021", "detail": "Para cadinho PL6A-48" },
+      { "capacity": "PL0022", "reference": "PL0022", "detail": "Para cadinho PL6A-49" },
+      { "capacity": "PL0023", "reference": "PL0023", "detail": "Para cadinho PL6A-53" },
+      { "capacity": "PL0024", "reference": "PL0024", "detail": "Para cadinho PL6A-61" },
+      { "capacity": "PL0025", "reference": "PL0025", "detail": "Para cadinho PL6A-70" },
+      { "capacity": "PL0026", "reference": "PL0026", "detail": "Para cadinho PL6A-100" },
+      { "capacity": "PL0027", "reference": "PL0027", "detail": "Para cadinho PL6B-23" },
+      { "capacity": "PL0028", "reference": "PL0028", "detail": "Para cadinho PL6B-25" },
+      { "capacity": "PL0029", "reference": "PL0029", "detail": "Para cadinho PL6B-27" },
+      { "capacity": "PL0030", "reference": "PL0030", "detail": "Para cadinho PL6B-30" },
+      { "capacity": "PL0031", "reference": "PL0031", "detail": "Para cadinho PL6B-32" },
+      { "capacity": "PL0032", "reference": "PL0032", "detail": "Para cadinho PL6B-36" },
+      { "capacity": "PL0033", "reference": "PL0033", "detail": "Para cadinho PL6B-43" },
+      { "capacity": "PL0034", "reference": "PL0034", "detail": "Para cadinho PL6B-50" },
+      { "capacity": "PL0035", "reference": "PL0035", "detail": "Para cadinho PL7P-43" },
+      { "capacity": "PL0038", "reference": "PL0038", "detail": "Para cadinho PL7A-40" },
+      { "capacity": "PL0039", "reference": "PL0039", "detail": "Para cadinho PL7A-30" },
+      { "capacity": "PL0040", "reference": "PL0040", "detail": "Para cadinho PL7B-47" }
+    ],
+    "range": "Por modelo de cadinho",
+    "optionCount": "32 referências",
+    "image": "assets/porcelanas/cadinho-com-tampa-esmaltado.webp",
+    "imageAlt": "Cadinho com tampa de porcelana mostrado como referência",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/esfera-em-porcelana/cadinho-com-tampa-esmaltado-esfera-em-porcelana",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/cadinho-de-fusao",
+    "availabilityLabel": "Referências e compatibilidade",
+    "availabilitySummary": "Por modelo de cadinho",
+    "imageCaption": "Foto de referência de um cadinho com tampa.",
+    "storeLabel": "Ver cadinhos na loja virtual"
+  },
+  {
+    "id": "porcelanas-disco-com-tres-pes",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Disco de porcelana com 3 pés",
+    "subtitle": "Porcelanas",
+    "description": "Disco perfurado de porcelana apoiado em três pés. Os apoios mantêm a superfície elevada durante o uso. O diâmetro ajuda a definir o encaixe no recipiente.",
+    "sourceName": "Disco de porcelana com 3 pés",
+    "aliases": [
+      "disco 3 pés",
+      "disco tripé"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Apoio",
+        "Três pés"
+      ]
+    ],
+    "variants": [
+      { "capacity": "140 mm", "reference": "PL9-140" },
+      { "capacity": "180 mm", "reference": "PL9-180" },
+      { "capacity": "220 mm", "reference": "PL9-220" }
+    ],
+    "range": "140 mm a 220 mm",
+    "optionCount": "3 diâmetros",
+    "image": "assets/porcelanas/disco-com-tres-pes.webp",
+    "imageAlt": "Disco de porcelana com 3 pés",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/disco-em-porcelana/disco-com-3-pes-em-porcelana",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/disco-em-porcelana/disco-com-3-pes-em-porcelana",
+    "availabilityLabel": "Diâmetros",
+    "availabilitySummary": "140 mm a 220 mm"
+  },
+  {
+    "id": "porcelanas-disco-para-dessecador",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Disco para dessecador",
+    "subtitle": "Porcelanas",
+    "description": "Disco perfurado de porcelana para acomodar amostras no interior do dessecador. Escolha o diâmetro de acordo com o encaixe interno do equipamento.",
+    "sourceName": "Disco para dessecador",
+    "aliases": [
+      "placa para dessecador"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Uso",
+        "Apoio para dessecador"
+      ]
+    ],
+    "variants": [
+      { "capacity": "140 mm", "reference": "PL10-140" },
+      { "capacity": "180 mm", "reference": "PL10-180" },
+      { "capacity": "190 mm", "reference": "PL10-190" },
+      { "capacity": "220 mm", "reference": "PL10-220" },
+      { "capacity": "230 mm", "reference": "PL10-230" },
+      { "capacity": "280 mm", "reference": "PL10-280" },
+      { "capacity": "290 mm", "reference": "PL10-290" }
+    ],
+    "range": "140 mm a 290 mm",
+    "optionCount": "7 diâmetros",
+    "image": "assets/porcelanas/disco-para-dessecador.webp",
+    "imageAlt": "Disco para dessecador",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/disco-para-dessecador/disco-para-dessecador",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/disco-para-dessecador/disco-para-dessecador",
+    "availabilityLabel": "Diâmetros",
+    "availabilitySummary": "140 mm a 290 mm"
+  },
+  {
+    "id": "porcelanas-colher-espatula",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Colher-espátula de porcelana",
+    "subtitle": "Porcelanas",
+    "description": "Utensílio de porcelana com colher em uma ponta e espátula na outra. Permite coletar, transferir e distribuir pequenas porções de materiais sólidos.",
+    "sourceName": "Colher-espátula de porcelana",
+    "aliases": [
+      "colher espátula",
+      "espátula colher"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Pontas",
+        "Colher e espátula"
+      ]
+    ],
+    "variants": [
+      { "capacity": "145 mm", "reference": "PL11-145" },
+      { "capacity": "160 mm", "reference": "PL11-160" },
+      { "capacity": "200 mm", "reference": "PL11-200" },
+      { "capacity": "220 mm", "reference": "PL11-220" },
+      { "capacity": "250 mm", "reference": "PL11-250" }
+    ],
+    "range": "145 mm a 250 mm",
+    "optionCount": "5 comprimentos",
+    "image": "assets/porcelanas/colher-espatula.webp",
+    "imageAlt": "Colher-espátula de porcelana",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/espatula-em-porcelanas/colher-espatula-em-porcelana",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/espatula-em-porcelanas/colher-espatula-em-porcelana",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "145 mm a 250 mm"
+  },
+  {
+    "id": "porcelanas-espatula-dupla",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Espátula dupla de porcelana",
+    "subtitle": "Porcelanas",
+    "description": "Espátula de porcelana com duas pontas para manusear pós e outros sólidos na bancada. Os diferentes comprimentos permitem trabalhar com recipientes de variados tamanhos.",
+    "sourceName": "Espátula dupla de porcelana",
+    "aliases": [
+      "espátula de porcelana"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Formato",
+        "Duas pontas"
+      ]
+    ],
+    "variants": [
+      { "capacity": "105 mm", "reference": "PL12-105" },
+      { "capacity": "130 mm", "reference": "PL12-130" },
+      { "capacity": "145 mm", "reference": "PL12-145" },
+      { "capacity": "160 mm", "reference": "PL12-160" },
+      { "capacity": "185 mm", "reference": "PL12-185" },
+      { "capacity": "200 mm", "reference": "PL12-200" }
+    ],
+    "range": "105 mm a 200 mm",
+    "optionCount": "6 comprimentos",
+    "image": "assets/porcelanas/espatula-dupla.webp",
+    "imageAlt": "Espátula dupla de porcelana",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/espatula-em-porcelanas/espatula-dupla-em-porcelana",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/espatula-em-porcelanas/espatula-dupla-em-porcelana",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "105 mm a 200 mm"
+  },
+  {
+    "id": "porcelanas-colher",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Colher de porcelana",
+    "subtitle": "Porcelanas",
+    "description": "Colher de porcelana para coletar e transferir pequenas porções de amostras, pós e granulados. Disponível em quatro comprimentos.",
+    "sourceName": "Colher de porcelana",
+    "aliases": [
+      "colher para laboratório"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Uso",
+        "Coleta e transferência"
+      ]
+    ],
+    "variants": [
+      { "capacity": "150 mm", "reference": "PL13-150" },
+      { "capacity": "200 mm", "reference": "PL13-200" },
+      { "capacity": "230 mm", "reference": "PL13-230" },
+      { "capacity": "300 mm", "reference": "PL13-300" }
+    ],
+    "range": "150 mm a 300 mm",
+    "optionCount": "4 comprimentos",
+    "image": "assets/porcelanas/colher.webp",
+    "imageAlt": "Colher de porcelana",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/espatula-em-porcelanas/colher-em-porcelana",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/espatula-em-porcelanas/colher-em-porcelana",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "150 mm a 300 mm"
+  },
+  {
+    "id": "porcelanas-placa-de-toque",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Placa de toque",
+    "subtitle": "Porcelanas",
+    "description": "Placa de porcelana com cavidades para fazer testes em pequena escala. As cavidades ajudam a trabalhar com várias amostras no mesmo suporte, mantendo-as separadas.",
+    "sourceName": "Placa de toque",
+    "aliases": [
+      "placa escavada",
+      "placa de reações"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Formato",
+        "Placa com cavidades"
+      ]
+    ],
+    "variants": [
+      { "capacity": "3 cavidades", "reference": "PL14-3" },
+      { "capacity": "6 cavidades", "reference": "PL14-6" },
+      { "capacity": "9 cavidades", "reference": "PL14-9" },
+      { "capacity": "12 cavidades", "reference": "PL14-12" }
+    ],
+    "range": "3 cavidades a 12 cavidades",
+    "optionCount": "4 modelos",
+    "image": "assets/porcelanas/placa-de-toque.webp",
+    "imageAlt": "Placa de toque",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/placa-de-toque/placa-de-toque",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/placa-de-toque/placa-de-toque",
+    "availabilityLabel": "Quantidade de cavidades",
+    "availabilitySummary": "3 cavidades a 12 cavidades"
+  },
+  {
+    "id": "porcelanas-caneca-para-banho-maria",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Caneca para banho-maria",
+    "subtitle": "Porcelanas",
+    "description": "Recipiente de porcelana para acondicionar amostras durante o aquecimento indireto em banho-maria. Consulte a capacidade e o encaixe na sua montagem.",
+    "sourceName": "Caneca para banho-maria",
+    "aliases": [
+      "caneca banho maria"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Uso",
+        "Banho-maria"
+      ]
+    ],
+    "variants": [
+      { "capacity": "300 mL", "reference": "PL15-300" },
+      { "capacity": "500 mL", "reference": "PL15-500" },
+      { "capacity": "1.000 mL", "reference": "PL15-1000" }
+    ],
+    "range": "300 mL a 1.000 mL",
+    "optionCount": "3 capacidades",
+    "image": "assets/porcelanas/caneca-para-banho-maria.webp",
+    "imageAlt": "Caneca para banho-maria",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/caneca-para-banho-maria/caneca-para-banho-maria",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/caneca-para-banho-maria/caneca-para-banho-maria",
+    "availabilityLabel": "Capacidades",
+    "availabilitySummary": "300 mL a 1.000 mL"
+  },
+  {
+    "id": "porcelanas-moinho-triturador-centrifugo",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Moinho triturador centrífugo",
+    "subtitle": "Porcelanas",
+    "description": "Moinho de porcelana para trituração e preparo de materiais sólidos. A peça tem corpo arredondado com tampa e está disponível em três capacidades.",
+    "sourceName": "Moinho triturador centrífugo",
+    "aliases": [
+      "moinho centrifugo",
+      "triturador de porcelana"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Formato",
+        "Recipiente com tampa"
+      ]
+    ],
+    "variants": [
+      { "capacity": "300 mL", "reference": "PL16-300" },
+      { "capacity": "500 mL", "reference": "PL16-500" },
+      { "capacity": "1.000 mL", "reference": "PL16-1000" }
+    ],
+    "range": "300 mL a 1.000 mL",
+    "optionCount": "3 capacidades",
+    "image": "assets/porcelanas/moinho-triturador-centrifugo.webp",
+    "imageAlt": "Moinho triturador centrífugo",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/moinho-triturador-centrifugo/moinho-triturador-centrifugo",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/moinho-triturador-centrifugo/moinho-triturador-centrifugo",
+    "availabilityLabel": "Capacidades",
+    "availabilitySummary": "300 mL a 1.000 mL"
+  },
+  {
+    "id": "porcelanas-xicara-para-doente",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Xícara de porcelana para paciente",
+    "subtitle": "Porcelanas",
+    "description": "Xícara de porcelana com alça e bico alongado para oferecer líquidos a pacientes. A alça auxilia na sustentação e o bico direciona a saída do líquido.",
+    "sourceName": "Xícara de porcelana para paciente",
+    "aliases": [
+      "xícara para doente",
+      "xicara hospitalar",
+      "caneca para doente"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Formato",
+        "Com alça e bico"
+      ]
+    ],
+    "variants": [
+      { "capacity": "150 mL", "reference": "PL17-150" },
+      { "capacity": "240 mL", "reference": "PL17-240" }
+    ],
+    "range": "150 mL a 240 mL",
+    "optionCount": "2 capacidades",
+    "image": "assets/porcelanas/xicara-para-doente.webp",
+    "imageAlt": "Xícara de porcelana para paciente",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/xicara-para-doente/xicara-em-porcelana-para-doente",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/xicara-para-doente/xicara-em-porcelana-para-doente",
+    "availabilityLabel": "Capacidades",
+    "availabilitySummary": "150 mL a 240 mL"
+  },
+  {
+    "id": "porcelanas-navicula",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Navícula de porcelana",
+    "subtitle": "Porcelanas",
+    "description": "Peça estreita de porcelana em forma de barqueta para acomodar pequenas porções de amostra. O formato facilita o posicionamento em montagens que exigem um recipiente alongado.",
+    "sourceName": "Navícula de porcelana",
+    "aliases": [
+      "navícula 80 x 12",
+      "barqueta de porcelana"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Formato",
+        "Barqueta"
+      ]
+    ],
+    "variants": [
+      { "capacity": "80 mm", "reference": "PL18-80", "detail": "Largura 12 mm" }
+    ],
+    "range": "80 × 12 mm",
+    "optionCount": "1 medida",
+    "image": "assets/porcelanas/navicula.webp",
+    "imageAlt": "Navícula de porcelana",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/navicula-de-porcelana/navicula-de-porcelana",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/navicula-de-porcelana/navicula-de-porcelana",
+    "availabilityLabel": "Comprimento e largura",
+    "availabilitySummary": "80 × 12 mm"
+  },
+  {
+    "id": "porcelanas-moinho-de-bola",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Moinho de bolas",
+    "subtitle": "Porcelanas",
+    "description": "Recipiente de porcelana com tampa para moagem de sólidos com corpos moedores. A lista relaciona a capacidade, o diâmetro e a altura de cada modelo para conferir a montagem.",
+    "sourceName": "Moinho de bolas",
+    "aliases": [
+      "moinho de bola",
+      "jarro para moinho"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Uso",
+        "Moagem de sólidos"
+      ]
+    ],
+    "variants": [
+      { "capacity": "1.000 mL", "reference": "PL21-180", "detail": "Ø 125 mm · Altura 180 mm" },
+      { "capacity": "3.000 mL", "reference": "PL21-195", "detail": "Ø 170 mm · Altura 195 mm" },
+      { "capacity": "5.000 mL", "reference": "PL21-270", "detail": "Ø 190 mm · Altura 270 mm" },
+      { "capacity": "7.500 mL", "reference": "PL21-2702", "detail": "Ø 210 mm · Altura 270 mm" },
+      { "capacity": "10.000 mL", "reference": "PL21-300", "detail": "Ø 260 mm · Altura 300 mm" },
+      { "capacity": "15.000 mL", "reference": "PL21-400", "detail": "Ø 290 mm · Altura 400 mm" },
+      { "capacity": "25.000 mL", "reference": "PL21-440", "detail": "Ø 350 mm · Altura 440 mm" }
+    ],
+    "range": "1.000 mL a 25.000 mL",
+    "optionCount": "7 capacidades",
+    "image": "assets/porcelanas/moinho-de-bola.webp",
+    "imageAlt": "Moinho de bolas",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/moinho-de-bola/moinha-de-bola",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/moinho-de-bola/moinha-de-bola",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "1.000 mL a 25.000 mL"
+  },
+  {
+    "id": "porcelanas-ferragem-para-moinho",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Ferragem para moinho",
+    "subtitle": "Porcelanas",
+    "description": "Estrutura metálica para fixar o recipiente do moinho de bolas na montagem. Cada referência corresponde à capacidade do moinho compatível.",
+    "sourceName": "Ferragem para moinho",
+    "aliases": [
+      "ferragem para moinho de bolas",
+      "referragem"
+    ],
+    "features": [
+      [
+        "Tipo",
+        "Estrutura metálica"
+      ],
+      [
+        "Uso",
+        "Fixação do recipiente"
+      ]
+    ],
+    "variants": [
+      { "capacity": "1.000 mL", "reference": "PL21C-1" },
+      { "capacity": "3.000 mL", "reference": "PL21C-2" },
+      { "capacity": "5.000 mL", "reference": "PL21C-3" },
+      { "capacity": "7.500 mL", "reference": "PL21C-4" },
+      { "capacity": "10.000 mL", "reference": "PL21C-5" },
+      { "capacity": "15.000 mL", "reference": "PL21C-6" },
+      { "capacity": "25.000 mL", "reference": "PL21C-7" }
+    ],
+    "range": "1.000 mL a 25.000 mL",
+    "optionCount": "7 modelos",
+    "image": "assets/porcelanas/ferragem-para-moinho.webp",
+    "imageAlt": "Ferragem para moinho",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/moinho-de-bola/moinho-de-bola",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/moinho-de-bola/moinho-de-bola",
+    "availabilityLabel": "Capacidade do moinho compatível",
+    "availabilitySummary": "1.000 mL a 25.000 mL"
+  },
+  {
+    "id": "porcelanas-cacarola",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Caçarola de porcelana",
+    "subtitle": "Porcelanas",
+    "description": "Caçarola de porcelana com cabo e bico para preparar, aquecer e transferir pequenas porções de amostra. A lista mostra a capacidade e o diâmetro de cada modelo.",
+    "sourceName": "Caçarola de porcelana",
+    "aliases": [
+      "caçarola para laboratório"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Formato",
+        "Com cabo e bico"
+      ]
+    ],
+    "variants": [
+      { "capacity": "25 mL", "reference": "PL22-25", "detail": "Ø 40 mm" },
+      { "capacity": "35 mL", "reference": "PL22-35", "detail": "Ø 45 mm" },
+      { "capacity": "85 mL", "reference": "PL22-85", "detail": "Ø 55 mm" },
+      { "capacity": "120 mL", "reference": "PL22-120", "detail": "Ø 70 mm" },
+      { "capacity": "155 mL", "reference": "PL22-155", "detail": "Ø 75 mm" },
+      { "capacity": "225 mL", "reference": "PL22-225", "detail": "Ø 85 mm" },
+      { "capacity": "300 mL", "reference": "PL22-300", "detail": "Ø 100 mm" },
+      { "capacity": "450 mL", "reference": "PL22-450", "detail": "Ø 105 mm" },
+      { "capacity": "800 mL", "reference": "PL22-800", "detail": "Ø 125 mm" },
+      { "capacity": "1.000 mL", "reference": "PL22-1000", "detail": "Ø 150 mm" },
+      { "capacity": "2.000 mL", "reference": "PL22-2000", "detail": "Ø 170 mm" }
+    ],
+    "range": "25 mL a 2.000 mL",
+    "optionCount": "11 capacidades",
+    "image": "assets/porcelanas/cacarola.webp",
+    "imageAlt": "Caçarola de porcelana",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/cacarola/cacarola-em-porcelana",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/cacarola/cacarola-em-porcelana",
+    "availabilityLabel": "Capacidades e diâmetros",
+    "availabilitySummary": "25 mL a 2.000 mL"
+  },
+  {
+    "id": "porcelanas-copo-de-precipitacao",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Copo de precipitação",
+    "subtitle": "Porcelanas",
+    "description": "Copo de porcelana para preparo de soluções e procedimentos de precipitação. O bico facilita verter o conteúdo e as opções variam de 125 a 1.500 mL.",
+    "sourceName": "Copo de precipitação",
+    "aliases": [
+      "copo precipitação",
+      "béquer de porcelana"
+    ],
+    "features": [
+      [
+        "Material",
+        "Porcelana"
+      ],
+      [
+        "Formato",
+        "Copo com bico"
+      ]
+    ],
+    "variants": [
+      { "capacity": "125 mL", "reference": "PL23-125" },
+      { "capacity": "250 mL", "reference": "PL23-250" },
+      { "capacity": "500 mL", "reference": "PL23-500" },
+      { "capacity": "750 mL", "reference": "PL23-750" },
+      { "capacity": "1.000 mL", "reference": "PL23-1000" },
+      { "capacity": "1.500 mL", "reference": "PL23-1500" }
+    ],
+    "range": "125 mL a 1.500 mL",
+    "optionCount": "6 capacidades",
+    "image": "assets/porcelanas/copo-de-precipitacao.webp",
+    "imageAlt": "Copo de precipitação",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/copo-de-precipitacao/copo-de-precipitacao-em-porcelana",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/copo-de-precipitacao/copo-de-precipitacao-em-porcelana",
+    "availabilityLabel": "Capacidades",
+    "availabilitySummary": "125 mL a 1.500 mL"
+  },
+  {
+    "id": "porcelanas-cadinho-com-tampa-esmaltado",
+    "type": "porcelanas",
+    "category": "PORCELANAS",
+    "name": "Cadinho com tampa e interior esmaltado",
+    "subtitle": "Porcelanas",
+    "description": "Cadinho de porcelana com tampa e superfície interna esmaltada, indicado para acondicionar amostras em procedimentos laboratoriais. A linha reúne quatro modelos.",
+    "sourceName": "Cadinho com tampa e interior esmaltado",
+    "aliases": [
+      "cadinho c tampa esmaltado",
+      "cadinho esmalte interno"
+    ],
+    "features": [
+      [
+        "Acabamento",
+        "Esmaltado no interior"
+      ],
+      [
+        "Formato",
+        "Com tampa"
+      ]
+    ],
+    "variants": [
+      { "capacity": "PC15", "reference": "PC15", "detail": "Altura 36 · Diâmetro 30 · Fundo 23 · Capacidade 12" },
+      { "capacity": "PC16", "reference": "PC16", "detail": "Altura 36 · Diâmetro 32 · Fundo 23 · Capacidade 15" },
+      { "capacity": "PC17", "reference": "PC17", "detail": "Altura 69 · Diâmetro 60 · Fundo 37 · Capacidade 100" },
+      { "capacity": "PC34", "reference": "PC34", "detail": "Altura 39 · Diâmetro 40 · Fundo 24 · Capacidade 23" }
+    ],
+    "range": "PC15, PC16, PC17 e PC34",
+    "optionCount": "4 modelos",
+    "image": "assets/porcelanas/cadinho-com-tampa-esmaltado.webp",
+    "imageAlt": "Cadinho com tampa e interior esmaltado",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/esfera-em-porcelana/cadinho-com-tampa-esmaltado-esfera-em-porcelana",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/esfera-em-porcelana/cadinho-com-tampa-esmaltado-esfera-em-porcelana",
+    "availabilityLabel": "Modelos e dimensões",
+    "availabilitySummary": "PC15, PC16, PC17 e PC34",
+    "variantNote": "Consulte a equipe para confirmar as unidades das medidas e capacidades."
+  }
+]

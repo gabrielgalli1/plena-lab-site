@@ -1,0 +1,2572 @@
+[
+  {
+    "id": "ferragens-afiador-para-furador-de-rolhas",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Afiador para furador de rolhas",
+    "subtitle": "Ferragens",
+    "description": "Afiador cônico para manutenção dos jogos de furadores de rolhas. A referência da lista atende jogos de 3 a 15 peças.",
+    "sourceName": "AFIADOR P/ FURADOR DE ROLHAS, CONE MACIÇO",
+    "aliases": [
+      "PLF001"
+    ],
+    "features": [
+      [
+        "Formato",
+        "Cone maciço"
+      ],
+      [
+        "Modelo na lista",
+        "PLF001"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Jogos de 3 a 15 peças", "reference": "001" }
+    ],
+    "range": "Jogos de 3 a 15 peças",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Compatibilidade",
+    "availabilitySummary": "Jogos de 3 a 15 peças",
+    "image": "assets/ferragens/afiador-para-furador-de-rolhas.webp",
+    "imageAlt": "Afiador para furador de rolhas",
+    "imageSource": "Ferragens 2.0.pdf, p. 1",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/furador-de-rolhas",
+    "storeLabel": "Ver a linha de furadores na loja"
+  },
+  {
+    "id": "ferragens-alcas-de-niquel-cromo",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Alças de níquel-cromo",
+    "subtitle": "Ferragens",
+    "description": "Alças de arame para manipulação e transferência de pequenas porções de amostra. A lista reúne três comprimentos.",
+    "sourceName": "ALÇAS DE NÍQUEL CROMO",
+    "aliases": [
+      "PLF002"
+    ],
+    "features": [
+      [
+        "Material",
+        "Níquel-cromo"
+      ],
+      [
+        "Modelo na lista",
+        "PLF002"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 cm", "reference": "PLF001" },
+      { "capacity": "10 cm", "reference": "PLF002" },
+      { "capacity": "1 m", "reference": "PLF003" }
+    ],
+    "range": "5 cm a 1 m",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "5 cm a 1 m",
+    "image": "assets/ferragens/alcas-de-niquel-cromo.webp",
+    "imageAlt": "Alças de níquel-cromo",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/alcas/alcas-de-niquel-cromo",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/alcas/alcas-de-niquel-cromo"
+  },
+  {
+    "id": "ferragens-aneis-de-inox-com-cabo",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Anéis de inox com cabo",
+    "subtitle": "Ferragens",
+    "description": "Anéis com cabo para apoiar funis e outros recipientes em suportes de laboratório. Escolha o diâmetro de acordo com o recipiente.",
+    "sourceName": "ANEIS DE INOX COM CABO",
+    "aliases": [
+      "PLF003",
+      "PFL003",
+      "anel inox"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF003"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 cm", "reference": "PLF001" },
+      { "capacity": "7 cm", "reference": "PLF002" },
+      { "capacity": "10 cm", "reference": "PLF003" },
+      { "capacity": "13 cm", "reference": "PLF004" },
+      { "capacity": "15 cm", "reference": "PLF005" }
+    ],
+    "range": "5 cm a 15 cm",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Diâmetros",
+    "availabilitySummary": "5 cm a 15 cm",
+    "image": "assets/ferragens/aneis-de-inox-com-cabo.webp",
+    "imageAlt": "Anéis de inox com cabo",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/aneis/aneis-de-inox-com-cabo",
+    "imageCaption": "Foto de referência do anel com cabo.",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/aneis/aneis-de-inox-com-cabo"
+  },
+  {
+    "id": "ferragens-aneis-de-inox-com-mufa",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Anéis de inox com mufa",
+    "subtitle": "Ferragens",
+    "description": "Anéis de aço inox para apoiar recipientes em uma montagem. A mufa integrada faz a ligação entre o anel e a haste do suporte.",
+    "sourceName": "ANÉIS DE INOX COM MUFA",
+    "aliases": [
+      "PLF004",
+      "PFL004",
+      "anel inox mufa"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF004"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 cm", "reference": "PLF001" },
+      { "capacity": "7 cm", "reference": "PLF002" },
+      { "capacity": "10 cm", "reference": "PLF003" },
+      { "capacity": "13 cm", "reference": "PLF004" },
+      { "capacity": "15 cm", "reference": "PLF005" }
+    ],
+    "range": "5 cm a 15 cm",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Diâmetros",
+    "availabilitySummary": "5 cm a 15 cm",
+    "image": "assets/ferragens/aneis-de-inox-com-mufa.webp",
+    "imageAlt": "Anéis de inox com mufa",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/aneis/anel-de-inox-com-mufa",
+    "imageCaption": "Foto de referência do anel com mufa.",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/aneis/anel-de-inox-com-mufa"
+  },
+  {
+    "id": "ferragens-aneis-de-ferro-com-cabo",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Anéis de ferro com cabo",
+    "subtitle": "Ferragens",
+    "description": "Anéis de ferro com cabo para apoiar funis e recipientes em suportes de bancada. A linha oferece cinco diâmetros.",
+    "sourceName": "ANÉIS DE FERRO COM CABO",
+    "aliases": [
+      "PLF005",
+      "PFL005",
+      "anel ferro"
+    ],
+    "features": [
+      [
+        "Material",
+        "Ferro"
+      ],
+      [
+        "Modelo na lista",
+        "PLF005"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 cm", "reference": "PLF001" },
+      { "capacity": "7 cm", "reference": "PLF002" },
+      { "capacity": "10 cm", "reference": "PLF003" },
+      { "capacity": "13 cm", "reference": "PLF004" },
+      { "capacity": "15 cm", "reference": "PLF005" }
+    ],
+    "range": "5 cm a 15 cm",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Diâmetros",
+    "availabilitySummary": "5 cm a 15 cm",
+    "image": "assets/ferragens/aneis-de-ferro-com-cabo.webp",
+    "imageAlt": "Anéis de ferro com cabo",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/aneis/anel-de-ferro-com-cabo",
+    "imageCaption": "Foto de referência do anel com cabo.",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/aneis/anel-de-ferro-com-cabo"
+  },
+  {
+    "id": "ferragens-aneis-de-ferro-com-mufa",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Anéis de ferro com mufa",
+    "subtitle": "Ferragens",
+    "description": "Anéis de ferro com mufa para prender o apoio diretamente à haste do suporte. As opções variam pelo diâmetro do anel.",
+    "sourceName": "ANÉIS DE FERRO C/ MUFAS",
+    "aliases": [
+      "PLF006",
+      "anel ferro mufa"
+    ],
+    "features": [
+      [
+        "Material",
+        "Ferro"
+      ],
+      [
+        "Modelo na lista",
+        "PLF006"
+      ]
+    ],
+    "variants": [
+      { "capacity": "5 cm", "reference": "PLF001" },
+      { "capacity": "7 cm", "reference": "PLF002" },
+      { "capacity": "10 cm", "reference": "PLF003" },
+      { "capacity": "13 cm", "reference": "PLF004" },
+      { "capacity": "15 cm", "reference": "PLF005" }
+    ],
+    "range": "5 cm a 15 cm",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Diâmetros",
+    "availabilitySummary": "5 cm a 15 cm",
+    "image": "assets/ferragens/aneis-de-ferro-com-mufa.webp",
+    "imageAlt": "Anéis de ferro com mufa",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/aneis/anel-de-ferro-com-mufa",
+    "imageCaption": "Foto de referência do anel com mufa.",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/aneis/anel-de-ferro-com-mufa"
+  },
+  {
+    "id": "ferragens-berco-para-corar-laminas",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Berço para corar lâminas",
+    "subtitle": "Ferragens",
+    "description": "Berço para agrupar e movimentar lâminas na cuba durante a coloração. Cada capacidade indica a cuba compatível na lista.",
+    "sourceName": "BERÇO P/ CORAR LÂMINAS",
+    "aliases": [
+      "PLF008",
+      "cesto de coloração"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF008"
+      ]
+    ],
+    "variants": [
+      { "capacity": "24 lâminas", "reference": "PLF001", "detail": "Para cuba Plena-Lab" },
+      { "capacity": "48 lâminas", "reference": "PLF002", "detail": "Para cuba Marinex" },
+      { "capacity": "72 lâminas", "reference": "PLF003", "detail": "Para cuba Plena-Lab" }
+    ],
+    "range": "24 a 72 lâminas",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Capacidade e cuba compatível",
+    "availabilitySummary": "24 a 72 lâminas",
+    "image": "assets/ferragens/berco-para-corar-laminas.webp",
+    "imageAlt": "Berço para corar lâminas",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/bercos-para-corar-laminas/berco-para-corar-laminas",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/bercos-para-corar-laminas/berco-para-corar-laminas"
+  },
+  {
+    "id": "ferragens-bico-de-bunsen-cromado",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Bico de Bunsen cromado",
+    "subtitle": "Ferragens",
+    "description": "Queimador de bancada para aquecimento em rotinas de laboratório. A ficha reúne os modelos com e sem registro e as versões com grelha tipo Meker.",
+    "sourceName": "BICO DE BUNSEN CROMADO",
+    "aliases": [
+      "PLF009"
+    ],
+    "features": [
+      [
+        "Acabamento",
+        "Cromado"
+      ],
+      [
+        "Modelo na lista",
+        "PLF009"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Sem registro de gás", "reference": "PLF001" },
+      { "capacity": "Com registro de gás", "reference": "PLF002" },
+      { "capacity": "Meker · 20 mm", "reference": "PLF003", "detail": "Grelha com registro" },
+      { "capacity": "Meker · 30 mm", "reference": "PLF004", "detail": "Com grelha" },
+      { "capacity": "Meker · 40 mm", "reference": "PLF005", "detail": "Com grelha" }
+    ],
+    "range": "Com registro, sem registro e tipo Meker",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Configurações e grelhas",
+    "availabilitySummary": "Com registro, sem registro e tipo Meker",
+    "image": "assets/ferragens/bico-de-bunsen-cromado.webp",
+    "imageAlt": "Bico de Bunsen cromado",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/bico-de-bunsen/bico-de-bunsen-cromado",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/bico-de-bunsen/bico-de-bunsen-cromado"
+  },
+  {
+    "id": "ferragens-cabo-de-kole",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Cabo de Kole",
+    "subtitle": "Ferragens",
+    "description": "Cabo de latão para fixar alças de arame em rotinas de manipulação de amostras.",
+    "sourceName": "CABOS DE KOLE",
+    "aliases": [
+      "PLF0010"
+    ],
+    "features": [
+      [
+        "Material",
+        "Latão"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0010"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Latão", "reference": "PLF001" }
+    ],
+    "range": "Latão",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Referência",
+    "availabilitySummary": "Latão",
+    "image": "assets/ferragens/cabo-de-kole.webp",
+    "imageAlt": "Cabo de Kole",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/cabos-de-kole/cabo-de-kole",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/cabos-de-kole/cabo-de-kole"
+  },
+  {
+    "id": "ferragens-caixa-de-madeira-para-laminas",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Caixa de madeira para lâminas",
+    "subtitle": "Ferragens",
+    "description": "Caixa para guardar e organizar lâminas de microscopia. Escolha a capacidade de acordo com a quantidade de lâminas.",
+    "sourceName": "CAIXA DE MADEIRA ENVERNIZADA P/ LÂMINAS",
+    "aliases": [
+      "PLF0011",
+      "porta-lâminas"
+    ],
+    "features": [
+      [
+        "Material",
+        "Madeira envernizada"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0011"
+      ]
+    ],
+    "variants": [
+      { "capacity": "24 lâminas", "reference": "PLF001" },
+      { "capacity": "50 lâminas", "reference": "PLF002" },
+      { "capacity": "100 lâminas", "reference": "PLF003" },
+      { "capacity": "200 lâminas", "reference": "PLF004" }
+    ],
+    "range": "24 a 200 lâminas",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidade de lâminas",
+    "availabilitySummary": "24 a 200 lâminas",
+    "image": "assets/ferragens/caixa-de-madeira-para-laminas.webp",
+    "imageAlt": "Caixa de madeira para lâminas",
+    "imageSource": "Ferragens 2.0.pdf, p. 2",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/caixa-de-madeira-envernizada-para-laminas"
+  },
+  {
+    "id": "ferragens-cadinho-em-aluminio",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Cadinho de alumínio",
+    "subtitle": "Ferragens",
+    "description": "Recipiente em alumínio para acondicionar pequenas amostras em operações de bancada. As quatro capacidades têm diâmetro e altura próprios.",
+    "sourceName": "CADINHO EM ALUMÍNIO",
+    "aliases": [
+      "PLF0012"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0012"
+      ]
+    ],
+    "variants": [
+      { "capacity": "25 mL", "reference": "PLF001", "detail": "Ø 35 mm · Altura 35 mm" },
+      { "capacity": "30 mL", "reference": "PLF002", "detail": "Ø 37 mm · Altura 38 mm" },
+      { "capacity": "50 mL", "reference": "PLF003", "detail": "Ø 45 mm · Altura 42 mm" },
+      { "capacity": "100 mL", "reference": "PLF004", "detail": "Ø 55 mm · Altura 58 mm" }
+    ],
+    "range": "25 mL a 100 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "25 mL a 100 mL",
+    "image": "assets/ferragens/cadinho-em-aluminio.webp",
+    "imageAlt": "Cadinho de alumínio",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/cadinho-de-aco-inox/cadinho-de-aluminio-tampa-para-cadinho",
+    "imageCaption": "Foto de referência de um cadinho de alumínio.",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/cadinho-de-aco-inox/cadinho-de-aluminio-tampa-para-cadinho",
+    "storeLabel": "Ver opções na loja virtual"
+  },
+  {
+    "id": "ferragens-cadinho-em-ferro",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Cadinho de ferro",
+    "subtitle": "Ferragens",
+    "description": "Cadinho de ferro com parede de 1 mm para acomodar amostras em rotinas de aquecimento e preparo. Compare a altura e o diâmetro de cada modelo.",
+    "sourceName": "CADINHO EM FERRO ( PAREDE DE 1 MM)",
+    "aliases": [
+      "PLF0014"
+    ],
+    "features": [
+      [
+        "Parede",
+        "1 mm"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0014"
+      ]
+    ],
+    "variants": [
+      { "capacity": "25 mL", "reference": "PLF001", "detail": "Ø 35 mm · Altura 35 mm" },
+      { "capacity": "30 mL", "reference": "PLF002", "detail": "Ø 37 mm · Altura 38 mm" },
+      { "capacity": "50 mL", "reference": "PLF003", "detail": "Ø 45 mm · Altura 42 mm" },
+      { "capacity": "100 mL", "reference": "PLF004", "detail": "Ø 55 mm · Altura 58 mm" }
+    ],
+    "range": "25 mL a 100 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "25 mL a 100 mL",
+    "image": "assets/ferragens/cadinho-em-ferro.webp",
+    "imageAlt": "Cadinho de ferro",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/cadinho-de-aco-inox/cadinho-de-ferro-tampa-para-cadinho",
+    "imageCaption": "Foto de referência de um cadinho de ferro.",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/cadinho-de-aco-inox/cadinho-de-ferro-tampa-para-cadinho",
+    "storeLabel": "Ver opções na loja virtual"
+  },
+  {
+    "id": "ferragens-capsula-cilindrica-de-aluminio-com-tampa",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Cápsula cilíndrica de alumínio com tampa",
+    "subtitle": "Ferragens",
+    "description": "Cápsula de alumínio com tampa para acondicionar amostras. Algumas capacidades têm mais de um diâmetro ou altura.",
+    "sourceName": "CÁPSULA CILÍNDRICA, EM ALUMÍNIO, COM TAMPA",
+    "aliases": [
+      "PLF0015"
+    ],
+    "features": [
+      [
+        "Formato",
+        "Cilíndrico com tampa"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0015"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 mL", "reference": "PLF001", "detail": "Ø 30 mm · Altura 20 mm" },
+      { "capacity": "20 mL", "reference": "PLF002", "detail": "Ø 40 mm · Altura 20 mm" },
+      { "capacity": "50 mL", "reference": "PLF003", "detail": "Ø 50 mm · Altura 30 mm" },
+      { "capacity": "50 mL", "reference": "PLF004", "detail": "Ø 55 mm · Altura 20 mm" },
+      { "capacity": "55 mL", "reference": "PLF005", "detail": "Ø 55 mm · Altura 20 mm" },
+      { "capacity": "60 mL", "reference": "PLF006", "detail": "Ø 50 mm · Altura 35 mm" },
+      { "capacity": "70 mL", "reference": "PLF007", "detail": "Ø 40 mm · Altura 55 mm" },
+      { "capacity": "80 mL", "reference": "PLF008", "detail": "Ø 55 mm · Altura 40 mm" },
+      { "capacity": "80 mL", "reference": "PLF009", "detail": "Ø 60 mm · Altura 30 mm" },
+      { "capacity": "85 mL", "reference": "PLF010", "detail": "Ø 70 mm · Altura 25 mm" },
+      { "capacity": "90 mL", "reference": "PLF011", "detail": "Ø 65 mm · Altura 30 mm" },
+      { "capacity": "100 mL", "reference": "PLF012", "detail": "Ø 60 mm · Altura 45 mm" },
+      { "capacity": "110 mL", "reference": "PLF013", "detail": "Ø 70 mm · Altura 30 mm" },
+      { "capacity": "120 mL", "reference": "PLF014", "detail": "Ø 70 mm · Altura 35 mm" },
+      { "capacity": "120 mL", "reference": "PLF015", "detail": "Ø 75 mm · Altura 30 mm" },
+      { "capacity": "140 mL", "reference": "PLF016", "detail": "Ø 65 mm · Altura 50 mm" },
+      { "capacity": "140 mL", "reference": "PLF017", "detail": "Ø 80 mm · Altura 30 mm" },
+      { "capacity": "140 mL", "reference": "PLF018", "detail": "Ø 90 mm · Altura 25 mm" },
+      { "capacity": "230 mL", "reference": "PLF019", "detail": "Ø 80 mm · Altura 50 mm" },
+      { "capacity": "300 mL", "reference": "PLF020", "detail": "Ø 90 mm · Altura 50 mm" },
+      { "capacity": "430 mL", "reference": "PLF021", "detail": "Ø 80 mm · Altura 90 mm" },
+      { "capacity": "450 mL", "reference": "PLF022", "detail": "Ø 110 mm · Altura 50 mm" },
+      { "capacity": "550 mL", "reference": "PLF023", "detail": "Ø 120 mm · Altura 50 mm" }
+    ],
+    "range": "12 mL a 550 mL",
+    "optionCount": "23 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "12 mL a 550 mL",
+    "image": "assets/ferragens/capsula-cilindrica-de-aluminio-com-tampa.webp",
+    "imageAlt": "Cápsula cilíndrica de alumínio com tampa",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/capsula-de-aluminio-com-tampa/capsula-de-aluminio-com-tampa",
+    "imageCaption": "Foto de referência da cápsula de alumínio com tampa.",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/capsula-de-aluminio-com-tampa/capsula-de-aluminio-com-tampa",
+    "storeLabel": "Ver opções na loja virtual"
+  },
+  {
+    "id": "ferragens-capsula-de-evaporacao-de-aluminio-com-bico",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Cápsula de evaporação de alumínio com bico",
+    "subtitle": "Ferragens",
+    "description": "Cápsula de alumínio para evaporação e concentração de amostras. O bico auxilia na transferência de líquidos.",
+    "sourceName": "CÁPSULA DE EVAPORAÇÃO EM ALUMÍNIO, C/ BICO",
+    "aliases": [
+      "PLF0017"
+    ],
+    "features": [
+      [
+        "Formato",
+        "Com bico"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0017"
+      ]
+    ],
+    "variants": [
+      { "capacity": "35 mL", "reference": "PLF001", "detail": "Ø 60 mm · Altura 25 mm" },
+      { "capacity": "50 mL", "reference": "PLF002", "detail": "Ø 65 mm · Altura 30 mm" },
+      { "capacity": "80 mL", "reference": "PLF003", "detail": "Ø 80 mm · Altura 30 mm" },
+      { "capacity": "100 mL", "reference": "PLF004", "detail": "Ø 90 mm · Altura 30 mm" },
+      { "capacity": "180 mL", "reference": "PLF005", "detail": "Ø 100 mm · Altura 35 mm" },
+      { "capacity": "250 mL", "reference": "PLF006", "detail": "Ø 115 mm · Altura 50 mm" },
+      { "capacity": "250 mL", "reference": "PLF007", "detail": "Ø 125 mm · Altura 35 mm" },
+      { "capacity": "300 mL", "reference": "PLF008", "detail": "Ø 150 mm · Altura 50 mm" }
+    ],
+    "range": "35 mL a 300 mL",
+    "optionCount": "8 opções",
+    "availabilityLabel": "Capacidades e dimensões",
+    "availabilitySummary": "35 mL a 300 mL",
+    "image": "assets/ferragens/capsula-de-evaporacao-de-aluminio-com-bico.webp",
+    "imageAlt": "Cápsula de evaporação de alumínio com bico",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/capsula-de-aco-inox/capsula-de-aluminio-para-evaporacao",
+    "imageCaption": "Foto de referência de uma cápsula de evaporação de alumínio.",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/capsula-de-aco-inox/capsula-de-aluminio-para-evaporacao",
+    "storeLabel": "Ver opções na loja virtual"
+  },
+  {
+    "id": "ferragens-espalha-chamas-de-aluminio",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Espalha-chamas de alumínio",
+    "subtitle": "Ferragens",
+    "description": "Acessório de alumínio para distribuir o calor do bico de Bunsen. Confira na opção a compatibilidade indicada na lista.",
+    "sourceName": "ESPALHA CHAMAS DE ALUMINIO",
+    "aliases": [
+      "PLF0020"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0020"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Bico de Bunsen de 7/16", "reference": "PLF001" }
+    ],
+    "range": "Bico de Bunsen de 7/16",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Compatibilidade",
+    "availabilitySummary": "Bico de Bunsen de 7/16",
+    "image": "assets/ferragens/espalha-chamas-de-aluminio.webp",
+    "imageAlt": "Espalha-chamas de alumínio",
+    "imageSource": "Ferragens 2.0.pdf, p. 3",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/espalha-chamas-de-metal"
+  },
+  {
+    "id": "ferragens-espatula-dupla-em-chapa-de-aco-inox",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Espátula dupla em chapa de aço inox",
+    "subtitle": "Ferragens",
+    "description": "Espátula de duas pontas para coletar, transferir e espalhar amostras sólidas na bancada. A chapa é de aço inox.",
+    "sourceName": "ESPÁTULA DUPLA EM CHAPA DE AÇO INOX",
+    "aliases": [
+      "PLF0023"
+    ],
+    "features": [
+      [
+        "Formato",
+        "Duas pontas"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0023"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 cm", "reference": "PLF001" },
+      { "capacity": "15 cm", "reference": "PLF002" },
+      { "capacity": "18 cm", "reference": "PLF003" },
+      { "capacity": "20 cm", "reference": "PLF004" },
+      { "capacity": "22 cm", "reference": "PLF005" },
+      { "capacity": "25 cm", "reference": "PLF006" }
+    ],
+    "range": "12 cm a 25 cm",
+    "optionCount": "6 opções",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "12 cm a 25 cm",
+    "image": "assets/ferragens/espatula-dupla-em-chapa-de-aco-inox.webp",
+    "imageAlt": "Espátula dupla em chapa de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/porcelanas/espatula-em-porcelanas/espatula-dupla-em-chapa-de-aco-inox",
+    "storeUrl": "https://www.lojaplenalab.com.br/porcelanas/espatula-em-porcelanas/espatula-dupla-em-chapa-de-aco-inox"
+  },
+  {
+    "id": "ferragens-espatula-com-colher-em-chapa-de-aco-inox",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Espátula com colher em chapa de aço inox",
+    "subtitle": "Ferragens",
+    "description": "A colher auxilia na coleta de materiais, enquanto a espátula ajuda na transferência e no espalhamento da amostra.",
+    "sourceName": "ESPÁTULA C/ COLHER EM CHAPA DE AÇO INOX",
+    "aliases": [
+      "PLF0024"
+    ],
+    "features": [
+      [
+        "Pontas",
+        "Colher e espátula"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0024"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 cm", "reference": "PLF001" },
+      { "capacity": "15 cm", "reference": "PLF002" },
+      { "capacity": "18 cm", "reference": "PLF003" },
+      { "capacity": "20 cm", "reference": "PLF004" },
+      { "capacity": "22 cm", "reference": "PLF005" },
+      { "capacity": "25 cm", "reference": "PLF006" }
+    ],
+    "range": "12 cm a 25 cm",
+    "optionCount": "6 opções",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "12 cm a 25 cm",
+    "image": "assets/ferragens/espatula-com-colher-em-chapa-de-aco-inox.webp",
+    "imageAlt": "Espátula com colher em chapa de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/espatulas-para-laboratorios/espatula-com-colher-em-chapa-de-aco-inox",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/espatulas-para-laboratorios/espatula-com-colher-em-chapa-de-aco-inox"
+  },
+  {
+    "id": "ferragens-espatula-com-colher-em-aco-inox-17-cm",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Espátula com colher em aço inox de 17 cm",
+    "subtitle": "Ferragens",
+    "description": "Versão de 17 cm em chapa de aço inox, listada como modelo PLF0025. As duas pontas permitem coletar e transferir materiais.",
+    "sourceName": "ESPÁTULA C/ COLHER EM CHAPA DE AÇO INOX",
+    "aliases": [
+      "PLF0025"
+    ],
+    "features": [
+      [
+        "Pontas",
+        "Colher e espátula"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0025"
+      ]
+    ],
+    "variants": [
+      { "capacity": "17 cm", "reference": "PLF001" }
+    ],
+    "range": "17 cm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "17 cm",
+    "image": "assets/ferragens/espatula-com-colher-em-aco-inox-17-cm.webp",
+    "imageAlt": "Espátula com colher em aço inox de 17 cm",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/espatulas-para-laboratorios/espatula-com-colher-em-chapa-de-aco-inox",
+    "imageCaption": "Foto de referência da espátula com colher.",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/espatulas-para-laboratorios/espatula-com-colher-em-chapa-de-aco-inox",
+    "storeLabel": "Ver opções na loja virtual"
+  },
+  {
+    "id": "ferragens-espatula-meia-cana-tipo-canaleta",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Espátula meia-cana tipo canaleta",
+    "subtitle": "Ferragens",
+    "description": "Espátula em canaleta para recolher e direcionar pós e sólidos granulados. Os comprimentos variam conforme a referência.",
+    "sourceName": "ESPÁTULA MEIA-CANA TIPO CANALETA EM AÇO INOX",
+    "aliases": [
+      "PLF0026"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0026"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 cm", "reference": "PLF001" },
+      { "capacity": "12 cm", "reference": "PLF002" },
+      { "capacity": "15 cm", "reference": "PLF003" },
+      { "capacity": "18 cm", "reference": "PLF004" },
+      { "capacity": "20 cm", "reference": "PLF005" },
+      { "capacity": "22 cm", "reference": "PLF006" },
+      { "capacity": "25 cm", "reference": "PLF007" }
+    ],
+    "range": "10 cm a 25 cm",
+    "optionCount": "7 opções",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "10 cm a 25 cm",
+    "image": "assets/ferragens/espatula-meia-cana-tipo-canaleta.webp",
+    "imageAlt": "Espátula meia-cana tipo canaleta",
+    "imageSource": "Ferragens 2.0.pdf, p. 3",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/espatulas-para-laboratorios",
+    "storeLabel": "Ver espátulas na loja virtual"
+  },
+  {
+    "id": "ferragens-espatula-de-aco-inox-com-cabo-de-madeira",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Espátula de aço inox com cabo de madeira",
+    "subtitle": "Ferragens",
+    "description": "Espátula de aço inox com cabo de madeira para trabalhos de bancada. As opções são apresentadas pelas dimensões registradas na lista.",
+    "sourceName": "ESPÁTULA DE AÇO INOX C/ CABO DE MADEIRA",
+    "aliases": [
+      "PLF0027"
+    ],
+    "features": [
+      [
+        "Cabo",
+        "Madeira"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0027"
+      ]
+    ],
+    "variants": [
+      { "capacity": "1,2 × 10 cm", "reference": "PLF001" },
+      { "capacity": "2 x 10 cm", "reference": "PLF002" },
+      { "capacity": "2 x 12 cm", "reference": "PLF003" },
+      { "capacity": "2 x 15 cm", "reference": "PLF004" },
+      { "capacity": "2 x 18 cm", "reference": "PLF005" },
+      { "capacity": "2 x 20 cm", "reference": "PLF006" },
+      { "capacity": "2 x 25 cm", "reference": "PLF007" }
+    ],
+    "range": "1,2 × 10 cm a 2 × 25 cm",
+    "optionCount": "7 opções",
+    "availabilityLabel": "Dimensões",
+    "availabilitySummary": "1,2 × 10 cm a 2 × 25 cm",
+    "image": "assets/ferragens/espatula-de-aco-inox-com-cabo-de-madeira.webp",
+    "imageAlt": "Espátula de aço inox com cabo de madeira",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/espatulas-para-laboratorios/espatula-de-aco-inox-com-cabo-de-madeira",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/espatulas-para-laboratorios/espatula-de-aco-inox-com-cabo-de-madeira"
+  },
+  {
+    "id": "ferragens-estante-de-plastico-para-tubos-de-ensaio",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Estante plástica para tubos de ensaio",
+    "subtitle": "Ferragens",
+    "description": "Estante para organizar tubos de ensaio na bancada. Cada referência combina quantidade de posições e diâmetro dos tubos.",
+    "sourceName": "ESTANTE DE PLÁSTICO P/ TUBO DE ENSAIO",
+    "aliases": [
+      "PLF0028"
+    ],
+    "features": [
+      [
+        "Material",
+        "Plástico"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0028"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 tubos", "reference": "001", "detail": "Ø 13 mm" },
+      { "capacity": "12 tubos", "reference": "002", "detail": "Ø 16 mm" },
+      { "capacity": "12 tubos", "reference": "003", "detail": "Ø 18 mm" },
+      { "capacity": "12 tubos", "reference": "004", "detail": "Ø 20 mm" },
+      { "capacity": "12 tubos", "reference": "005", "detail": "Ø 25 mm" },
+      { "capacity": "24 tubos", "reference": "006", "detail": "Ø 13 mm" },
+      { "capacity": "24 tubos", "reference": "007", "detail": "Ø 16 mm" },
+      { "capacity": "24 tubos", "reference": "008", "detail": "Ø 18 mm" },
+      { "capacity": "24 tubos", "reference": "009", "detail": "Ø 20 mm" },
+      { "capacity": "24 tubos", "reference": "010", "detail": "Ø 25 mm" },
+      { "capacity": "40 tubos", "reference": "011", "detail": "Ø 13 mm" },
+      { "capacity": "40 tubos", "reference": "012", "detail": "Ø 16 mm" },
+      { "capacity": "40 tubos", "reference": "013", "detail": "Ø 18 mm" },
+      { "capacity": "40 tubos", "reference": "014", "detail": "Ø 20 mm" },
+      { "capacity": "40 tubos", "reference": "015", "detail": "Ø 25 mm" },
+      { "capacity": "60 tubos", "reference": "016", "detail": "Ø 13 mm" },
+      { "capacity": "60 tubos", "reference": "017", "detail": "Ø 16 mm" },
+      { "capacity": "60 tubos", "reference": "018", "detail": "Ø 18 mm" }
+    ],
+    "range": "12 a 60 tubos",
+    "optionCount": "18 opções",
+    "availabilityLabel": "Capacidade e diâmetro dos tubos",
+    "availabilitySummary": "12 a 60 tubos",
+    "image": "assets/ferragens/estante-de-plastico-para-tubos-de-ensaio.webp",
+    "imageAlt": "Estante plástica para tubos de ensaio",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/estantes-para-tubos-de-ensaio/estante-de-plastico-para-tubo-de-ensaio",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/estantes-para-tubos-de-ensaio/estante-de-plastico-para-tubo-de-ensaio"
+  },
+  {
+    "id": "ferragens-estante-de-westergreen-em-aluminio",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Estante de Westergreen em alumínio",
+    "subtitle": "Ferragens",
+    "description": "Estante de alumínio para organizar dez provas pelo método de Westergren.",
+    "sourceName": "ESTANTE DE WESTERGREEN EM ALUMÍNIO",
+    "aliases": [
+      "PLF0030",
+      "Westergren"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0030"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 provas", "reference": "PLF001" }
+    ],
+    "range": "10 provas",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Capacidade",
+    "availabilitySummary": "10 provas",
+    "image": "assets/ferragens/estante-de-westergreen-em-aluminio.webp",
+    "imageAlt": "Estante de Westergreen em alumínio",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/estantes-para-tubos-de-ensaio/estante-de-westergreen-em-aluminio",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/estantes-para-tubos-de-ensaio/estante-de-westergreen-em-aluminio"
+  },
+  {
+    "id": "ferragens-estante-de-arame-revestida-em-pvc",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Estante de arame revestida em PVC",
+    "subtitle": "Ferragens",
+    "description": "Estante de arame com revestimento em PVC para apoiar tubos de ensaio. Confira a quantidade de posições e a faixa de diâmetros.",
+    "sourceName": "ESTANTE P/ TUBOS EM ARAME REVESTIDA EM PVC",
+    "aliases": [
+      "PLF0034"
+    ],
+    "features": [
+      [
+        "Revestimento",
+        "PVC"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0034"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 tubos", "reference": "PLF001", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "24 tubos", "reference": "PLF002", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "40 tubos", "reference": "PLF003", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "60 tubos", "reference": "PLF004", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "72 tubos", "reference": "PLF005", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "100 tubos", "reference": "PLF006", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "120 tubos", "reference": "PLF007", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "160 tubos", "reference": "PLF008", "detail": "Ø 12 a 16 mm" },
+      { "capacity": "180 tubos", "reference": "PLF009", "detail": "Ø 12 a 16 mm" },
+      { "capacity": "200 tubos", "reference": "PLF010", "detail": "Ø 12 a 16 mm" }
+    ],
+    "range": "12 a 200 tubos",
+    "optionCount": "10 opções",
+    "availabilityLabel": "Capacidade e diâmetro dos tubos",
+    "availabilitySummary": "12 a 200 tubos",
+    "image": "assets/ferragens/estante-de-arame-revestida-em-pvc.webp",
+    "imageAlt": "Estante de arame revestida em PVC",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/estantes-para-tubos-de-ensaio/estante-para-tubos-em-arame-revestida-em-pvc",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/estantes-para-tubos-de-ensaio/estante-para-tubos-em-arame-revestida-em-pvc"
+  },
+  {
+    "id": "ferragens-estante-de-arame-de-aco-inox",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Estante de arame de aço inox",
+    "subtitle": "Ferragens",
+    "description": "Estante de arame em aço inox para manter tubos de ensaio organizados. As opções vão de 12 a 200 tubos.",
+    "sourceName": "ESTANTE P/ TUBO EM ARAME DE AÇO INOX",
+    "aliases": [
+      "PLF0035"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0035"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 tubos", "reference": "001", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "24 tubos", "reference": "002", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "40 tubos", "reference": "003", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "60 tubos", "reference": "004", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "72 tubos", "reference": "005", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "100 tubos", "reference": "006", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "120 tubos", "reference": "007", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "160 tubos", "reference": "008", "detail": "Ø 12 a 16 mm" },
+      { "capacity": "180 tubos", "reference": "009", "detail": "Ø 12 a 16 mm" },
+      { "capacity": "200 tubos", "reference": "010", "detail": "Ø 12 a 16 mm" }
+    ],
+    "range": "12 a 200 tubos",
+    "optionCount": "10 opções",
+    "availabilityLabel": "Capacidade e diâmetro dos tubos",
+    "availabilitySummary": "12 a 200 tubos",
+    "image": "assets/ferragens/estante-de-arame-de-aco-inox.webp",
+    "imageAlt": "Estante de arame de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/estantes-para-tubos-de-ensaio/estante-para-tubo-em-arame-de-aco-inox",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/estantes-para-tubos-de-ensaio/estante-para-tubo-em-arame-de-aco-inox"
+  },
+  {
+    "id": "ferragens-estante-de-arame-galvanizado",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Estante de arame galvanizado",
+    "subtitle": "Ferragens",
+    "description": "Estante para organizar tubos de ensaio em bancada. A compatibilidade depende do diâmetro e da quantidade de tubos.",
+    "sourceName": "ESTANTE P/ TUBO EM ARAME GALVANIZADO",
+    "aliases": [
+      "PLF0036"
+    ],
+    "features": [
+      [
+        "Material",
+        "Arame galvanizado"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0036"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 tubos", "reference": "001", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "24 tubos", "reference": "002", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "40 tubos", "reference": "003", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "60 tubos", "reference": "004", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "72 tubos", "reference": "005", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "100 tubos", "reference": "006", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "120 tubos", "reference": "007", "detail": "Ø 12 a 25 mm" },
+      { "capacity": "160 tubos", "reference": "008", "detail": "Ø 12 a 16 mm" },
+      { "capacity": "180 tubos", "reference": "009", "detail": "Ø 12 a 16 mm" },
+      { "capacity": "200 tubos", "reference": "010", "detail": "Ø 12 a 16 mm" }
+    ],
+    "range": "12 a 200 tubos",
+    "optionCount": "10 opções",
+    "availabilityLabel": "Capacidade e diâmetro dos tubos",
+    "availabilitySummary": "12 a 200 tubos",
+    "image": "assets/ferragens/estante-de-arame-galvanizado.webp",
+    "imageAlt": "Estante de arame galvanizado",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/estantes-para-tubos-de-ensaio/estante-para-tubo-em-arame-galvanizado",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/estantes-para-tubos-de-ensaio/estante-para-tubo-em-arame-galvanizado"
+  },
+  {
+    "id": "ferragens-funil-em-aco-inox-com-ou-sem-alca",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Funil de aço inox com ou sem alça",
+    "subtitle": "Ferragens",
+    "description": "Funil de aço inox para direcionar a transferência de materiais entre recipientes. Consulte a disponibilidade com ou sem alça.",
+    "sourceName": "FUNIL EM AÇO INOX C/ OU SEM ALÇA",
+    "aliases": [
+      "PLF0037"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0037"
+      ]
+    ],
+    "variants": [
+      { "capacity": "250 mL", "reference": "PLF001" },
+      { "capacity": "500 mL", "reference": "PLF002" },
+      { "capacity": "1.000 mL", "reference": "PLF003" },
+      { "capacity": "2.000 mL", "reference": "PLF004" }
+    ],
+    "range": "250 mL a 2.000 mL",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Capacidades",
+    "availabilitySummary": "250 mL a 2.000 mL",
+    "variantNote": "Consulte a equipe sobre a disponibilidade com ou sem alça.",
+    "image": "assets/ferragens/funil-em-aco-inox-com-ou-sem-alca.webp",
+    "imageAlt": "Funil de aço inox com ou sem alça",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/funil-em-aco-inox/funil-em-aco-inox",
+    "imageCaption": "Foto de referência da versão com alça.",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/funil-em-aco-inox/funil-em-aco-inox"
+  },
+  {
+    "id": "ferragens-furador-de-rolhas-com-protetor",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Furador de rolhas com protetor para as mãos",
+    "subtitle": "Ferragens",
+    "description": "Jogo de furadores para perfurar rolhas em montagens laboratoriais. A quantidade de peças varia de acordo com a referência.",
+    "sourceName": "FURADOR DE ROLHAS, COM PROTETOR P/ AS MÃOS",
+    "aliases": [
+      "PLF0038"
+    ],
+    "features": [
+      [
+        "Componente",
+        "Protetor para as mãos"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0038"
+      ]
+    ],
+    "variants": [
+      { "capacity": "3 peças", "reference": "PLF001" },
+      { "capacity": "5 peças", "reference": "PLF002" },
+      { "capacity": "6 peças", "reference": "PLF003" },
+      { "capacity": "9 peças", "reference": "PLF004" },
+      { "capacity": "12 peças", "reference": "PLF005" },
+      { "capacity": "15 peças", "reference": "PLF006" }
+    ],
+    "range": "3 a 15 peças",
+    "optionCount": "6 opções",
+    "availabilityLabel": "Quantidade",
+    "availabilitySummary": "3 a 15 peças",
+    "image": "assets/ferragens/furador-de-rolhas-com-protetor.webp",
+    "imageAlt": "Furador de rolhas com protetor para as mãos",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/furador-de-rolhas/furador-de-rolhas-com-protetor-para-as-maos",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/furador-de-rolhas/furador-de-rolhas-com-protetor-para-as-maos"
+  },
+  {
+    "id": "ferragens-laminas-metalicas",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Lâminas metálicas",
+    "subtitle": "Ferragens",
+    "description": "Lâminas de 100 × 20 mm para uso em rotinas de análise e ensino. A opção muda conforme o metal.",
+    "sourceName": "LÂMINAS METÁLICAS",
+    "aliases": [
+      "PLF0039"
+    ],
+    "features": [
+      [
+        "Dimensões",
+        "100 × 20 mm"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0039"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Alumínio", "reference": "PLF001", "detail": "100 × 20 mm" },
+      { "capacity": "Chumbo", "reference": "PLF002", "detail": "100 × 20 mm" },
+      { "capacity": "Cobre", "reference": "PLF003", "detail": "100 × 20 mm" },
+      { "capacity": "Ferro", "reference": "PLF004", "detail": "100 × 20 mm" },
+      { "capacity": "Zinco", "reference": "PLF005", "detail": "100 × 20 mm" }
+    ],
+    "range": "Lâminas de 100 × 20 mm",
+    "optionCount": "5 opções",
+    "availabilityLabel": "Materiais e dimensões",
+    "availabilitySummary": "Lâminas de 100 × 20 mm",
+    "image": "assets/ferragens/laminas-metalicas.webp",
+    "imageAlt": "Lâminas metálicas",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/laminas-metalicas/laminas-metalicas",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/laminas-metalicas/laminas-metalicas"
+  },
+  {
+    "id": "ferragens-lamparina-a-alcool",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Lamparina a álcool",
+    "subtitle": "Ferragens",
+    "description": "Lamparina a álcool para rotinas de aquecimento na bancada. A lista reúne duas capacidades.",
+    "sourceName": "LÂMPARINA A ÁLCOOL",
+    "aliases": [
+      "PLF0040"
+    ],
+    "features": [
+      [
+        "Uso",
+        "Aquecimento de bancada"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0040"
+      ]
+    ],
+    "variants": [
+      { "capacity": "60 mL", "reference": "PLF001" },
+      { "capacity": "100 mL", "reference": "PLF002" }
+    ],
+    "range": "60 mL a 100 mL",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidades",
+    "availabilitySummary": "60 mL a 100 mL",
+    "image": "assets/ferragens/lamparina-a-alcool.webp",
+    "imageAlt": "Lamparina a álcool",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/lamparina-a-alcool",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/lamparina-a-alcool"
+  },
+  {
+    "id": "ferragens-microespatula-dupla-em-arame",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Microespátula dupla em arame de 3 mm",
+    "subtitle": "Ferragens",
+    "description": "Microespátula de duas pontas em arame de aço inox de 3 mm para manusear pequenas porções de material.",
+    "sourceName": "MICRO ESPÁTULA DUPLA EM ARAME 3MM",
+    "aliases": [
+      "PLF0041",
+      "micro espátula"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0041"
+      ]
+    ],
+    "variants": [
+      { "capacity": "15 cm", "reference": "PLF001" },
+      { "capacity": "17 cm", "reference": "PLF002" },
+      { "capacity": "22 cm", "reference": "PLF003" },
+      { "capacity": "25 cm", "reference": "PLF004" }
+    ],
+    "range": "15 cm a 25 cm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "15 cm a 25 cm",
+    "image": "assets/ferragens/microespatula-dupla-em-arame.webp",
+    "imageAlt": "Microespátula dupla em arame de 3 mm",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/micro-espatulas-para-laboratorios/micro-espatula-dupla-em-arame-3mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/micro-espatulas-para-laboratorios/micro-espatula-dupla-em-arame-3mm"
+  },
+  {
+    "id": "ferragens-microespatula-com-colher-em-arame",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Microespátula com colher em arame de 3 mm",
+    "subtitle": "Ferragens",
+    "description": "Microespátula em arame de aço inox de 3 mm com ponta em colher para coletar e transferir pequenas porções.",
+    "sourceName": "MICRO ESPÁTULA COM COLHER ARAME 3MM",
+    "aliases": [
+      "PLF0041",
+      "micro espátula"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0041"
+      ]
+    ],
+    "variants": [
+      { "capacity": "15 cm", "reference": "PLF001" },
+      { "capacity": "17 cm", "reference": "PLF002" },
+      { "capacity": "22 cm", "reference": "PLF003" },
+      { "capacity": "25 cm", "reference": "PLF004" }
+    ],
+    "range": "15 cm a 25 cm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "15 cm a 25 cm",
+    "image": "assets/ferragens/microespatula-com-colher-em-arame.webp",
+    "imageAlt": "Microespátula com colher em arame de 3 mm",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/micro-espatulas-para-laboratorios/micro-espatula-com-colher-arame-3mm",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/micro-espatulas-para-laboratorios/micro-espatula-com-colher-arame-3mm"
+  },
+  {
+    "id": "ferragens-microcolher-de-aco-inox-com-cabo-plastico",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Microcolher de aço inox com cabo plástico",
+    "subtitle": "Ferragens",
+    "description": "Colher de aço inox de 15 cm com cabo plástico para coletar pequenas quantidades de amostra.",
+    "sourceName": "MICRO COLHER DE AÇO COM CABO PLÁSTICO",
+    "aliases": [
+      "PLF0042"
+    ],
+    "features": [
+      [
+        "Cabo",
+        "Plástico"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0042"
+      ]
+    ],
+    "variants": [
+      { "capacity": "15 cm", "reference": "PLF001" }
+    ],
+    "range": "15 cm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "15 cm",
+    "image": "assets/ferragens/microcolher-de-aco-inox-com-cabo-plastico.webp",
+    "imageAlt": "Microcolher de aço inox com cabo plástico",
+    "imageSource": "Ferragens 2.0.pdf, p. 5",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/micro-espatulas-para-laboratorios",
+    "storeLabel": "Ver microespátulas na loja virtual"
+  },
+  {
+    "id": "ferragens-mufa-dupla",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Mufa dupla",
+    "subtitle": "Ferragens",
+    "description": "Mufa dupla para unir hastes e acessórios em uma montagem de bancada. A lista traz as versões fixa e giratória.",
+    "sourceName": "MUFA DUPLA",
+    "aliases": [
+      "PLF0043"
+    ],
+    "features": [
+      [
+        "Uso",
+        "Fixação em suportes"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0043"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Fixa", "reference": "PLF001" },
+      { "capacity": "Giratoria", "reference": "PLF002" }
+    ],
+    "range": "Fixa ou giratória",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Configurações",
+    "availabilitySummary": "Fixa ou giratória",
+    "image": "assets/ferragens/mufa-dupla.webp",
+    "imageAlt": "Mufa dupla",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/mufa-dupla/mufa-dupla",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/mufa-dupla/mufa-dupla"
+  },
+  {
+    "id": "ferragens-pinca-para-conjunto-de-filtracao",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça para conjunto de filtração",
+    "subtitle": "Ferragens",
+    "description": "Pinça para unir as peças do conjunto de filtração. Consulte a equipe sobre a compatibilidade com a sua montagem.",
+    "sourceName": "PINÇA PARA CONJUNTO DE FILTRAÇÃO",
+    "aliases": [
+      "presilha para conjunto de filtração"
+    ],
+    "features": [
+      [
+        "Uso",
+        "Fixação no conjunto"
+      ],
+      [
+        "Medidas e compatibilidade",
+        "Sob consulta"
+      ]
+    ],
+    "variants": [],
+    "range": "Medidas sob consulta",
+    "optionCount": "",
+    "availabilityLabel": "Compatibilidade",
+    "availabilitySummary": "Medidas sob consulta",
+    "image": "assets/ferragens/pinca-para-conjunto-de-filtracao.webp",
+    "imageAlt": "Pinça para conjunto de filtração",
+    "imageSource": "Ferragens 2.0.pdf, p. 5",
+    "imageCaption": "Foto da lista de Ferragens.",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/placa-petri-com-tampa/presilha-de-aco-inox-para-conjunto-de-filtracao",
+    "storeLabel": "Ver presilha de filtração na loja virtual"
+  },
+  {
+    "id": "ferragens-pinca-para-baloes-e-frascos-revestida",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça revestida para balões e frascos",
+    "subtitle": "Ferragens",
+    "description": "Pinça em aço inox com revestimento refratário nas áreas de contato para manusear balões e frascos.",
+    "sourceName": "PINÇA P/ BALÕES E FRASCOS REVESTIDA C/ REFRATÁRIO",
+    "aliases": [
+      "PLF0046",
+      "PFL0046"
+    ],
+    "features": [
+      [
+        "Revestimento",
+        "Refratário"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0046"
+      ]
+    ],
+    "variants": [
+      { "capacity": "22 cm", "reference": "PLF001", "detail": "Aço inox · 5 mm" },
+      { "capacity": "27 cm", "reference": "PLF002", "detail": "Aço inox · 5 mm" }
+    ],
+    "range": "22 cm a 27 cm",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Comprimentos e medidas",
+    "availabilitySummary": "22 cm a 27 cm",
+    "image": "assets/ferragens/pinca-para-baloes-e-frascos-revestida.webp",
+    "imageAlt": "Pinça revestida para balões e frascos",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-baloes-e-frascos-revestida-com-refratario",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-baloes-e-frascos-revestida-com-refratario"
+  },
+  {
+    "id": "ferragens-pinca-para-baloes-ou-frascos-tipo-castaloy",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça tipo Castaloy para balões e frascos",
+    "subtitle": "Ferragens",
+    "description": "Pinça tipo Castaloy em aço inox para manusear balões e frascos de laboratório. O comprimento na lista é 25 cm.",
+    "sourceName": "PINÇA P/ BALÕES OU FRASCOS TIPO *CASTALOY*",
+    "aliases": [
+      "PLF0047"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0047"
+      ]
+    ],
+    "variants": [
+      { "capacity": "25 cm", "reference": "PLF001" }
+    ],
+    "range": "25 cm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "25 cm",
+    "image": "assets/ferragens/pinca-para-baloes-ou-frascos-tipo-castaloy.webp",
+    "imageAlt": "Pinça tipo Castaloy para balões e frascos",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-baloes-ou-frascos-tipo-castaloy",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-baloes-ou-frascos-tipo-castaloy"
+  },
+  {
+    "id": "ferragens-pinca-revestida-para-copos",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça revestida para copos",
+    "subtitle": "Ferragens",
+    "description": "Pinça de aço inox com revestimento refratário para manusear copos de laboratório. A lista indica o comprimento de 27 cm.",
+    "sourceName": "PINÇAS P/ COPOS REVESTIDAS C/ REFRATÓRIO",
+    "aliases": [
+      "PLF0048"
+    ],
+    "features": [
+      [
+        "Revestimento",
+        "Refratário"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0048"
+      ]
+    ],
+    "variants": [
+      { "capacity": "27 cm", "reference": "PLF001" }
+    ],
+    "range": "27 cm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "27 cm",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios",
+    "storeLabel": "Ver pinças na loja virtual"
+  },
+  {
+    "id": "ferragens-pinca-tipo-castaloy-para-copos",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça tipo Castaloy para copos",
+    "subtitle": "Ferragens",
+    "description": "Pinça tipo Castaloy de 31 cm para manuseio de copos na bancada. Consulte a equipe sobre o revestimento.",
+    "sourceName": "PINÇA P/COPOS TIPO CASTALOY",
+    "aliases": [
+      "PLF0049"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0049"
+      ]
+    ],
+    "variants": [
+      { "capacity": "31 cm", "reference": "PLF001" }
+    ],
+    "range": "31 cm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "31 cm",
+    "image": "assets/ferragens/pinca-tipo-castaloy-para-copos.webp",
+    "imageAlt": "Pinça tipo Castaloy para copos",
+    "imageSource": "Ferragens 2.0.pdf, p. 6",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios",
+    "storeLabel": "Ver pinças na loja virtual"
+  },
+  {
+    "id": "ferragens-pinca-para-capsulas",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça para cápsulas",
+    "subtitle": "Ferragens",
+    "description": "Pinça em aço inox para segurar e movimentar cápsulas. O comprimento varia conforme a referência.",
+    "sourceName": "PINÇA P/ CAPSULAS",
+    "aliases": [
+      "PLF0050"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0050"
+      ]
+    ],
+    "variants": [
+      { "capacity": "6 cm", "reference": "PLF001" },
+      { "capacity": "8 cm", "reference": "PLF002" },
+      { "capacity": "10 cm", "reference": "PLF003" },
+      { "capacity": "12 cm", "reference": "PLF004" }
+    ],
+    "range": "6 cm a 12 cm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "6 cm a 12 cm",
+    "image": "assets/ferragens/pinca-para-capsulas.webp",
+    "imageAlt": "Pinça para cápsulas",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-capsulas-621",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-capsulas-621"
+  },
+  {
+    "id": "ferragens-pinca-tipo-castaloy-para-cacarolas",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça tipo Castaloy para caçarolas",
+    "subtitle": "Ferragens",
+    "description": "Pinça tipo Castaloy de aço inox para segurar caçarolas. A lista registra o modelo de 25 cm.",
+    "sourceName": "PINÇA TIPO CASTALOY P/ CAÇAROLAS",
+    "aliases": [
+      "PLF0051"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0051"
+      ]
+    ],
+    "variants": [
+      { "capacity": "25 cm", "reference": "PLF001" }
+    ],
+    "range": "25 cm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "25 cm",
+    "image": "assets/ferragens/pinca-tipo-castaloy-para-cacarolas.webp",
+    "imageAlt": "Pinça tipo Castaloy para caçarolas",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-tipo-castaloy-para-cacarolas",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-tipo-castaloy-para-cacarolas"
+  },
+  {
+    "id": "ferragens-pinca-para-cadinho-ponta-curva",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça para cadinho com ponta curva",
+    "subtitle": "Ferragens",
+    "description": "Tenaz de aço inox para segurar cadinhos. A lista reúne oito combinações de comprimento e medida da haste.",
+    "sourceName": "PINÇA P/ CADINHO COM PONTA CURVA (TENAZ)",
+    "aliases": [
+      "PLF0052",
+      "tenaz"
+    ],
+    "features": [
+      [
+        "Formato",
+        "Tenaz de ponta curva"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0052"
+      ]
+    ],
+    "variants": [
+      { "capacity": "15 cm", "reference": "PLF001", "detail": "Aço inox · 3 mm" },
+      { "capacity": "22 cm", "reference": "PLF002", "detail": "Aço inox · 4 mm" },
+      { "capacity": "25 cm", "reference": "PLF003", "detail": "Aço inox · 4 mm" },
+      { "capacity": "30 cm", "reference": "PLF004", "detail": "Aço inox · 5 mm" },
+      { "capacity": "35 cm", "reference": "PLF005", "detail": "Aço inox · 5 mm" },
+      { "capacity": "40 cm", "reference": "PLF006", "detail": "Aço inox · 5 mm" },
+      { "capacity": "45 cm", "reference": "PLF007", "detail": "Aço inox · 6 mm" },
+      { "capacity": "50 cm", "reference": "PLF008", "detail": "Aço inox · 6 mm" }
+    ],
+    "range": "15 cm a 50 cm",
+    "optionCount": "8 opções",
+    "availabilityLabel": "Comprimentos e medidas",
+    "availabilitySummary": "15 cm a 50 cm",
+    "image": "assets/ferragens/pinca-para-cadinho-ponta-curva.webp",
+    "imageAlt": "Pinça para cadinho com ponta curva",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-cadinho-com-ponta-curva-tenaz",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-cadinho-com-ponta-curva-tenaz"
+  },
+  {
+    "id": "ferragens-pinca-de-mohr-em-aco-inox",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça de Mohr em aço inox",
+    "subtitle": "Ferragens",
+    "description": "Pinça de Mohr em aço inox para apertar tubos flexíveis na bancada. Há opções de 60 e 70 mm.",
+    "sourceName": "PINÇA DE MOHR P/ TUBOS , EM AÇO INOX",
+    "aliases": [
+      "PLF0053"
+    ],
+    "features": [
+      [
+        "Aplicação",
+        "Tubos flexíveis"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0053"
+      ]
+    ],
+    "variants": [
+      { "capacity": "60 mm", "reference": "PLF001" },
+      { "capacity": "70 mm", "reference": "PLF002" }
+    ],
+    "range": "60 mm a 70 mm",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "60 mm a 70 mm",
+    "image": "assets/ferragens/pinca-de-mohr-em-aco-inox.webp",
+    "imageAlt": "Pinça de Mohr em aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-de-mohr-para-tubos-em-aco-inox",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-de-mohr-para-tubos-em-aco-inox"
+  },
+  {
+    "id": "ferragens-pinca-de-hoffmann-tipo-aberta",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça de Hoffmann aberta",
+    "subtitle": "Ferragens",
+    "description": "Pinça de Hoffmann em formato aberto para regulagem em tubos flexíveis. A lista indica três medidas.",
+    "sourceName": "PINÇA DE HOFFMANN TIPO ABERTA",
+    "aliases": [
+      "PLF0054"
+    ],
+    "features": [
+      [
+        "Formato",
+        "Tipo aberto"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0054"
+      ]
+    ],
+    "variants": [
+      { "capacity": "15 mm", "reference": "PLF001" },
+      { "capacity": "25 mm", "reference": "PLF002" },
+      { "capacity": "35 mm", "reference": "PLF003" }
+    ],
+    "range": "15 mm a 35 mm",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Medidas",
+    "availabilitySummary": "15 mm a 35 mm",
+    "image": "assets/ferragens/pinca-de-hoffmann-tipo-aberta.webp",
+    "imageAlt": "Pinça de Hoffmann aberta",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-de-hoffmann-tipo-aberta",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-de-hoffmann-tipo-aberta"
+  },
+  {
+    "id": "ferragens-pinca-tipo-relojoeiro-em-aco-inox",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça tipo relojoeiro em aço inox",
+    "subtitle": "Ferragens",
+    "description": "Pinça tipo relojoeiro em aço inox para pegar e posicionar peças pequenas. Disponível em dois comprimentos na lista.",
+    "sourceName": "PINÇA TIPO RELOJOEIRO EM AÇO INOX",
+    "aliases": [
+      "PLF0055"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0055"
+      ]
+    ],
+    "variants": [
+      { "capacity": "12 cm", "reference": "PLF001" },
+      { "capacity": "14 cm", "reference": "PLF002" }
+    ],
+    "range": "12 cm a 14 cm",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "12 cm a 14 cm",
+    "image": "assets/ferragens/pinca-tipo-relojoeiro-em-aco-inox.webp",
+    "imageAlt": "Pinça tipo relojoeiro em aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-tipo-relojoeiro-em-aco-inox",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-tipo-relojoeiro-em-aco-inox"
+  },
+  {
+    "id": "ferragens-pinca-de-madeira-para-tubos-de-ensaio",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça de madeira para tubos de ensaio",
+    "subtitle": "Ferragens",
+    "description": "Pinça de madeira de 18 cm para segurar tubos de ensaio durante o manuseio.",
+    "sourceName": "PINÇA DE MADEIRA P/ TUBOS DE ENSAIO",
+    "aliases": [
+      "PLF0056"
+    ],
+    "features": [
+      [
+        "Material",
+        "Madeira"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0056"
+      ]
+    ],
+    "variants": [
+      { "capacity": "18 cm", "reference": "PLF001" }
+    ],
+    "range": "18 cm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "18 cm",
+    "image": "assets/ferragens/pinca-de-madeira-para-tubos-de-ensaio.webp",
+    "imageAlt": "Pinça de madeira para tubos de ensaio",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-de-madeira-para-tubos-de-ensaio",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-de-madeira-para-tubos-de-ensaio"
+  },
+  {
+    "id": "ferragens-pinca-metalica-para-tubos-de-ensaio",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça metálica para tubos de ensaio",
+    "subtitle": "Ferragens",
+    "description": "Pinça metálica de aço inox para segurar tubos de ensaio. A ficha apresenta o comprimento e a medida indicada na lista.",
+    "sourceName": "PINÇA METÁLICA P/ TUBOS DE ENSAIO",
+    "aliases": [
+      "PLF0057"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0057"
+      ]
+    ],
+    "variants": [
+      { "capacity": "18 cm", "reference": "PLF001", "detail": "Aço inox · 3 mm" }
+    ],
+    "range": "18 cm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Comprimentos e medidas",
+    "availabilitySummary": "18 cm",
+    "image": "assets/ferragens/pinca-metalica-para-tubos-de-ensaio.webp",
+    "imageAlt": "Pinça metálica para tubos de ensaio",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-metalica-para-tubos-de-ensaio",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-metalica-para-tubos-de-ensaio"
+  },
+  {
+    "id": "ferragens-pinca-tipo-mojonnier",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça tipo Mojonnier",
+    "subtitle": "Ferragens",
+    "description": "Pinça para manuseio de frascos do tipo Mojonnier. A referência da lista tem 22 cm.",
+    "sourceName": "PINÇA TIPO MOJONNIER",
+    "aliases": [
+      "PLF0058"
+    ],
+    "features": [
+      [
+        "Formato",
+        "Tipo Mojonnier"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0058"
+      ]
+    ],
+    "variants": [
+      { "capacity": "22 cm", "reference": "PLF001" }
+    ],
+    "range": "22 cm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "22 cm",
+    "image": "assets/ferragens/pinca-tipo-mojonnier.webp",
+    "imageAlt": "Pinça tipo Mojonnier",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-tipo-mojonnier",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-tipo-mojonnier"
+  },
+  {
+    "id": "ferragens-pinca-utility-para-copos-baloes-e-tubos",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça Utility para copos, balões e tubos",
+    "subtitle": "Ferragens",
+    "description": "Pinça Utility de aço inox para manusear copos, balões e tubos de laboratório. A linha reúne três comprimentos.",
+    "sourceName": "PINÇA UTILITI P/ COPOS, BALÕES, TUBOS, ETC",
+    "aliases": [
+      "PLF0059",
+      "utiliti"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0059"
+      ]
+    ],
+    "variants": [
+      { "capacity": "18 cm", "reference": "PLF001" },
+      { "capacity": "22 cm", "reference": "PLF002" },
+      { "capacity": "27 cm", "reference": "PLF003" }
+    ],
+    "range": "18 cm a 27 cm",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Comprimentos",
+    "availabilitySummary": "18 cm a 27 cm",
+    "image": "assets/ferragens/pinca-utility-para-copos-baloes-e-tubos.webp",
+    "imageAlt": "Pinça Utility para copos, balões e tubos",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-utility-para-copos-baloes-e-tubos",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-utility-para-copos-baloes-e-tubos"
+  },
+  {
+    "id": "ferragens-pincas-para-buretas-em-aluminio",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinças de alumínio para buretas",
+    "subtitle": "Ferragens",
+    "description": "Pinça de alumínio para fixar buretas em suportes. As versões oferecem cabo, mufa ou mufa giratória.",
+    "sourceName": "PINÇAS P/ BURETAS EM ALUMÍNIO",
+    "aliases": [
+      "PLF0062"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0062"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Com cabo", "reference": "PLF001" },
+      { "capacity": "Com mufa", "reference": "PLF002" },
+      { "capacity": "Com mufa giratória", "reference": "PLF003" }
+    ],
+    "range": "Com cabo, mufa ou mufa giratória",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Configurações",
+    "availabilitySummary": "Com cabo, mufa ou mufa giratória",
+    "image": "assets/ferragens/pincas-para-buretas-em-aluminio.webp",
+    "imageAlt": "Pinças de alumínio para buretas",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pincas-para-buretas-em-aluminio",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pincas-para-buretas-em-aluminio"
+  },
+  {
+    "id": "ferragens-pincas-para-condensadores",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinças para condensadores",
+    "subtitle": "Ferragens",
+    "description": "Pinça para apoiar o condensador na montagem de bancada. Compare as opções de cabo e de mufa.",
+    "sourceName": "PINÇAS P/ CONDENSADORES",
+    "aliases": [
+      "PLF0063"
+    ],
+    "features": [
+      [
+        "Uso",
+        "Montagem com condensador"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0063"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Com cabo", "reference": "PLF001" },
+      { "capacity": "Com mufa", "reference": "PLF002" },
+      { "capacity": "Com mufa giratória", "reference": "PLF003" }
+    ],
+    "range": "Com cabo, mufa ou mufa giratória",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Configurações",
+    "availabilitySummary": "Com cabo, mufa ou mufa giratória",
+    "image": "assets/ferragens/pincas-para-condensadores.webp",
+    "imageAlt": "Pinças para condensadores",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pincas-para-condensadores",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pincas-para-condensadores"
+  },
+  {
+    "id": "ferragens-pinca-de-tres-dedos-para-condensador",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça de três dedos para condensador",
+    "subtitle": "Ferragens",
+    "description": "Pinça de alumínio com três dedos para fixar condensadores. Pode ser configurada com cabo, mufa ou mufa giratória.",
+    "sourceName": "PINÇA PARA CONDENSADOR 3 DEDOS EM ALUMÍNIO",
+    "aliases": [
+      "PLF0064"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0064"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Com cabo", "reference": "PLF001" },
+      { "capacity": "Com mufa", "reference": "PLF002" },
+      { "capacity": "Com mufa giratória", "reference": "PLF003" }
+    ],
+    "range": "Com cabo, mufa ou mufa giratória",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Configurações",
+    "availabilitySummary": "Com cabo, mufa ou mufa giratória",
+    "image": "assets/ferragens/pinca-de-tres-dedos-para-condensador.webp",
+    "imageAlt": "Pinça de três dedos para condensador",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-condensador-3-dedos-em-aluminio",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-condensador-3-dedos-em-aluminio"
+  },
+  {
+    "id": "ferragens-pinca-dupla-para-bureta-em-aluminio",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça dupla de alumínio para bureta",
+    "subtitle": "Ferragens",
+    "description": "Pinça dupla com mufa para prender buretas ao suporte. A segunda opção da lista tem garra giratória.",
+    "sourceName": "PINÇA DUPLA P/ BURETA EM ALUMINIO",
+    "aliases": [
+      "PLF0065"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0065"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Com mufa", "reference": "PLF001" },
+      { "capacity": "Com mufa e garra giratória", "reference": "PLF002" }
+    ],
+    "range": "Com mufa ou garra giratória",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Configurações",
+    "availabilitySummary": "Com mufa ou garra giratória",
+    "image": "assets/ferragens/pinca-dupla-para-bureta-em-aluminio.webp",
+    "imageAlt": "Pinça dupla de alumínio para bureta",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-dupla-para-bureta-em-aluminio",
+    "imageCaption": "Foto de referência de uma pinça dupla.",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-dupla-para-bureta-em-aluminio"
+  },
+  {
+    "id": "ferragens-pinca-dupla-para-condensador-em-aluminio",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça dupla de alumínio para condensador",
+    "subtitle": "Ferragens",
+    "description": "Pinça dupla de alumínio com mufa para sustentar condensadores. A ficha reúne a versão com mufa e a versão com garra giratória.",
+    "sourceName": "PINÇA DUPLA P/ CONDENSADOR EM ALUMINIO",
+    "aliases": [
+      "PLF0066"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0066"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Com mufa", "reference": "PLF001" },
+      { "capacity": "Com mufa e garra giratória", "reference": "PLF002" }
+    ],
+    "range": "Com mufa ou garra giratória",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Configurações",
+    "availabilitySummary": "Com mufa ou garra giratória",
+    "image": "assets/ferragens/pinca-dupla-para-condensador-em-aluminio.webp",
+    "imageAlt": "Pinça dupla de alumínio para condensador",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-dupla-para-condensador-em-aluminio",
+    "imageCaption": "Foto de referência de uma pinça dupla.",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-dupla-para-condensador-em-aluminio"
+  },
+  {
+    "id": "ferragens-pinca-dupla-para-bureta-tipo-castaloy",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça dupla tipo Castaloy para bureta",
+    "subtitle": "Ferragens",
+    "description": "Pinça dupla tipo Castaloy para fixar buretas em uma montagem de laboratório.",
+    "sourceName": "PINÇA DUPLA P/ BURETA TIPO CASTALOY",
+    "aliases": [
+      "PLF0067"
+    ],
+    "features": [
+      [
+        "Formato",
+        "Pinça dupla"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0067"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Dupla tipo Castaloy", "reference": "PLF001" }
+    ],
+    "range": "Dupla tipo Castaloy",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Referência",
+    "availabilitySummary": "Dupla tipo Castaloy",
+    "image": "assets/ferragens/pinca-dupla-para-bureta-tipo-castaloy.webp",
+    "imageAlt": "Pinça dupla tipo Castaloy para bureta",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-dupla-para-bureta-tipo-castaloy",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-dupla-para-bureta-tipo-castaloy"
+  },
+  {
+    "id": "ferragens-pinca-para-termometro",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Pinça para termômetro",
+    "subtitle": "Ferragens",
+    "description": "Pinça para manter o termômetro na posição durante a medição. A lista inclui versões com cabo, mufa fixa e mufa giratória.",
+    "sourceName": "PINÇA P/ TERMÔMETRO COM MUFA",
+    "aliases": [
+      "PLF0068"
+    ],
+    "features": [
+      [
+        "Uso",
+        "Fixação de termômetros"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0068"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Com cabo", "reference": "PLF001" },
+      { "capacity": "Com mufa fixa", "reference": "PLF002" },
+      { "capacity": "Com mufa giratória", "reference": "PLF003" }
+    ],
+    "range": "Cabo, mufa fixa ou giratória",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Configurações",
+    "availabilitySummary": "Cabo, mufa fixa ou giratória",
+    "image": "assets/ferragens/pinca-para-termometro.webp",
+    "imageAlt": "Pinça para termômetro",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-termometro-com-mufa-655",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-termometro-com-mufa-655"
+  },
+  {
+    "id": "ferragens-placa-de-petri-em-aluminio-com-tampa",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Placa de Petri de alumínio com tampa",
+    "subtitle": "Ferragens",
+    "description": "Placa circular de alumínio com tampa para acomodar amostras. As opções têm 20 mm de altura e variam pelo diâmetro.",
+    "sourceName": "PLACA DE PETRI EM ALUMÍNIO COM TAMPA",
+    "aliases": [
+      "PLF0070"
+    ],
+    "features": [
+      [
+        "Formato",
+        "Com tampa"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0070"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Ø 60 mm", "reference": "PLF001", "detail": "Altura 20 mm" },
+      { "capacity": "Ø 80 mm", "reference": "PLF002", "detail": "Altura 20 mm" },
+      { "capacity": "Ø 100 mm", "reference": "PLF003", "detail": "Altura 20 mm" },
+      { "capacity": "Ø 120 mm", "reference": "PLF004", "detail": "Altura 20 mm" }
+    ],
+    "range": "Ø 60 mm a Ø 120 mm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Diâmetros e alturas",
+    "availabilitySummary": "Ø 60 mm a Ø 120 mm",
+    "image": "assets/ferragens/placa-de-petri-em-aluminio-com-tampa.webp",
+    "imageAlt": "Placa de Petri de alumínio com tampa",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/placa-de-petri/placa-de-petri-em-aluminio-com-tampa",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/placa-de-petri/placa-de-petri-em-aluminio-com-tampa"
+  },
+  {
+    "id": "ferragens-secador-de-madeira-para-36-copos",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Secador de madeira para 36 copos",
+    "subtitle": "Ferragens",
+    "description": "Suporte de madeira envernizada para deixar até 36 copos secarem em posições separadas.",
+    "sourceName": "SECADOR DE MADEIRA ENVERNIZADA P/ 36 COPOS",
+    "aliases": [
+      "PLF0071"
+    ],
+    "features": [
+      [
+        "Material",
+        "Madeira envernizada"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0071"
+      ]
+    ],
+    "variants": [
+      { "capacity": "36 copos", "reference": "PLF001" }
+    ],
+    "range": "36 copos",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Quantidade",
+    "availabilitySummary": "36 copos",
+    "image": "assets/ferragens/secador-de-madeira-para-36-copos.webp",
+    "imageAlt": "Secador de madeira para 36 copos",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/secador-para-laboratorios/secador-de-madeira-envernizada-para-36-copos",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/secador-para-laboratorios/secador-de-madeira-envernizada-para-36-copos"
+  },
+  {
+    "id": "ferragens-secador-de-madeira-para-50-laminas",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Secador de madeira para 50 lâminas",
+    "subtitle": "Ferragens",
+    "description": "Suporte de madeira envernizada para organizar até 50 lâminas durante a secagem.",
+    "sourceName": "SECADOR DE MADEIRA ENVERNIZADA P/50 LÂMINAS",
+    "aliases": [
+      "PLF0072"
+    ],
+    "features": [
+      [
+        "Material",
+        "Madeira envernizada"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0072"
+      ]
+    ],
+    "variants": [
+      { "capacity": "50 lâminas", "reference": "PLF001" }
+    ],
+    "range": "50 lâminas",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Capacidade de lâminas",
+    "availabilitySummary": "50 lâminas",
+    "image": "assets/ferragens/secador-de-madeira-para-50-laminas.webp",
+    "imageAlt": "Secador de madeira para 50 lâminas",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/secador-para-laboratorios/secador-de-madeira-envernizada-para-50-laminas",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/secador-para-laboratorios/secador-de-madeira-envernizada-para-50-laminas"
+  },
+  {
+    "id": "ferragens-suporte-universal-completo",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Suporte universal completo",
+    "subtitle": "Ferragens",
+    "description": "Conjunto para montar uma estação de laboratório com haste, base, anéis, pinças, bico de Bunsen e mufas.",
+    "sourceName": "SUPORTE UNIVERSAL COMPLETO",
+    "aliases": [
+      "PLF0079",
+      "kit suporte universal"
+    ],
+    "features": [
+      [
+        "Configuração",
+        "Conjunto com acessórios"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0079"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Haste de 75 cm", "reference": "PLF001", "detail": "Base, anéis de 5, 7 e 10 cm, pinça tridente com cabo, pinça para condensador com cabo, duas pinças para bureta (com mufa e com cabo), bico de Bunsen e três mufas duplas." }
+    ],
+    "range": "Haste de 75 cm",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Composição do conjunto",
+    "availabilitySummary": "Haste de 75 cm",
+    "image": "assets/ferragens/suporte-universal-completo.webp",
+    "imageAlt": "Suporte universal completo",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/suporte-universal-completo",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/suporte-universal-completo"
+  },
+  {
+    "id": "ferragens-suporte-universal-com-haste-de-aluminio",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Suporte universal com haste de alumínio",
+    "subtitle": "Ferragens",
+    "description": "Suporte universal com base de ferro e haste de alumínio para montagem de acessórios. A lista oferece três alturas de haste.",
+    "sourceName": "SUPORTE UNIVERSAL ( BASE DE FERRO COM HASTE DE ALUMINIO )",
+    "aliases": [
+      "PLF0080"
+    ],
+    "features": [
+      [
+        "Base",
+        "Ferro"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0080"
+      ]
+    ],
+    "variants": [
+      { "capacity": "45 cm", "reference": "PLF001" },
+      { "capacity": "75 cm", "reference": "PLF002" },
+      { "capacity": "100 cm", "reference": "PLF003" }
+    ],
+    "range": "45 cm a 100 cm",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Alturas de haste",
+    "availabilitySummary": "45 cm a 100 cm",
+    "image": "assets/ferragens/suporte-universal-com-haste-de-aluminio.webp",
+    "imageAlt": "Suporte universal com haste de alumínio",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/suporte-universal-base-de-ferro-com-haste-de-aluminio",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/suporte-universal-base-de-ferro-com-haste-de-aluminio"
+  },
+  {
+    "id": "ferragens-suporte-universal-com-haste-de-aco-inox",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Suporte universal com haste de aço inox",
+    "subtitle": "Ferragens",
+    "description": "Suporte universal com base de ferro e haste de aço inox. Escolha a altura de acordo com a montagem de bancada.",
+    "sourceName": "SUPORTE UNIVERSAL ( BASE DE FERRO COM HASTE EM AÇO INOX )",
+    "aliases": [
+      "PLF0081"
+    ],
+    "features": [
+      [
+        "Base",
+        "Ferro"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0081"
+      ]
+    ],
+    "variants": [
+      { "capacity": "45 cm", "reference": "PLF001" },
+      { "capacity": "75 cm", "reference": "PLF002" },
+      { "capacity": "100 cm", "reference": "PLF003" }
+    ],
+    "range": "45 cm a 100 cm",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Alturas de haste",
+    "availabilitySummary": "45 cm a 100 cm",
+    "image": "assets/ferragens/suporte-universal-com-haste-de-aco-inox.webp",
+    "imageAlt": "Suporte universal com haste de aço inox",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/suporte-universal-base-de-ferro-com-haste-em-aco-inox",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/suporte-universal-base-de-ferro-com-haste-em-aco-inox"
+  },
+  {
+    "id": "ferragens-suporte-giratorio-para-pipetas",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Suporte giratório para pipetas",
+    "subtitle": "Ferragens",
+    "description": "Suporte giratório de alumínio para organizar 56 pipetas e facilitar o acesso a cada posição.",
+    "sourceName": "SUPORTE EM ALUMÍNIO P/ PIPETAS, GIRATÓRIO",
+    "aliases": [
+      "PLF0082"
+    ],
+    "features": [
+      [
+        "Material",
+        "Alumínio"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0082"
+      ]
+    ],
+    "variants": [
+      { "capacity": "56 pipetas", "reference": "PLF001" }
+    ],
+    "range": "56 pipetas",
+    "optionCount": "1 opção",
+    "availabilityLabel": "Capacidade de pipetas",
+    "availabilitySummary": "56 pipetas",
+    "image": "assets/ferragens/suporte-giratorio-para-pipetas.webp",
+    "imageAlt": "Suporte giratório para pipetas",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/suporte-em-aluminio-para-pipetas-giratorio",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/suporte-em-aluminio-para-pipetas-giratorio"
+  },
+  {
+    "id": "ferragens-suporte-horizontal-para-pipetas",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Suporte horizontal para pipetas",
+    "subtitle": "Ferragens",
+    "description": "Suporte de aço inox para acomodar pipetas na horizontal. A lista reúne as versões para 6 e 12 pipetas.",
+    "sourceName": "SUPORTE P/ PIPETAS HORIZONTAL",
+    "aliases": [
+      "PLF0083"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0083"
+      ]
+    ],
+    "variants": [
+      { "capacity": "6 pipetas", "reference": "PLF001" },
+      { "capacity": "12 pipetas", "reference": "PLF002" }
+    ],
+    "range": "6 a 12 pipetas",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Capacidade de pipetas",
+    "availabilitySummary": "6 a 12 pipetas",
+    "image": "assets/ferragens/suporte-horizontal-para-pipetas.webp",
+    "imageAlt": "Suporte horizontal para pipetas",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/suporte-para-pipetas-horizontal",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/suporte-para-pipetas-horizontal"
+  },
+  {
+    "id": "ferragens-tampa-de-aco-inox-para-tubos-de-ensaio",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Tampa de aço inox para tubos de ensaio",
+    "subtitle": "Ferragens",
+    "description": "Tampa de aço inox para tubos de ensaio. Compare o diâmetro interno da tampa com o diâmetro externo do seu tubo.",
+    "sourceName": "TAMPA PARA TUBO DE ENSAIO EM AÇO INOX",
+    "aliases": [
+      "PLF0084"
+    ],
+    "features": [
+      [
+        "Material",
+        "Aço inox"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0084"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Tampa Ø 15 mm", "reference": "PLF001", "detail": "Para tubo Ø 12 a 13 mm" },
+      { "capacity": "Tampa Ø 18 mm", "reference": "PLF002", "detail": "Para tubo Ø 15 a 16 mm" },
+      { "capacity": "Tampa Ø 20 mm", "reference": "PLF003", "detail": "Para tubo Ø 18 mm" },
+      { "capacity": "Tampa Ø 23 mm", "reference": "PLF004", "detail": "Para tubo Ø 20 a 22 mm" },
+      { "capacity": "Tampa Ø 27 mm", "reference": "PLF005", "detail": "Para tubo Ø 25 mm" },
+      { "capacity": "Tampa Ø 38 mm", "reference": "PLF006", "detail": "Para tubo Ø 35 mm" },
+      { "capacity": "Tampa Ø 40 mm", "reference": "PLF007", "detail": "Para tubo Ø 38 mm" },
+      { "capacity": "Tampa Ø 42 mm", "reference": "PLF008", "detail": "Para tubo Ø 40 mm" }
+    ],
+    "range": "Ø interno de 15 a 42 mm",
+    "optionCount": "8 opções",
+    "availabilityLabel": "Diâmetros da tampa e do tubo",
+    "availabilitySummary": "Ø interno de 15 a 42 mm",
+    "variantNote": "O painel indica o diâmetro interno da tampa e o diâmetro externo do tubo.",
+    "image": "assets/ferragens/tampa-de-aco-inox-para-tubos-de-ensaio.webp",
+    "imageAlt": "Tampa de aço inox para tubos de ensaio",
+    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/tacho-de-aco-inox/tacho-de-aco-inox-para-tubo-de-ensaio",
+    "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/tacho-de-aco-inox/tacho-de-aco-inox-para-tubo-de-ensaio"
+  },
+  {
+    "id": "ferragens-tela-de-arame-com-disco-refratario",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Tela de arame com disco refratário",
+    "subtitle": "Ferragens",
+    "description": "Tela de arame com disco refratário central para apoiar recipientes e distribuir o calor na montagem de aquecimento.",
+    "sourceName": "TELAS DE ARAME C/ DISCO REFRATÁRIO NO CENTRO",
+    "aliases": [
+      "PLF0085",
+      "tela refratária"
+    ],
+    "features": [
+      [
+        "Centro",
+        "Disco refratário"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0085"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 × 10", "reference": "PLF001" },
+      { "capacity": "12 × 12", "reference": "PLF002" },
+      { "capacity": "14 × 14", "reference": "PLF003" },
+      { "capacity": "16 × 16", "reference": "PLF004" },
+      { "capacity": "18 × 18", "reference": "PLF005" },
+      { "capacity": "20 × 20", "reference": "PLF006" },
+      { "capacity": "22 × 22", "reference": "PLF007" },
+      { "capacity": "24 × 24", "reference": "PLF008" },
+      { "capacity": "26 × 26", "reference": "PLF009" },
+      { "capacity": "28 × 28", "reference": "PLF010" },
+      { "capacity": "30 × 30", "reference": "PLF011" },
+      { "capacity": "40 × 40", "reference": "PLF012" }
+    ],
+    "range": "10 × 10 a 40 × 40",
+    "optionCount": "12 opções",
+    "availabilityLabel": "Tamanhos",
+    "availabilitySummary": "10 × 10 a 40 × 40",
+    "variantNote": "Consulte a equipe para confirmar a unidade dos tamanhos.",
+    "image": "assets/ferragens/tela-de-arame-com-disco-refratario.webp",
+    "imageAlt": "Tela de arame com disco refratário",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/telas-de-arame-com-disco-refratario-no-centro",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/suporte-para-laboratorios/telas-de-arame-com-disco-refratario-no-centro"
+  },
+  {
+    "id": "ferragens-triangulo-de-arame-com-porcelana",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Triângulo de arame com tubo de porcelana",
+    "subtitle": "Ferragens",
+    "description": "Triângulo de arame com tubos de porcelana para apoiar cadinhos em montagens de aquecimento. A medida indicada corresponde ao lado.",
+    "sourceName": "TRIÂNGULO DE ARAME COM TUBO DE PORCELANA",
+    "aliases": [
+      "PLF0086"
+    ],
+    "features": [
+      [
+        "Apoios",
+        "Tubos de porcelana"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0086"
+      ]
+    ],
+    "variants": [
+      { "capacity": "3 cm", "reference": "PLF001" },
+      { "capacity": "4 cm", "reference": "PLF002" },
+      { "capacity": "5 cm", "reference": "PLF003" },
+      { "capacity": "6 cm", "reference": "PLF004" },
+      { "capacity": "7 cm", "reference": "PLF005" },
+      { "capacity": "8 cm", "reference": "PLF006" },
+      { "capacity": "9 cm", "reference": "PLF007" },
+      { "capacity": "10 cm", "reference": "PLF008" },
+      { "capacity": "11 cm", "reference": "PLF009" },
+      { "capacity": "12 cm", "reference": "PLF010" },
+      { "capacity": "13 cm", "reference": "PLF011" },
+      { "capacity": "14 cm", "reference": "PLF012" }
+    ],
+    "range": "3 cm a 14 cm",
+    "optionCount": "12 opções",
+    "availabilityLabel": "Medidas dos lados",
+    "availabilitySummary": "3 cm a 14 cm",
+    "image": "assets/ferragens/triangulo-de-arame-com-porcelana.webp",
+    "imageAlt": "Triângulo de arame com tubo de porcelana",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/triangulo-de-arame/triangulo-de-arame-com-tubo-de-porcelana",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/triangulo-de-arame/triangulo-de-arame-com-tubo-de-porcelana"
+  },
+  {
+    "id": "ferragens-triangulo-de-niquel-cromo-com-porcelana",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Triângulo de níquel-cromo com porcelana",
+    "subtitle": "Ferragens",
+    "description": "Triângulo de níquel-cromo com elementos de porcelana para apoiar cadinhos. A linha está organizada pela medida do lado.",
+    "sourceName": "TRIÂNGULOS DE NÍQUEL CROMO C/ PORCELANA",
+    "aliases": [
+      "PLF0087"
+    ],
+    "features": [
+      [
+        "Estrutura",
+        "Níquel-cromo"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0087"
+      ]
+    ],
+    "variants": [
+      { "capacity": "4 cm", "reference": "PLF001" },
+      { "capacity": "5 cm", "reference": "PLF002" },
+      { "capacity": "6 cm", "reference": "PLF003" },
+      { "capacity": "7 cm", "reference": "PLF004" }
+    ],
+    "range": "4 cm a 7 cm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Medidas dos lados",
+    "availabilitySummary": "4 cm a 7 cm",
+    "image": "assets/ferragens/triangulo-de-niquel-cromo-com-porcelana.webp",
+    "imageAlt": "Triângulo de níquel-cromo com porcelana",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/triangulos-para-laboratorios/triangulos-de-niquel-cromo-com-porcelana",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/triangulos-para-laboratorios/triangulos-de-niquel-cromo-com-porcelana"
+  },
+  {
+    "id": "ferragens-tripe-de-arame-galvanizado",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Tripé de arame galvanizado",
+    "subtitle": "Ferragens",
+    "description": "Tripé de arame galvanizado para apoiar telas e recipientes em uma montagem de bancada. A lista apresenta quatro tamanhos.",
+    "sourceName": "TRIPÉ EM ARAME GALVANIZADO",
+    "aliases": [
+      "PLF0088"
+    ],
+    "features": [
+      [
+        "Material",
+        "Arame galvanizado"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0088"
+      ]
+    ],
+    "variants": [
+      { "capacity": "10 × 13 cm", "reference": "PLF001" },
+      { "capacity": "10 × 18 cm", "reference": "PLF002" },
+      { "capacity": "12 × 20 cm", "reference": "PLF003" },
+      { "capacity": "15 × 26 cm", "reference": "PLF004" }
+    ],
+    "range": "10 × 13 cm a 15 × 26 cm",
+    "optionCount": "4 opções",
+    "availabilityLabel": "Dimensões",
+    "availabilitySummary": "10 × 13 cm a 15 × 26 cm",
+    "image": "assets/ferragens/tripe-de-arame-galvanizado.webp",
+    "imageAlt": "Tripé de arame galvanizado",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/tripes-para-laboratorios/tripe-em-arame-galvanizado",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/tripes-para-laboratorios/tripe-em-arame-galvanizado"
+  },
+  {
+    "id": "ferragens-tripe-de-ferro-com-aro-fundido",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Tripé de ferro com aro fundido",
+    "subtitle": "Ferragens",
+    "description": "Tripé de ferro com aro fundido para apoio em bancada. Cada referência combina um diâmetro de aro e uma altura.",
+    "sourceName": "TRIPÉS DE FERRO C/ARO FUNDIDO E FERRO TREFILADO",
+    "aliases": [
+      "PLF0089"
+    ],
+    "features": [
+      [
+        "Estrutura",
+        "Aro fundido e ferro trefilado"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0089"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Ø 6 cm", "reference": "PLF001", "detail": "Altura 14 cm" },
+      { "capacity": "Ø 12 cm", "reference": "PLF002", "detail": "Altura 22 cm" },
+      { "capacity": "Ø 18 cm", "reference": "PLF003", "detail": "Altura 26 cm" }
+    ],
+    "range": "Ø 6 cm a Ø 18 cm",
+    "optionCount": "3 opções",
+    "availabilityLabel": "Diâmetros e alturas",
+    "availabilitySummary": "Ø 6 cm a Ø 18 cm",
+    "image": "assets/ferragens/tripe-de-ferro-com-aro-fundido.webp",
+    "imageAlt": "Tripé de ferro com aro fundido",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/tripes-para-laboratorios/tripes-de-ferro-com-aro-fundido-e-ferro-trefilado",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/tripes-para-laboratorios/tripes-de-ferro-com-aro-fundido-e-ferro-trefilado"
+  },
+  {
+    "id": "ferragens-trompa-de-vacuo",
+    "type": "ferragens",
+    "category": "FERRAGENS",
+    "name": "Trompa de vácuo",
+    "subtitle": "Ferragens",
+    "description": "Trompa para gerar vácuo em montagens de laboratório. A lista inclui modelos com e sem registro.",
+    "sourceName": "TROMPA DE VÁCUO",
+    "aliases": [
+      "PLF0090"
+    ],
+    "features": [
+      [
+        "Uso",
+        "Geração de vácuo"
+      ],
+      [
+        "Modelo na lista",
+        "PLF0090"
+      ]
+    ],
+    "variants": [
+      { "capacity": "Sem registro", "reference": "PLF001" },
+      { "capacity": "Com registro", "reference": "PLF002" }
+    ],
+    "range": "Com ou sem registro",
+    "optionCount": "2 opções",
+    "availabilityLabel": "Configurações",
+    "availabilitySummary": "Com ou sem registro",
+    "image": "assets/ferragens/trompa-de-vacuo.webp",
+    "imageAlt": "Trompa de vácuo",
+    "imageSource": "https://www.lojaplenalab.com.br/ferragens/trompa-de-vacuo/trompa-de-vacuo",
+    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/trompa-de-vacuo/trompa-de-vacuo"
+  }
+]
