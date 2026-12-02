@@ -8,14 +8,19 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-plena-lab.png?v=3"><script src="/favicon.js" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261201-mascote-site"><link rel="stylesheet" href="produtos.css?v=20261130-desempenho">
-  <link rel="stylesheet" href="produto-detalhe.css?v=20261125-ferragens">
+  <link rel="stylesheet" href="styles.css?v=20261201-mascote-site"><link rel="stylesheet" href="produtos.css?v=20261202-banner">
+  <link rel="stylesheet" href="produto-detalhe.css?v=20261202-busca">
 </head>
 <body id="topo" class="products-page"><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-header" data-header><div class="container nav-shell"><a class="brand" href="index.html" aria-label="Plena-Lab — página inicial"><img src="assets/logo-plenalab-cabecalho.png" width="384" height="160" alt="Plena-Lab"></a><nav class="desktop-nav" aria-label="Navegação principal"><a href="sobre.html">A Plena-Lab</a><a href="produtos.html">Produtos</a><a href="catalogo.html">Catálogo</a><a href="revendedores.php">Revendedores</a><a href="contato.html">Contato</a></nav><div class="nav-actions"><a class="store-link" href="https://www.lojaplenalab.com.br/" target="_blank" rel="noopener">Acessar loja ↗</a><button class="menu-trigger" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button></div></div><div class="mobile-panel" id="mobile-menu" aria-hidden="true" inert><nav><a href="index.html">Início</a><a href="sobre.html">A Plena-Lab</a><a href="produtos.html">Produtos</a><a href="catalogo.html">Catálogo</a><a href="revendedores.php">Revendedores</a><a href="contato.html">Contato</a></nav><a class="button button-primary" href="https://www.lojaplenalab.com.br/" target="_blank" rel="noopener">Acessar loja virtual</a></div></header>
 <main id="conteudo">
   <section class="page-hero"><div class="container page-hero-grid"><div><p class="kicker">Produtos e categorias</p><h1 class="reveal">O ponto de partida para cada rotina.</h1></div><p class="lede">Conheça nossas linhas de produtos e encontre opções para a rotina do seu laboratório. Explore as categorias e consulte os detalhes de cada item.</p></div></section>
-<figure class="page-image container"><img src="assets/portfolio-produtos.webp" width="1480" height="740" decoding="async" alt="Seleção conceitual de vidrarias laboratoriais"><figcaption>Imagem conceitual do portfólio — consulte a linha oficial.</figcaption></figure>
+  <figure class="page-image container">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/portfolio-produtos-mobile.webp?v=20261202-espatula" width="960" height="640">
+      <img src="assets/portfolio-produtos.webp?v=20261202-espatula" width="1680" height="720" fetchpriority="high" decoding="async" alt="Bancada com vidrarias Plena-Lab, moinho de porcelana, espátula dupla de inox e outros materiais de laboratório.">
+    </picture>
+  </figure>
   <section class="catalog-section" aria-label="Consulta de produtos"><div class="container catalog-layout">
 
     <div class="catalog-content" id="resultados-produtos">
@@ -206,7 +211,14 @@
 <div class="catalog-items"></div>
 </section>
         </div>
-<div class="catalog-empty" data-catalog-empty hidden><h3>Nenhum produto encontrado.</h3><p>Confira a grafia ou tente outro nome, código ou medida.</p><button class="button button-primary" data-clear-filters type="button">Limpar busca</button></div>
+        <div class="catalog-empty" data-catalog-empty hidden>
+          <h3>Nenhum produto encontrado.</h3>
+          <p>Confira a grafia ou tente outro nome, código ou medida.</p>
+          <div class="catalog-empty-actions">
+            <button class="button button-primary" data-clear-filters type="button">Limpar busca</button>
+            <a class="button button-inverse" href="contato.html?assunto=produtos">Pedir ajuda com a busca</a>
+          </div>
+        </div>
       </div>
       <div class="catalog-empty catalog-load-state" data-catalog-load-state hidden>
         <p data-catalog-load-message role="status"></p>
@@ -306,7 +318,6 @@
       </section>
     </div>
   </div></section>
-  <section class="catalog-contact"><div class="container catalog-contact-inner"><div><h2>Não encontrou o que procura?</h2><p>Nossa equipe pode ajudar com a sua necessidade.</p></div><a class="button button-primary" href="contato.html">Falar com a equipe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></section>
 </main>
 <footer class="site-footer site-footer--mascot" id="rodape">
   <div class="container footer-mascot">

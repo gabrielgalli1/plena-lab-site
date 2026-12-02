@@ -1,7 +1,6 @@
 /* Acabamento dos detalhes. Mantém a identidade e a navegação do catálogo. */
 .viewing-product .page-hero,
-.viewing-product .page-image,
-.viewing-product .catalog-contact { display: none; }
+.viewing-product .page-image { display: none; }
 .products-page.viewing-product .catalog-section { padding: 132px 0 88px; }
 .catalog-detail-view { scroll-margin-top: 108px; }
 .catalog-back { margin: 0 0 32px; font-size: var(--type-small); font-weight: 500; }

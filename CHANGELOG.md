@@ -351,3 +351,22 @@
 - Prévia do mascote com as duas mãos apoiadas na borda do rodapé, centralizado acima do logo.
 - Aplicada a mesma pose aos rodapés de todas as páginas, com entrada suave ao aparecer na tela e versão estática para movimento reduzido.
 - Mascote com telefone na mão, apoiado na borda do cartão de atendimento na página de Contato.
+- Mascote com caderno de listas apoiado no canto superior esquerdo do quadro azul de Revendedores.
+
+## 02/12/2026 — Quem somos
+
+- Substituída a imagem ilustrativa pela foto da recepção da Plena-Lab e reduzida a altura da faixa de indicadores animados.
+- Missão e visão em um painel azul, com os seis valores e seus ícones organizados em uma grade responsiva.
+- Seção de qualidade com novos textos e uma imagem de inspeção da proveta Plena-Lab, otimizada para diferentes telas.
+- Retirado o bloco “Seja nosso parceiro” do fim da página institucional.
+
+## 02/12/2026 — Segmentos que atendemos
+
+- Renovadas as oito imagens das duas últimas fileiras, com ambientes e enquadramentos distintos para cada segmento.
+- Incluídos produtos do catálogo nas imagens de pesquisa, tratamento de água, agronegócio e hospitais e clínicas.
+- Retirada a legenda abaixo da grade de segmentos.
+
+## 02/12/2026 — Produtos
+
+- Novo banner com peças do catálogo e composições próprias para desktop e celular.
+- A ajuda com a busca aparece quando nenhum produto é encontrado. As fichas oferecem consulta sobre o item pelo WhatsApp.
