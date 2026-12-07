@@ -146,9 +146,9 @@
     "availabilityLabel": "Capacidades e dimensões",
     "availabilitySummary": "5.000 mL a 50.000 mL",
     "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/bandeja-de-aco-inox",
-    "image": "assets/inox-aluminio/bandeja-de-aco-inox.webp",
+    "image": "assets/inox-aluminio/bandeja-de-aco-inox.webp?v=20261203-bandeja-inox",
     "imageAlt": "Bandeja de aço inox",
-    "imageSource": "Aço Inox e Alumínio 2.0.pdf, p. 2",
+    "imageSource": "Foto fornecida pela Plena-Lab.",
     "storeLabel": "Ver bandejas na loja virtual"
   },
   {
@@ -180,9 +180,9 @@
     "availabilityLabel": "Dimensões do assento e altura",
     "availabilitySummary": "Assento Ø 30 cm",
     "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/banqueta-de-aco-inox",
-    "image": "assets/inox-aluminio/banqueta-de-aco-inox.webp",
+    "image": "assets/inox-aluminio/banqueta-de-aco-inox.webp?v=20261203-banqueta-inox",
     "imageAlt": "Banqueta de aço inox",
-    "imageSource": "Aço Inox e Alumínio 2.0.pdf, p. 2",
+    "imageSource": "Foto fornecida pela Plena-Lab.",
     "storeLabel": "Ver banquetas na loja virtual"
   },
   {
@@ -753,10 +753,10 @@
     "availabilityLabel": "Dimensões e referências",
     "availabilitySummary": "2 ou 3 prateleiras",
     "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/carrinho-de-aco-inox",
-    "image": "assets/inox-aluminio/carrinho-de-aco-inox-com-prateleiras.webp",
-    "imageAlt": "Carrinho de aço inox com prateleiras",
-    "imageSource": "Aço Inox e Alumínio 2.0.pdf, p. 5",
-    "imageCaption": "Foto de referência da prateleira na lista.",
+    "image": "assets/inox-aluminio/carrinho-de-aco-inox-com-prateleiras.webp?v=20261203-carrinho-prateleiras",
+    "imageAlt": "Carrinho de aço inox com duas prateleiras e rodízios",
+    "imageSource": "Foto fornecida pela Plena-Lab.",
+    "imageCaption": "Versão com duas prateleiras.",
     "storeLabel": "Ver carrinhos na loja virtual"
   },
   {
@@ -789,16 +789,17 @@
     "availabilityLabel": "Dimensões e referências",
     "availabilitySummary": "2 plataformas",
     "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/carrinho-de-aco-inox",
-    "image": "assets/inox-aluminio/carrinho-de-aco-inox-com-plataformas.webp",
-    "imageAlt": "Carrinho de aço inox com plataformas",
-    "imageSource": "Aço Inox e Alumínio 2.0.pdf, p. 6",
+    "image": "assets/inox-aluminio/carrinho-de-aco-inox-com-plataformas.webp?v=20261203-carrinho-inox",
+    "imageAlt": "Carrinho de aço inox com uma plataforma, alça e rodízios",
+    "imageSource": "Foto fornecida pela Plena-Lab.",
+    "imageCaption": "Foto de referência com uma plataforma. As opções desta ficha têm duas plataformas.",
     "storeLabel": "Ver carrinhos na loja virtual"
   },
   {
     "id": "material-em-aco-inox-cesto-redondo-de-aco-inox",
     "type": "material-em-aco-inox",
     "category": "Materiais em inox e alumínio",
-    "name": "Cesto redondo de aço inox",
+    "name": "Cesto redondo",
     "subtitle": "Materiais em inox e alumínio",
     "description": "Cesto redondo para acomodar e movimentar materiais. A lista apresenta as dimensões de cada referência.",
     "sourceName": "CESTO REDONDO",
@@ -806,10 +807,6 @@
       "PLF0023"
     ],
     "features": [
-      [
-        "Material",
-        "Aço inox"
-      ],
       [
         "Modelo na lista",
         "PLF0023"
@@ -832,25 +829,21 @@
     "availabilitySummary": "120 × 120 mm a 300 × 300 mm",
     "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/cesto-em-aco-inox/cesto-redondo-em-aco-inox",
     "image": "assets/inox-aluminio/cesto-redondo-de-aco-inox.webp",
-    "imageAlt": "Cesto redondo de aço inox",
+    "imageAlt": "Cesto redondo",
     "imageSource": "https://www.lojaplenalab.com.br/aco-inox/cesto-em-aco-inox/cesto-redondo-em-aco-inox"
   },
   {
     "id": "material-em-aco-inox-cesto-quadrado-ou-retangular",
     "type": "material-em-aco-inox",
     "category": "Materiais em inox e alumínio",
-    "name": "Cesto quadrado ou retangular de aço inox",
+    "name": "Cesto quadrado ou retangular",
     "subtitle": "Materiais em inox e alumínio",
-    "description": "Cesto de aço inox em formato quadrado ou retangular, disponível em diferentes dimensões.",
+    "description": "Cesto em formato quadrado ou retangular, disponível em diferentes dimensões.",
     "sourceName": "CESTO QUADRADO / RETANGULAR",
     "aliases": [
       "PLF0024"
     ],
     "features": [
-      [
-        "Material",
-        "Aço inox"
-      ],
       [
         "Modelo na lista",
         "PLF0024"
@@ -871,7 +864,7 @@
     "availabilitySummary": "Quadrado ou retangular",
     "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/cesto-em-aco-inox/cesto-quadradoretangular-em-aco-inox",
     "image": "assets/inox-aluminio/cesto-quadrado-ou-retangular.webp",
-    "imageAlt": "Cesto quadrado ou retangular de aço inox",
+    "imageAlt": "Cesto quadrado ou retangular",
     "imageSource": "https://www.lojaplenalab.com.br/aco-inox/cesto-em-aco-inox/cesto-quadradoretangular-em-aco-inox"
   },
   {
@@ -1163,9 +1156,9 @@
     "availabilityLabel": "Capacidades e dimensões",
     "availabilitySummary": "150 mL a 250 mL",
     "storeUrl": "https://www.lojaplenalab.com.br/aco-inox/copo-de-niquel/copo-de-niquel",
-    "image": "assets/inox-aluminio/copo-de-niquel.webp",
+    "image": "assets/inox-aluminio/copo-de-niquel.webp?v=20261203-copo-niquel",
     "imageAlt": "Copo de níquel",
-    "imageSource": "https://www.lojaplenalab.com.br/aco-inox/copo-de-niquel/copo-de-niquel"
+    "imageSource": "Foto fornecida pela Plena-Lab."
   },
   {
     "id": "material-em-aco-inox-ebuliometro",
@@ -1400,12 +1393,13 @@
     "id": "material-em-aco-inox-modelo-plf0039",
     "type": "material-em-aco-inox",
     "category": "Materiais em inox e alumínio",
-    "name": "Modelo PLF0039",
+    "name": "Lamparina de alumínio a álcool",
     "subtitle": "Materiais em inox e alumínio",
-    "description": "A lista indica duas capacidades e três pavios de 50 mm. Confirme a denominação do item com a equipe ao consultar a referência.",
-    "sourceName": "GARRAFA SACA AMOSTRA",
+    "description": "Lamparina a álcool com corpo de alumínio, pavio e tampa. Disponível em 60 mL e 150 mL. A lista indica três pavios de 50 mm.",
+    "sourceName": "LAMPARINA DE ALUMÍNIO A ÁLCOOL",
     "aliases": [
-      "PLF0039"
+      "PLF0039",
+      "Modelo PLF0039"
     ],
     "features": [
       [
@@ -1425,12 +1419,10 @@
     "optionCount": "2 opções",
     "availabilityLabel": "Capacidades",
     "availabilitySummary": "60 mL a 150 mL",
-    "variantNote": "A denominação do modelo PLF0039 fica sob consulta.",
     "storeUrl": "https://www.lojaplenalab.com.br/aco-inox",
-    "image": "assets/inox-aluminio/modelo-plf0039.webp",
-    "imageAlt": "Imagem associada ao modelo PLF0039 na lista",
-    "imageSource": "Aço Inox e Alumínio 2.0.pdf, p. 9",
-    "imageCaption": "Imagem associada ao modelo PLF0039 na lista.",
+    "image": "assets/inox-aluminio/modelo-plf0039.webp?v=20261203-lamparina",
+    "imageAlt": "Lamparina de alumínio a álcool com pavio e tampa ao lado",
+    "imageSource": "Foto fornecida pela Plena-Lab.",
     "storeLabel": "Ver a linha na loja virtual"
   },
   {
@@ -1551,6 +1543,9 @@
     "availabilityLabel": "Capacidades e dimensões",
     "availabilitySummary": "18 mL a 350 mL",
     "storeUrl": "https://www.lojaplenalab.com.br/aco-inox",
+    "image": "assets/inox-aluminio/pesa-filtro-de-aluminio-com-tampa.webp",
+    "imageAlt": "Pesa-filtro de alumínio aberto com a tampa ao lado",
+    "imageSource": "Foto fornecida pela Plena-Lab.",
     "storeLabel": "Ver a linha na loja virtual"
   },
   {
@@ -1693,6 +1688,9 @@
     "availabilityLabel": "Dimensões e referências",
     "availabilitySummary": "Captação de 400 cm²",
     "storeUrl": "https://www.lojaplenalab.com.br/aco-inox",
+    "image": "assets/inox-aluminio/pluviometro-ville-de-paris.webp",
+    "imageAlt": "Pluviômetro Ville de Paris em aço inox com suporte e peneira",
+    "imageSource": "Foto fornecida pela Plena-Lab.",
     "storeLabel": "Ver a linha na loja virtual"
   },
   {

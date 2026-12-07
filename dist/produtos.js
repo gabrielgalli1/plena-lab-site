@@ -45,13 +45,9 @@
   const familyField = form.querySelector('[data-glass-family]');
   const familySelect = form.querySelector('#familia-vidrarias');
   const validFamilies = new Set([...familySelect.options].map(option => option.value));
-  const classField = form.querySelector('[data-glass-class]');
-  const classSelect = classField.querySelector('input');
   const capacityField = form.querySelector('[data-glass-capacity]');
   const capacitySelect = form.querySelector('#capacidade-vidrarias');
   const resetFamily = document.querySelector('[data-reset-family]');
-  const classAProducts = new Set();
-  const classAFamilies = new Set();
   const matchLabels = new WeakMap();
   const clearFilters = document.querySelector('[data-clear-filters]');
   const allCategories = document.querySelector('[data-all-categories]');
@@ -62,6 +58,10 @@
   const displayButtons = [...displayOptions.querySelectorAll('[data-display]')];
   const globalView = document.querySelector('[data-global-results-view]');
   const globalGrid = document.querySelector('[data-global-results]');
+  const more = document.querySelector('[data-catalog-more]');
+  const moreButton = more.querySelector('button');
+  const batchSize = 24;
+  const searchDelay = 110;
   let activeType = 'todos';
   let currentId = null;
   let lastFocusedLink = null;
@@ -71,7 +71,10 @@
   let visibleCards = new Map();
   let viewRequest = 0;
   let retryView;
-  let capacityContext = '';
+  let capacityFamily;
+  let searchTimer;
+  let resultScope;
+  let resultLimit = batchSize;
 
   const normalize = value => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const compact = value => normalize(value).replace(/[^a-z0-9]/g, '');
@@ -104,7 +107,7 @@
   function loadCategory(type) {
     if (loadedCategories.has(type)) return Promise.resolve();
     if (!pendingCategories.has(type)) {
-      const request = fetch(`produtos-dados/${type}.json?v=20261130`)
+      const request = fetch(`produtos-dados/${type}.json?v=20261204-beckers`)
         .then(response => {
           if (!response.ok) throw new Error('Categoria indisponível');
           return response.json();
@@ -116,10 +119,6 @@
           for (const product of products) {
             productsById.set(product.id, product);
             for (const id of product.previousIds || []) productsById.set(id, product);
-            if (type === 'vidrarias' && /\bclasse A\b/i.test(product.name)) {
-              classAProducts.add(product);
-              classAFamilies.add(product.family);
-            }
           }
           loadedCategories.set(type, products);
         })
@@ -190,14 +189,13 @@
     return volumesByProduct.get(product);
   }
 
-  function updateCapacityFilter(family, onlyClassA, selection) {
-    const context = family + ':' + onlyClassA;
-    if (capacityContext !== context) {
-      capacityContext = context;
+  function updateCapacityFilter(family, selection) {
+    if (capacityFamily !== family) {
+      capacityFamily = family;
       const volumes = new Map();
       if (family) {
         for (const product of loadedCategories.get('vidrarias') || []) {
-          if (product.family !== family || (onlyClassA && !classAProducts.has(product))) continue;
+          if (product.family !== family) continue;
           for (const [key, label] of productVolumes(product)) volumes.set(key, label);
         }
       }
@@ -245,8 +243,7 @@
     if (activeType !== 'todos') url.searchParams.set('tipo', activeType); else url.searchParams.delete('tipo');
     if (activeType === 'vidrarias' && familySelect.value) url.searchParams.set('familia', familySelect.value);
     else url.searchParams.delete('familia');
-    if (activeType === 'vidrarias' && classSelect.checked) url.searchParams.set('classe', 'A');
-    else url.searchParams.delete('classe');
+    url.searchParams.delete('classe');
     if (activeType === 'vidrarias' && capacity) url.searchParams.set('capacidade', capacity);
     else url.searchParams.delete('capacidade');
     if (push) url.hash = 'resultados-produtos';
@@ -289,30 +286,31 @@
       productGroups.hidden = true;
       displayOptions.hidden = true;
       empty.hidden = true;
-      classField.hidden = true;
+      more.hidden = true;
       capacityField.hidden = true;
       count.textContent = '';
       if (syncUrl) updateSearchUrl(false, selectedCapacity);
       return;
     }
 
-    const classAvailable = activeType === 'vidrarias' && (family ? classAFamilies.has(family) : classAFamilies.size > 0);
-    classField.hidden = !classAvailable;
-    if (!classAvailable) classSelect.checked = false;
-    const onlyClassA = classSelect.checked;
-    updateCapacityFilter(family, onlyClassA, selectedCapacity);
+    updateCapacityFilter(family, selectedCapacity);
     const capacity = capacitySelect.value;
-    const terms = normalize(query).split(/\s+/).filter(Boolean);
-    const compactTerm = compact(query);
+    const scope = JSON.stringify([activeType, family, capacity, query]);
+    if (resultScope !== scope) {
+      resultScope = scope;
+      resultLimit = batchSize;
+    }
+    const normalizedQuery = normalize(query).replace(/\b(?:bequer(?:es|s)?|beckers)\b/g, 'becker');
+    const terms = normalizedQuery.split(/\s+/).filter(Boolean);
+    const compactTerm = compact(normalizedQuery);
     const measure = normalizeMeasure(query);
     const queryVolume = volumeKey(query);
     const exactMatches = [];
     const otherMatches = [];
-    const nextCards = new Map();
 
     for (const type of types) {
       for (const product of loadedCategories.get(type)) {
-        if ((family && product.family !== family) || (onlyClassA && !classAProducts.has(product))) continue;
+        if (family && product.family !== family) continue;
         let index;
         if (query) {
           index = indexes.get(product);
@@ -332,20 +330,29 @@
           (!queryVolume || queryVolume === capacity) && (!exactVariant || volumeKey(exactVariant.capacity) === capacity);
         if (!matchesCapacity) continue;
 
-        const card = visibleCards.get(product.id) || staticCards.get(product.id) || createCard(product);
-        if (query || capacity || matchLabels.has(card)) {
-          showVariantMatch(card, product, compactTerm, measure, queryVolume, capacity);
-        }
-        nextCards.set(product.id, card);
-        (isGlobalSearch && exactReference ? exactMatches : otherMatches).push(card);
+        (isGlobalSearch && exactReference ? exactMatches : otherMatches).push(product);
       }
     }
 
     const grid = isGlobalSearch ? globalGrid : group?.grid;
-    const orderedCards = exactMatches.concat(otherMatches);
+    const products = exactMatches.concat(otherMatches);
+    const nextCards = new Map();
+    const orderedCards = products.slice(0, resultLimit).map(product => {
+      const card = visibleCards.get(product.id) || staticCards.get(product.id) || createCard(product);
+      if (query || capacity || matchLabels.has(card)) {
+        showVariantMatch(card, product, compactTerm, measure, queryVolume, capacity);
+      }
+      nextCards.set(product.id, card);
+      return card;
+    });
     if (currentGrid !== grid) currentGrid?.replaceChildren();
-    if (grid && (grid.childElementCount !== orderedCards.length || orderedCards.some((card, index) => grid.children[index] !== card))) {
-      grid.replaceChildren(...orderedCards);
+    if (grid) {
+      const existing = [...grid.children];
+      if (!existing.every((card, index) => orderedCards[index] === card)) {
+        grid.replaceChildren(...orderedCards);
+      } else if (existing.length < orderedCards.length) {
+        grid.append(...orderedCards.slice(existing.length));
+      }
     }
     currentGrid = grid;
     visibleCards = nextCards;
@@ -358,8 +365,11 @@
     displayOptions.hidden = productGroups.hidden;
     globalView.hidden = !isGlobalSearch;
     empty.hidden = isOverview || visible !== 0;
-    clearFilters.textContent = family || onlyClassA || capacity ? 'Limpar busca e filtros' : 'Limpar busca';
-    count.textContent = isOverview ? categories.size + ' categorias' : visible + (visible === 1 ? ' item' : ' itens');
+    clearFilters.textContent = family || capacity ? 'Limpar busca e filtros' : 'Limpar busca';
+    const total = products.length;
+    more.hidden = visible === total;
+    count.textContent = isOverview ? categories.size + ' categorias' :
+      (visible < total ? visible + ' de ' : '') + total + (total === 1 ? ' item' : ' itens');
     if (syncUrl) updateSearchUrl();
   }
 
@@ -370,7 +380,6 @@
     activeType = categories.has(type) ? type : 'todos';
     const family = query.get('familia');
     familySelect.value = activeType === 'vidrarias' && validFamilies.has(family) ? family : '';
-    classSelect.checked = activeType === 'vidrarias' && query.get('classe') === 'A';
     return query.get('capacidade') || '';
   }
 
@@ -397,6 +406,28 @@
     const caption = detail.querySelector('[data-detail-image-caption]');
     caption.textContent = product.imageCaption || '';
     caption.hidden = !product.imageCaption;
+
+    const photoOptions = detail.querySelector('[data-detail-photo-options]');
+    const images = [{ src: product.image, alt: product.imageAlt }, ...(product.additionalImages || [])];
+    photoOptions.hidden = !product.image || images.length < 2;
+    photoOptions.replaceChildren(...(photoOptions.hidden ? [] : images.map((image, index) => {
+      const option = document.createElement('button');
+      option.type = 'button';
+      option.setAttribute('aria-label', image.alt || `Foto ${index + 1}`);
+      option.setAttribute('aria-pressed', String(index === 0));
+      const thumbnail = document.createElement('img');
+      thumbnail.src = image.src;
+      thumbnail.alt = '';
+      thumbnail.loading = 'lazy';
+      option.append(thumbnail);
+      option.addEventListener('click', () => {
+        photo.src = image.src;
+        photo.alt = image.alt || '';
+        photoOptions.querySelector('[aria-pressed="true"]')?.setAttribute('aria-pressed', 'false');
+        option.setAttribute('aria-pressed', 'true');
+      });
+      return option;
+    })));
 
     detail.querySelector('.detail-description').textContent = product.description;
     const facts = detail.querySelector('.detail-facts');
@@ -451,6 +482,7 @@
     inquiry.href = `https://wa.me/5511947092039?text=${encodeURIComponent(message)}`;
   }
   function showRoute(focus = false, selectedCapacity = capacitySelect.value) {
+    clearTimeout(searchTimer);
     const hash = new URLSearchParams(location.hash.slice(1));
     const id = hash.get('produto');
     lastSignature = location.search + location.hash;
@@ -528,10 +560,8 @@
   }
 
   function chooseCategory(category) {
-    if (activeType !== category) {
-      familySelect.value = '';
-      classSelect.checked = false;
-    }
+    clearTimeout(searchTimer);
+    if (activeType !== category) familySelect.value = '';
     activeType = category;
     filterProducts(false);
     updateSearchUrl(true);
@@ -542,7 +572,20 @@
     return !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey && event.button === 0;
   }
 
-  search.addEventListener('input', () => filterProducts());
+  search.addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    if (search.value.trim()) searchTimer = setTimeout(filterProducts, searchDelay);
+    else filterProducts();
+  });
+  moreButton.addEventListener('click', event => {
+    clearTimeout(searchTimer);
+    const firstAddedIndex = currentGrid.childElementCount;
+    resultLimit += batchSize;
+    filterProducts();
+    if (event.detail === 0 || more.hidden) {
+      currentGrid.children[firstAddedIndex]?.querySelector('.catalog-detail-link')?.focus();
+    }
+  });
   displayButtons.forEach(button => button.addEventListener('click', () => {
     productGroups.dataset.catalogLayout = button.dataset.display;
     displayButtons.forEach(option => option.setAttribute('aria-pressed', String(option === button)));
@@ -559,11 +602,13 @@
   });
   form.addEventListener('submit', event => {
     event.preventDefault();
+    clearTimeout(searchTimer);
     filterProducts();
     resultsTitle.focus({ preventScroll: true });
     resultsHeader.scrollIntoView({ block: 'start', behavior: 'instant' });
   });
   function resetSearch() {
+    clearTimeout(searchTimer);
     search.value = '';
     filterProducts();
     search.focus();
@@ -571,10 +616,10 @@
   clearSearch.addEventListener('click', resetSearch);
   clearFilters.addEventListener('click', () => {
     familySelect.value = '';
-    classSelect.checked = false;
     resetSearch();
   });
   function applyGlassFilters() {
+    clearTimeout(searchTimer);
     filterProducts(false);
     updateSearchUrl(true);
   }
@@ -582,7 +627,6 @@
     capacitySelect.value = '';
     applyGlassFilters();
   });
-  classSelect.addEventListener('change', applyGlassFilters);
   capacitySelect.addEventListener('change', applyGlassFilters);
   resetFamily.addEventListener('click', () => {
     familySelect.value = '';

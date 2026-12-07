@@ -1,39 +1,5 @@
 [
   {
-    "id": "ferragens-afiador-para-furador-de-rolhas",
-    "type": "ferragens",
-    "category": "FERRAGENS",
-    "name": "Afiador para furador de rolhas",
-    "subtitle": "Ferragens",
-    "description": "Afiador cônico para manutenção dos jogos de furadores de rolhas. A referência da lista atende jogos de 3 a 15 peças.",
-    "sourceName": "AFIADOR P/ FURADOR DE ROLHAS, CONE MACIÇO",
-    "aliases": [
-      "PLF001"
-    ],
-    "features": [
-      [
-        "Formato",
-        "Cone maciço"
-      ],
-      [
-        "Modelo na lista",
-        "PLF001"
-      ]
-    ],
-    "variants": [
-      { "capacity": "Jogos de 3 a 15 peças", "reference": "001" }
-    ],
-    "range": "Jogos de 3 a 15 peças",
-    "optionCount": "1 opção",
-    "availabilityLabel": "Compatibilidade",
-    "availabilitySummary": "Jogos de 3 a 15 peças",
-    "image": "assets/ferragens/afiador-para-furador-de-rolhas.webp",
-    "imageAlt": "Afiador para furador de rolhas",
-    "imageSource": "Ferragens 2.0.pdf, p. 1",
-    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/furador-de-rolhas",
-    "storeLabel": "Ver a linha de furadores na loja"
-  },
-  {
     "id": "ferragens-alcas-de-niquel-cromo",
     "type": "ferragens",
     "category": "FERRAGENS",
@@ -332,43 +298,6 @@
     "imageAlt": "Cabo de Kole",
     "imageSource": "https://www.lojaplenalab.com.br/ferragens/cabos-de-kole/cabo-de-kole",
     "storeUrl": "https://www.lojaplenalab.com.br/ferragens/cabos-de-kole/cabo-de-kole"
-  },
-  {
-    "id": "ferragens-caixa-de-madeira-para-laminas",
-    "type": "ferragens",
-    "category": "FERRAGENS",
-    "name": "Caixa de madeira para lâminas",
-    "subtitle": "Ferragens",
-    "description": "Caixa para guardar e organizar lâminas de microscopia. Escolha a capacidade de acordo com a quantidade de lâminas.",
-    "sourceName": "CAIXA DE MADEIRA ENVERNIZADA P/ LÂMINAS",
-    "aliases": [
-      "PLF0011",
-      "porta-lâminas"
-    ],
-    "features": [
-      [
-        "Material",
-        "Madeira envernizada"
-      ],
-      [
-        "Modelo na lista",
-        "PLF0011"
-      ]
-    ],
-    "variants": [
-      { "capacity": "24 lâminas", "reference": "PLF001" },
-      { "capacity": "50 lâminas", "reference": "PLF002" },
-      { "capacity": "100 lâminas", "reference": "PLF003" },
-      { "capacity": "200 lâminas", "reference": "PLF004" }
-    ],
-    "range": "24 a 200 lâminas",
-    "optionCount": "4 opções",
-    "availabilityLabel": "Capacidade de lâminas",
-    "availabilitySummary": "24 a 200 lâminas",
-    "image": "assets/ferragens/caixa-de-madeira-para-laminas.webp",
-    "imageAlt": "Caixa de madeira para lâminas",
-    "imageSource": "Ferragens 2.0.pdf, p. 2",
-    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/caixa-de-madeira-envernizada-para-laminas"
   },
   {
     "id": "ferragens-cadinho-em-aluminio",
@@ -1367,37 +1296,6 @@
     "imageAlt": "Pinça tipo Castaloy para balões e frascos",
     "imageSource": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-baloes-ou-frascos-tipo-castaloy",
     "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios/pinca-para-baloes-ou-frascos-tipo-castaloy"
-  },
-  {
-    "id": "ferragens-pinca-revestida-para-copos",
-    "type": "ferragens",
-    "category": "FERRAGENS",
-    "name": "Pinça revestida para copos",
-    "subtitle": "Ferragens",
-    "description": "Pinça de aço inox com revestimento refratário para manusear copos de laboratório. A lista indica o comprimento de 27 cm.",
-    "sourceName": "PINÇAS P/ COPOS REVESTIDAS C/ REFRATÓRIO",
-    "aliases": [
-      "PLF0048"
-    ],
-    "features": [
-      [
-        "Revestimento",
-        "Refratário"
-      ],
-      [
-        "Modelo na lista",
-        "PLF0048"
-      ]
-    ],
-    "variants": [
-      { "capacity": "27 cm", "reference": "PLF001" }
-    ],
-    "range": "27 cm",
-    "optionCount": "1 opção",
-    "availabilityLabel": "Comprimentos",
-    "availabilitySummary": "27 cm",
-    "storeUrl": "https://www.lojaplenalab.com.br/ferragens/pincas-para-laboratorios",
-    "storeLabel": "Ver pinças na loja virtual"
   },
   {
     "id": "ferragens-pinca-tipo-castaloy-para-copos",

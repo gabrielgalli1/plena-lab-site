@@ -77,79 +77,9 @@
     "optionCount": "",
     "availabilityLabel": "Capacidades e referências",
     "availabilitySummary": "125 mL",
-    "image": "assets/vidrarias/aparelho-de-arsenico.webp",
+    "image": "assets/vidrarias/aparelho-de-arsenico.webp?v=20261204-aparelho-arsenico",
     "imageAlt": "Aparelho de arsênico",
-    "imageSource": "Lista de Vidrarias 2026, p. 1"
-  },
-  {
-    "id": "vidrarias-parte-superior-para-aparelho-de-arsenico",
-    "type": "vidrarias",
-    "family": "alcas-e-aparelhos",
-    "category": "Vidrarias",
-    "name": "Parte superior para aparelho de arsênico",
-    "subtitle": "Vidrarias",
-    "description": "Parte superior para reposição do aparelho de arsênico de 125 mL. Confira a referência da peça compatível.",
-    "sourceName": "PARTE SUPERIOR DO APARELHO DE ARSENICO DE 125 ML",
-    "aliases": [
-      "PARTE SUPERIOR DO APARELHO DE ARSENICO DE 125 ML",
-      "Alças e aparelhos"
-    ],
-    "features": [],
-    "variants": [
-      { "capacity": "125 mL", "reference": "PL00RSUPAAR" }
-    ],
-    "range": "125 mL",
-    "optionCount": "",
-    "availabilityLabel": "Capacidades e referências",
-    "availabilitySummary": "125 mL"
-  },
-  {
-    "id": "vidrarias-aparelho-de-arsenico-com-junta-esferica",
-    "type": "vidrarias",
-    "family": "alcas-e-aparelhos",
-    "category": "Vidrarias",
-    "name": "Aparelho de arsênico com junta esférica",
-    "subtitle": "Vidrarias",
-    "description": "Aparelho de vidro para análises laboratoriais de arsênio. Compare a configuração das juntas e a capacidade do modelo.",
-    "sourceName": "APARELHO DE ARSENICO COM JUNTA ESFERICA",
-    "aliases": [
-      "APARELHO DE ARSENICO COM JUNTA ESFERICA",
-      "Alças e aparelhos"
-    ],
-    "features": [],
-    "variants": [
-      { "capacity": "125 mL", "reference": "PL005APRARSES" }
-    ],
-    "range": "125 mL",
-    "optionCount": "",
-    "availabilityLabel": "Capacidades e referências",
-    "availabilitySummary": "125 mL",
-    "image": "assets/vidrarias/aparelho-de-arsenico-com-junta-esferica.webp",
-    "imageAlt": "Aparelho de arsênico com junta esférica",
-    "imageSource": "Lista de Vidrarias 2026, p. 1"
-  },
-  {
-    "id": "vidrarias-componentes-do-aparelho-de-arsenico-com-junta-esferica",
-    "type": "vidrarias",
-    "family": "alcas-e-aparelhos",
-    "category": "Vidrarias",
-    "name": "Componentes do aparelho de arsênico com junta esférica",
-    "subtitle": "Vidrarias",
-    "description": "Peças de reposição para o aparelho de arsênico com junta esférica. Confira a função de cada componente e a medida do encaixe.",
-    "sourceName": "PURIFICADOR DO APARELHO DE ARSENICO JUNTA CONICA 24/40 E JUNTAN ESFERICA 12/2",
-    "aliases": [
-      "PURIFICADOR DO APARELHO DE ARSENICO JUNTA CONICA 24/40 E JUNTAN ESFERICA 12/2",
-      "Alças e aparelhos"
-    ],
-    "features": [],
-    "variants": [
-      { "capacity": "Purificador", "detail": "Junta cônica 24/40 e junta esférica 12/2 · Sem pinça", "reference": "PL00RSUPAARESF1" },
-      { "capacity": "Tubo de absorção", "detail": "Junta esférica 12/2 · Sem pinça", "reference": "PL00RSUPAARESF2" }
-    ],
-    "range": "Purificador e Tubo de absorção",
-    "optionCount": "2 opções",
-    "availabilityLabel": "Modelos e referências",
-    "availabilitySummary": "Purificador e Tubo de absorção"
+    "imageSource": "Imagem fornecida pela Plena-Lab."
   },
   {
     "id": "vidrarias-balao-de-cassia-graduado-com-rolha-de-vidro",
@@ -1024,7 +954,7 @@
     "sourceName": "BARRIL DE VIDRO COM TORNEIRA PLASTICA",
     "aliases": [
       "BARRIL DE VIDRO COM TORNEIRA PLASTICA",
-      "Barril, bastões e béqueres"
+      "Barril, bastões e beckers"
     ],
     "features": [],
     "variants": [
@@ -1052,7 +982,7 @@
     "sourceName": "BASTÃO DE VIDRO MEDIDA PONTAS POLIDAS LAPIDADAS",
     "aliases": [
       "BASTÃO DE VIDRO MEDIDA PONTAS POLIDAS LAPIDADAS",
-      "Barril, bastões e béqueres"
+      "Barril, bastões e beckers"
     ],
     "features": [],
     "variants": [
@@ -1076,15 +1006,15 @@
     "type": "vidrarias",
     "family": "bequeres",
     "category": "Vidrarias",
-    "name": "Béquer Griffin graduado",
+    "name": "Becker Griffin graduado",
     "subtitle": "Vidrarias",
-    "description": "Béquer graduado de forma baixa, modelo Griffin, para preparar, misturar e transferir líquidos. A graduação permite acompanhar o volume durante o uso.",
+    "description": "Becker graduado de forma baixa, modelo Griffin, para preparar, misturar e transferir líquidos. A graduação permite acompanhar o volume durante o uso.",
     "sourceName": "BECKER FORMA BAIXA GRADUADO (GRIFFIN)",
     "aliases": [
       "BECKER FORMA BAIXA GRADUADO (GRIFFIN)",
       "Becker",
-      "Béquer de forma baixa",
-      "Barril, bastões e béqueres"
+      "Becker de forma baixa",
+      "Barril, bastões e beckers"
     ],
     "features": [
       [
@@ -1131,7 +1061,7 @@
     "availabilitySummary": "5 mL a 5.000 mL",
     "storeUrl": "https://www.lojaplenalab.com.br/becker-forma-baixa-graduado-griffin-plena-lab",
     "image": "assets/vidrarias/bequer-griffin.webp",
-    "imageAlt": "Béquer Griffin graduado",
+    "imageAlt": "Becker Griffin graduado",
     "imageSource": "https://www.lojaplenalab.com.br/becker-forma-baixa-graduado-griffin-plena-lab"
   },
   {
@@ -1139,13 +1069,13 @@
     "type": "vidrarias",
     "family": "bequeres",
     "category": "Vidrarias",
-    "name": "Béquer Berzelius graduado",
+    "name": "Becker Berzelius graduado",
     "subtitle": "Vidrarias",
     "description": "Recipiente graduado de vidro para preparar e misturar líquidos. Compare as capacidades e referências da linha.",
     "sourceName": "BERZELIUS FORMA ALTA GRADUADA",
     "aliases": [
       "BERZELIUS FORMA ALTA GRADUADA",
-      "Barril, bastões e béqueres"
+      "Barril, bastões e beckers"
     ],
     "features": [
       [
@@ -1176,7 +1106,7 @@
     "availabilitySummary": "50 mL a 2.000 mL",
     "storeUrl": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/becker-de-vidro/becker-forma-alta-graduado-berzelius",
     "image": "assets/vidrarias/bequer-berzelius-graduado.webp",
-    "imageAlt": "Béquer Berzelius graduado",
+    "imageAlt": "Becker Berzelius graduado",
     "imageSource": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/becker-de-vidro/becker-forma-alta-graduado-berzelius"
   },
   {
@@ -2052,9 +1982,9 @@
     "optionCount": "3 opções",
     "availabilityLabel": "Capacidades e referências",
     "availabilitySummary": "2 mL a 10 mL",
-    "image": "assets/vidrarias/microbureta-com-torneira-de-ptfe-e-base.webp",
-    "imageAlt": "Microbureta com torneira de PTFE e base",
-    "imageSource": "Lista de Vidrarias 2026, p. 11"
+    "image": "assets/vidrarias/microbureta-com-torneira-de-ptfe-e-base.webp?v=20261204-microbureta-ptfe",
+    "imageAlt": "Microbureta com torneira de PTFE e base de polipropileno",
+    "imageSource": "Imagem fornecida pela Plena-Lab."
   },
   {
     "id": "vidrarias-microbureta-com-torneira-de-vidro-e-base",
@@ -2080,9 +2010,9 @@
     "availabilityLabel": "Capacidades e referências",
     "availabilitySummary": "2 mL a 10 mL",
     "variantNote": "Consulte a divisão do modelo de 10 mL ao solicitar a referência. A lista indica 1/150.",
-    "image": "assets/vidrarias/microbureta-com-torneira-de-vidro-e-base.webp",
-    "imageAlt": "Microbureta com torneira de vidro e base",
-    "imageSource": "Lista de Vidrarias 2026, p. 11"
+    "image": "assets/vidrarias/microbureta-com-torneira-de-vidro-e-base.webp?v=20261204-microbureta-vidro",
+    "imageAlt": "Microbureta com torneira de vidro e base de polipropileno",
+    "imageSource": "Imagem fornecida pela Plena-Lab."
   },
   {
     "id": "vidrarias-bureta-d-agua-com-torneira-de-vidro",
@@ -2135,7 +2065,11 @@
     "range": "10 mL a 25 mL",
     "optionCount": "4 opções",
     "availabilityLabel": "Capacidades e referências",
-    "availabilitySummary": "10 mL a 25 mL"
+    "availabilitySummary": "10 mL a 25 mL",
+    "image": "assets/vidrarias/bureta-d-agua-com-torneira-de-ptfe.webp",
+    "imageAlt": "Bureta d’água com torneira de PTFE e frasco",
+    "imageSource": "Imagem fornecida pela Plena-Lab.",
+    "imageCaption": "Versão com frasco."
   },
   {
     "id": "vidrarias-butirometros",
@@ -2400,9 +2334,9 @@
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
     "storeUrl": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/coluna-de-viegraux",
     "storeLabel": "Ver a linha na loja virtual",
-    "image": "assets/vidrarias/coluna-cromatografica-com-torneira-de-ptfe.webp",
+    "image": "assets/vidrarias/coluna-cromatografica-com-torneira-de-ptfe.webp?v=20261204-colunas",
     "imageAlt": "Coluna cromatográfica com torneira de PTFE",
-    "imageSource": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/rolha-de-borracha-nr-08-diam-sup-26-diam-inf-21-comp-32"
+    "imageSource": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/rolha-de-borracha-nr-09-diam-sup-30-diam-inf-25-comp-30"
   },
   {
     "id": "vidrarias-coluna-cromatografica-com-torneira-de-vidro",
@@ -2437,9 +2371,9 @@
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
     "storeUrl": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/coluna-de-viegraux",
     "storeLabel": "Ver a linha na loja virtual",
-    "image": "assets/vidrarias/coluna-cromatografica-com-torneira-de-vidro.webp",
+    "image": "assets/vidrarias/coluna-cromatografica-com-torneira-de-vidro.webp?v=20261204-colunas",
     "imageAlt": "Coluna cromatográfica com torneira de vidro",
-    "imageSource": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/rolha-de-borracha-nr-09-diam-sup-30-diam-inf-25-comp-30"
+    "imageSource": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/rolha-de-borracha-nr-08-diam-sup-26-diam-inf-21-comp-32"
   },
   {
     "id": "vidrarias-coluna-cromatografica-com-torneira-de-ptfe-e-placa-porosa",
@@ -2540,9 +2474,10 @@
     "availabilityLabel": "Medidas e referências",
     "availabilitySummary": "Dimensões variadas",
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
-    "image": "assets/vidrarias/coluna-de-vigreux-sem-junta.webp",
+    "image": "assets/vidrarias/coluna-de-vigreux-sem-junta.webp?v=20261204-vigreux-sem-junta",
     "imageAlt": "Coluna de Vigreux sem junta",
-    "imageSource": "Lista de Vidrarias 2026, p. 13"
+    "imageSource": "Ilustração gerada a partir da Lista de Vidrarias 2026, p. 13.",
+    "imageCaption": "Imagem ilustrativa baseada na referência do catálogo."
   },
   {
     "id": "vidrarias-coluna-de-vigreux-com-uma-junta",
@@ -2569,9 +2504,9 @@
     "availabilityLabel": "Medidas e referências",
     "availabilitySummary": "Dimensões variadas",
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
-    "image": "assets/vidrarias/coluna-de-vigreux-com-uma-junta.webp",
-    "imageAlt": "Coluna de Vigreux com uma junta",
-    "imageSource": "Lista de Vidrarias 2026, p. 13"
+    "image": "assets/vidrarias/coluna-de-vigreux-com-uma-junta.webp?v=20261204-vigreux-uma-junta",
+    "imageAlt": "Desenho técnico da coluna de Vigreux com uma junta, com indicações de altura e diâmetro",
+    "imageSource": "Desenho técnico fornecido pela Plena-Lab."
   },
   {
     "id": "vidrarias-coluna-de-vigreux-com-duas-juntas",
@@ -2599,9 +2534,9 @@
     "availabilitySummary": "Dimensões variadas",
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
     "storeUrl": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/sistema-de-filtracao/sistema-filtracao-completo-250300-para-rolha-de-borracha",
-    "image": "assets/vidrarias/coluna-de-vigreux-com-duas-juntas.webp",
+    "image": "assets/vidrarias/coluna-de-vigreux-com-duas-juntas.webp?v=20261204-vigreux-duas-juntas",
     "imageAlt": "Coluna de Vigreux com duas juntas",
-    "imageSource": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/sistema-de-filtracao/sistema-filtracao-completo-250300-para-rolha-de-borracha"
+    "imageSource": "Imagem fornecida pela Plena-Lab."
   },
   {
     "id": "vidrarias-condensador-allihn-com-duas-juntas-e-oliva-de-vidro",
@@ -2689,9 +2624,9 @@
     "availabilitySummary": "300 mm a 600 mm",
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
     "storeUrl": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/condensadores/condensador-allihn-com-uma-junta-superior-e-oliva-de-vidro",
-    "image": "assets/vidrarias/condensador-allihn-com-uma-junta-superior-e-oliva-de-vidro.webp",
+    "image": "assets/vidrarias/condensador-allihn-com-uma-junta-superior-e-oliva-de-vidro.webp?v=20261204-allihn-uma-junta",
     "imageAlt": "Condensador Allihn com uma junta superior e oliva de vidro",
-    "imageSource": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/condensadores/condensador-allihn-com-uma-junta-superior-e-oliva-de-vidro"
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-condensador-allihn-sem-junta-e-oliva-de-vidro",
@@ -2839,9 +2774,9 @@
     "availabilitySummary": "300 mm a 600 mm",
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
     "storeUrl": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/condensadores/condensador-graham-sem-junta-e-oliva-de-vidro",
-    "image": "assets/vidrarias/condensador-graham-sem-junta-e-oliva-de-vidro.webp",
+    "image": "assets/vidrarias/condensador-graham-sem-junta-e-oliva-de-vidro.webp?v=20261204-graham-sem-junta",
     "imageAlt": "Condensador Graham sem junta e oliva de vidro",
-    "imageSource": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/condensadores/condensador-graham-sem-junta-e-oliva-de-vidro"
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-condensador-liebig-com-duas-juntas-e-oliva-de-vidro",
@@ -3015,9 +2950,9 @@
     "optionCount": "3 opções",
     "availabilityLabel": "Modelos e referências",
     "availabilitySummary": "Modelos e medidas",
-    "image": "assets/vidrarias/condensador-de-friedrichs.webp",
-    "imageAlt": "Condensador de Friedrichs",
-    "imageSource": "Lista de Vidrarias 2026, p. 15"
+    "image": "assets/vidrarias/condensador-de-friedrichs.webp?v=20261204-friedrichs",
+    "imageAlt": "Desenho técnico do condensador de Friedrichs",
+    "imageSource": "Desenho técnico fornecido pela Plena-Lab."
   },
   {
     "id": "vidrarias-cone-imhoff-graduado",
@@ -3200,9 +3135,9 @@
     "optionCount": "3 opções",
     "availabilityLabel": "Medidas e referências",
     "availabilitySummary": "48 mm a 65 mm",
-    "image": "assets/vidrarias/conexao-kjeldahl-sem-junta-tipo-bola.webp",
+    "image": "assets/vidrarias/conexao-kjeldahl-sem-junta-tipo-bola.webp?v=20261204-conexao-kjeldahl",
     "imageAlt": "Conexão Kjeldahl sem junta, tipo bola",
-    "imageSource": "Lista de Vidrarias 2026, p. 15"
+    "imageSource": "Imagem fornecida pela Plena-Lab."
   },
   {
     "id": "vidrarias-copo-para-butirometro",
@@ -3226,9 +3161,12 @@
     "optionCount": "2 opções",
     "availabilityLabel": "Modelos e referências",
     "availabilitySummary": "Com furo e Sem furo",
-    "image": "assets/vidrarias/copo-para-butirometro.webp",
-    "imageAlt": "Copo para butirômetro",
-    "imageSource": "Lista de Vidrarias 2026, p. 15"
+    "image": "assets/vidrarias/copo-para-butirometro.webp?v=20261204-copo-butirometro",
+    "imageAlt": "Copo para butirômetro com furos visíveis no vidro",
+    "additionalImages": [
+      { "src": "assets/vidrarias/copo-para-butirometro-corpo-liso.webp?v=20261204-copo-sem-furo", "alt": "Copo para butirômetro sem furo" }
+    ],
+    "imageSource": "Imagens fornecidas pela Plena-Lab."
   },
   {
     "id": "vidrarias-copo-de-precipitacao-ou-sedimentacao-sem-graduacao",
@@ -3318,81 +3256,6 @@
     "image": "assets/vidrarias/copo-salut-com-furo-central.webp",
     "imageAlt": "Copo Salut com furo central",
     "imageSource": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/copo-salut/copo-salut-com-furo"
-  },
-  {
-    "id": "vidrarias-cristalizador-redondo-sem-bico-e-sem-tampa",
-    "type": "vidrarias",
-    "family": "copos-e-cubas",
-    "category": "Vidrarias",
-    "name": "Cristalizador redondo sem bico e sem tampa",
-    "subtitle": "Vidrarias",
-    "description": "Recipiente de vidro para cristalização ou evaporação. Confira o diâmetro, a altura e a configuração da tampa.",
-    "sourceName": "CRISTALIZADOR REDONDO SEM BICO SEM TAMPA",
-    "aliases": [
-      "CRISTALIZADOR REDONDO SEM BICO SEM TAMPA",
-      "Copos, cubas e dessecadores"
-    ],
-    "features": [],
-    "variants": [
-      { "capacity": "100 × 100 mm", "reference": "PL226" },
-      { "capacity": "100 × 150 mm", "reference": "PL227" },
-      { "capacity": "100 × 200 mm", "reference": "PL228" },
-      { "capacity": "100 × 250 mm", "reference": "PL229" },
-      { "capacity": "150 × 100 mm", "reference": "PL230" },
-      { "capacity": "150 × 150 mm", "reference": "PL231" },
-      { "capacity": "150 × 200 mm", "reference": "PL232" },
-      { "capacity": "150 × 250 mm", "reference": "PL233" },
-      { "capacity": "150 × 300 mm", "reference": "PL234" },
-      { "capacity": "200 × 100 mm", "reference": "PL235" },
-      { "capacity": "200 × 150 mm", "reference": "PL236" },
-      { "capacity": "200 × 200 mm", "reference": "PL237" },
-      { "capacity": "200 × 250 mm", "reference": "PL238" },
-      { "capacity": "200 × 300 mm", "reference": "PL239" },
-      { "capacity": "250 × 100 mm", "reference": "PL240" }
-    ],
-    "range": "Dimensões variadas",
-    "optionCount": "15 opções",
-    "availabilityLabel": "Medidas e referências",
-    "availabilitySummary": "Dimensões variadas",
-    "image": "assets/vidrarias/cristalizador-redondo-sem-bico-e-sem-tampa.webp",
-    "imageAlt": "Cristalizador redondo sem bico e sem tampa",
-    "imageSource": "Lista de Vidrarias 2026, p. 16"
-  },
-  {
-    "id": "vidrarias-cristalizador-redondo-sem-bico-com-tampa",
-    "type": "vidrarias",
-    "family": "copos-e-cubas",
-    "category": "Vidrarias",
-    "name": "Cristalizador redondo sem bico, com tampa",
-    "subtitle": "Vidrarias",
-    "description": "Recipiente de vidro para cristalização ou evaporação. Confira o diâmetro, a altura e a configuração da tampa.",
-    "sourceName": "CRISTALIZADOR REDONDO SEM BICO COM TAMPA",
-    "aliases": [
-      "CRISTALIZADOR REDONDO SEM BICO COM TAMPA",
-      "Copos, cubas e dessecadores"
-    ],
-    "features": [],
-    "variants": [
-      { "capacity": "100 × 100 mm", "reference": "PL241" },
-      { "capacity": "100 × 150 mm", "reference": "PL242" },
-      { "capacity": "100 × 200 mm", "reference": "PL243" },
-      { "capacity": "100 × 250 mm", "reference": "PL244" },
-      { "capacity": "150 × 100 mm", "reference": "PL245" },
-      { "capacity": "150 × 150 mm", "reference": "PL246" },
-      { "capacity": "150 × 200 mm", "reference": "PL247" },
-      { "capacity": "150 × 250 mm", "reference": "PL248" },
-      { "capacity": "150 × 300 mm", "reference": "PL249" },
-      { "capacity": "200 × 100 mm", "reference": "PL250" },
-      { "capacity": "200 × 150 mm", "reference": "PL251" },
-      { "capacity": "200 × 200 mm", "reference": "PL252" },
-      { "capacity": "200 × 250 mm", "reference": "PL253" },
-      { "capacity": "200 × 300 mm", "reference": "PL254" },
-      { "capacity": "250 × 100 mm", "reference": "PL255" }
-    ],
-    "range": "Dimensões variadas",
-    "optionCount": "15 opções",
-    "availabilityLabel": "Medidas e referências",
-    "availabilitySummary": "Dimensões variadas"
   },
   {
     "id": "vidrarias-cuba-de-vidro-tipo-manteigueira",
@@ -3761,9 +3624,9 @@
     "optionCount": "3 opções",
     "availabilityLabel": "Medidas e referências",
     "availabilitySummary": "Escalas variadas",
-    "image": "assets/vidrarias/frasco-babickock-sem-rolha.webp",
+    "image": "assets/vidrarias/frasco-babickock-sem-rolha.webp?v=20261204-frasco-babickock",
     "imageAlt": "Frasco Babickock sem rolha",
-    "imageSource": "Lista de Vidrarias 2026, p. 17"
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-frasco-bod-com-afericao",
@@ -3843,9 +3706,9 @@
     "availabilityLabel": "Modelos e referências",
     "availabilitySummary": "Ø 40 mm × 100 mm e Tampa avulsa",
     "variantNote": "Consulte a referência da tampa avulsa com a equipe.",
-    "image": "assets/vidrarias/frasco-borel.webp",
-    "imageAlt": "Frasco Borel",
-    "imageSource": "Lista de Vidrarias 2026, p. 18"
+    "image": "assets/vidrarias/frasco-borel.webp?v=20261204-frasco-borel",
+    "imageAlt": "Frasco Borel com tampa de vidro",
+    "imageSource": "Imagem fornecida pela Plena-Lab."
   },
   {
     "id": "vidrarias-frasco-conta-gotas-alcalino",
@@ -3923,9 +3786,9 @@
     "optionCount": "2 opções",
     "availabilityLabel": "Capacidades e referências",
     "availabilitySummary": "160 mL",
-    "image": "assets/vidrarias/frasco-para-diluicao-de-leite.webp",
-    "imageAlt": "Frasco para diluição de leite",
-    "imageSource": "Lista de Vidrarias 2026, p. 18"
+    "image": "assets/vidrarias/frasco-para-diluicao-de-leite.webp?v=20261204-frasco-diluicao-leite",
+    "imageAlt": "Frasco para diluição de leite com graduação e tampa preta",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-frasco-incolor-de-forma-baixa-para-bureta",
@@ -4092,9 +3955,9 @@
     "optionCount": "3 opções",
     "availabilityLabel": "Capacidades e referências",
     "availabilitySummary": "500 mL a 2.000 mL",
-    "image": "assets/vidrarias/frasco-para-conjunto-de-filtracao.webp",
-    "imageAlt": "Frasco para conjunto de filtração",
-    "imageSource": "Lista de Vidrarias 2026, p. 19"
+    "image": "assets/vidrarias/frasco-para-conjunto-de-filtracao.webp?v=20261204-frasco-filtracao",
+    "imageAlt": "Frasco para conjunto de filtração de 1.000 mL",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "erlenmeyer-boca-estreita",
@@ -4558,9 +4421,9 @@
     "optionCount": "2 opções",
     "availabilityLabel": "Capacidades e referências",
     "availabilitySummary": "1.000 mL a 2.000 mL",
-    "image": "assets/vidrarias/frasco-armadilha-de-wildman.webp",
-    "imageAlt": "Frasco armadilha de Wildman",
-    "imageSource": "Lista de Vidrarias 2026, p. 21"
+    "image": "assets/vidrarias/frasco-armadilha-de-wildman.webp?v=20261204-frasco-wildman",
+    "imageAlt": "Frasco armadilha de Wildman de 1.000 mL com haste",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-frasco-lavador-de-gas-gl-45-com-placa-porosa",
@@ -4587,9 +4450,9 @@
     "availabilitySummary": "500 mL a 2.000 mL",
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
     "storeUrl": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/frasco-lavador-de-gas/frasco-lavador-de-gas-gl-45-com-placa-porosa",
-    "image": "assets/vidrarias/frasco-lavador-de-gas-gl-45-com-placa-porosa.webp",
-    "imageAlt": "Frasco lavador de gás GL 45 com placa porosa",
-    "imageSource": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/frasco-lavador-de-gas/frasco-lavador-de-gas-gl-45-com-placa-porosa"
+    "image": "assets/vidrarias/frasco-lavador-de-gas-gl-45-com-placa-porosa.webp?v=20261204-frasco-lavador-gl45",
+    "imageAlt": "Frasco lavador de gás GL 45 com placa porosa de 500 mL",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-frasco-lavador-de-gas-gl-45-sem-placa-porosa",
@@ -4616,9 +4479,9 @@
     "availabilitySummary": "500 mL a 2.000 mL",
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
     "storeUrl": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/frasco-lavador-de-gas/frasco-lavador-de-gas-gl-45-sem-placa-porosa-e-frasco",
-    "image": "assets/vidrarias/frasco-lavador-de-gas-gl-45-sem-placa-porosa.webp",
-    "imageAlt": "Frasco lavador de gás GL 45 sem placa porosa",
-    "imageSource": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/frasco-lavador-de-gas/frasco-lavador-de-gas-gl-45-sem-placa-porosa-e-frasco"
+    "image": "assets/vidrarias/frasco-lavador-de-gas-gl-45-sem-placa-porosa.webp?v=20261204-frasco-lavador-gl45-sem-placa",
+    "imageAlt": "Frasco lavador de gás GL 45 sem placa porosa, de 500 mL",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-frasco-lavador-de-gas-dreschel-com-placa-porosa",
@@ -4645,9 +4508,9 @@
     "availabilitySummary": "500 mL a 2.000 mL",
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
     "storeUrl": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/frasco-lavador-de-gas/frasco-lavador-de-gas-dreshel-com-placa-porosa-e-frasco",
-    "image": "assets/vidrarias/frasco-lavador-de-gas-dreschel-com-placa-porosa.webp",
-    "imageAlt": "Frasco lavador de gás Dreschel com placa porosa",
-    "imageSource": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/frasco-lavador-de-gas/frasco-lavador-de-gas-dreshel-com-placa-porosa-e-frasco"
+    "image": "assets/vidrarias/frasco-lavador-de-gas-dreschel-com-placa-porosa.webp?v=20261204-frasco-dreschel-com-placa",
+    "imageAlt": "Frasco lavador de gás Dreschel com placa porosa e marcação de 250 mL",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-frasco-lavador-de-gas-dreschel-sem-placa-porosa",
@@ -4674,9 +4537,9 @@
     "availabilitySummary": "500 mL a 2.000 mL",
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
     "storeUrl": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/frasco-lavador-de-gas/frasco-lavador-de-gas-dreshel-sem-placa-porosa-e-frasco",
-    "image": "assets/vidrarias/frasco-lavador-de-gas-dreschel-sem-placa-porosa.webp",
-    "imageAlt": "Frasco lavador de gás Dreschel sem placa porosa",
-    "imageSource": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/frasco-lavador-de-gas/frasco-lavador-de-gas-dreshel-sem-placa-porosa-e-frasco"
+    "image": "assets/vidrarias/frasco-lavador-de-gas-dreschel-sem-placa-porosa.webp?v=20261204-frasco-dreschel-sem-placa",
+    "imageAlt": "Frasco lavador de gás Dreschel sem placa porosa e marcação de 250 mL",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-frasco-de-indice-de-iodo-com-rolha-n-22",
@@ -4809,7 +4672,10 @@
     "range": "Dimensões variadas",
     "optionCount": "4 opções",
     "availabilityLabel": "Medidas e referências",
-    "availabilitySummary": "Dimensões variadas"
+    "availabilitySummary": "Dimensões variadas",
+    "image": "assets/vidrarias/frasco-roller-para-cultura-de-celulas-gl-45.webp",
+    "imageAlt": "Frasco Roller para cultura de células, GL 45, com tampa amarela",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-frasco-roux-para-cultura",
@@ -4871,34 +4737,6 @@
     "image": "assets/vidrarias/funil-de-vidro-alcalino.webp",
     "imageAlt": "Funil de vidro alcalino",
     "imageSource": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/funis-de-vidro/funil-de-vidro-comum-boca"
-  },
-  {
-    "id": "vidrarias-funil-de-adicao",
-    "type": "vidrarias",
-    "family": "funis",
-    "category": "Vidrarias",
-    "name": "Funil de adição",
-    "subtitle": "Vidrarias",
-    "description": "Funil de vidro para montagem e transferência de líquidos. Confira o tipo e as medidas da peça conforme a aplicação.",
-    "sourceName": "FUNIL DE ADIÇÃO TODOS OS TAMANHOS E MODELOS",
-    "aliases": [
-      "FUNIL DE ADIÇÃO TODOS OS TAMANHOS E MODELOS",
-      "Funis"
-    ],
-    "features": [
-      [
-        "Fornecimento",
-        "Sob encomenda"
-      ]
-    ],
-    "variants": [
-      { "capacity": "Sob consulta" }
-    ],
-    "range": "Sob encomenda",
-    "optionCount": "",
-    "availabilityLabel": "Modelos e referências",
-    "availabilitySummary": "Sob encomenda",
-    "variantNote": "Os modelos e dimensões podem ser solicitados sob encomenda."
   },
   {
     "id": "vidrarias-funil-de-separacao-tipo-bola-com-torneira-e-rolha-de-vidro",
@@ -5274,9 +5112,9 @@
     "availabilityLabel": "Medidas e referências",
     "availabilitySummary": "160 mm a 300 mm",
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
-    "image": "assets/vidrarias/fundo-para-dessecador.webp",
+    "image": "assets/vidrarias/fundo-para-dessecador.webp?v=20261204-fundo-dessecador",
     "imageAlt": "Fundo para dessecador",
-    "imageSource": "Lista de Vidrarias 2026, p. 24"
+    "imageSource": "Imagem fornecida pela Plena-Lab."
   },
   {
     "id": "vidrarias-garrafao-para-solucao",
@@ -5303,9 +5141,9 @@
     "optionCount": "5 opções",
     "availabilityLabel": "Capacidades e referências",
     "availabilitySummary": "4 L a 45 L",
-    "image": "assets/vidrarias/garrafao-para-solucao.webp",
-    "imageAlt": "Garrafão para solução",
-    "imageSource": "Lista de Vidrarias 2026, p. 24"
+    "image": "assets/vidrarias/garrafao-para-solucao.webp?v=20261204-garrafao-solucao",
+    "imageAlt": "Garrafão de vidro para solução, graduado, com marcação de 19 L",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-gral-de-vidro-sem-pistilo",
@@ -5532,9 +5370,9 @@
     "availabilitySummary": "30 mL a 180 mL",
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
     "storeUrl": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/pesa-filtro/pesa-filtro-forma-baixa-com-tampa-100ml",
-    "image": "assets/vidrarias/pesa-filtro-de-forma-baixa-com-tampa.webp",
-    "imageAlt": "Pesa-filtro de forma baixa com tampa",
-    "imageSource": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/pesa-filtro/pesa-filtro-forma-baixa-com-tampa-100ml"
+    "image": "assets/vidrarias/pesa-filtro-de-forma-baixa-com-tampa.webp?v=20261204-pesa-filtro-baixa",
+    "imageAlt": "Pesa-filtro de vidro de forma baixa com tampa e marcação 60/40",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-pesa-filtro-de-forma-media-com-tampa",
@@ -5572,9 +5410,9 @@
     "availabilitySummary": "6 mL a 740 mL",
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
     "storeUrl": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/pesa-filtro/pesa-filtro-forma-baixa-com-tampa-30ml",
-    "image": "assets/vidrarias/pesa-filtro-de-forma-media-com-tampa.webp",
-    "imageAlt": "Pesa-filtro de forma média com tampa",
-    "imageSource": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/pesa-filtro/pesa-filtro-forma-baixa-com-tampa-30ml"
+    "image": "assets/vidrarias/pesa-filtro-de-forma-media-com-tampa.webp?v=20261204-pesa-filtro-media",
+    "imageAlt": "Pesa-filtro de vidro de forma média com tampa e marcação 40/40",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-pesa-filtro-de-forma-alta-com-tampa",
@@ -5614,9 +5452,9 @@
     "availabilitySummary": "6 mL a 250 mL",
     "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
     "storeUrl": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/pesa-filtro/pesa-filtro-forma-alta-com-tampa",
-    "image": "assets/vidrarias/pesa-filtro-de-forma-alta-com-tampa.webp",
-    "imageAlt": "Pesa-filtro de forma alta com tampa",
-    "imageSource": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/pesa-filtro/pesa-filtro-forma-alta-com-tampa"
+    "image": "assets/vidrarias/pesa-filtro-de-forma-alta-com-tampa.webp?v=20261204-pesa-filtro-alta",
+    "imageAlt": "Pesa-filtro de vidro de forma alta com tampa e marcação 40/80",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-picnometro-gay-lussac-sem-termometro",
@@ -5718,9 +5556,9 @@
     "availabilityLabel": "Capacidades e referências",
     "availabilitySummary": "5 mL a 1.000 mL",
     "storeUrl": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/picnometro/picnometro-gay-lussac-sem-termometro-com-saida-lateral",
-    "image": "assets/vidrarias/picnometro-gay-lussac-com-saida-lateral-sem-termometro.webp",
-    "imageAlt": "Picnômetro Gay-Lussac com saída lateral, sem termômetro",
-    "imageSource": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/picnometro/picnometro-gay-lussac-sem-termometro-com-saida-lateral"
+    "image": "assets/vidrarias/picnometro-gay-lussac-com-saida-lateral-sem-termometro.webp?v=20261204-picnometro-lateral-sem-termometro",
+    "imageAlt": "Picnômetro Gay-Lussac de 100 mL com saída lateral, sem termômetro",
+    "imageSource": "Imagem fornecida pela Plena-Lab."
   },
   {
     "id": "vidrarias-picnometro-gay-lussac-com-saida-lateral-e-termometro",
@@ -5869,7 +5707,10 @@
     "range": "0,2 mL",
     "optionCount": "",
     "availabilityLabel": "Capacidades e referências",
-    "availabilitySummary": "0,2 mL"
+    "availabilitySummary": "0,2 mL",
+    "image": "assets/vidrarias/pipeta-de-brucelose.webp",
+    "imageAlt": "Pipeta de brucelose de vidro, 0,2 mL",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-pipeta-sorologica-graduada-de-esgotamento-total",
@@ -5976,7 +5817,10 @@
     "range": "1 mL a 50 mL",
     "optionCount": "9 opções",
     "availabilityLabel": "Capacidades e referências",
-    "availabilitySummary": "1 mL a 50 mL"
+    "availabilitySummary": "1 mL a 50 mL",
+    "image": "assets/vidrarias/pipeta-sorologica-graduada-de-mohr.webp",
+    "imageAlt": "Pipeta sorológica graduada de Mohr",
+    "imageSource": "Imagem fornecida pela Plena-Lab."
   },
   {
     "id": "vidrarias-pipeta-com-dois-bulbos-para-creme",
@@ -5999,9 +5843,9 @@
     "optionCount": "",
     "availabilityLabel": "Capacidades e referências",
     "availabilitySummary": "5 mL",
-    "image": "assets/vidrarias/pipeta-com-dois-bulbos-para-creme.webp",
-    "imageAlt": "Pipeta com dois bulbos para creme",
-    "imageSource": "Lista de Vidrarias 2026, p. 27"
+    "image": "assets/vidrarias/pipeta-com-dois-bulbos-para-creme.webp?v=20261204-pipeta-dois-bulbos-creme",
+    "imageAlt": "Pipeta de vidro com dois bulbos para creme, de 5 mL",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-pipeta-graduada-westergren-para-vhs",
@@ -6347,7 +6191,10 @@
     "optionCount": "7 opções",
     "availabilityLabel": "Capacidades e referências",
     "availabilitySummary": "5 mL a 100 mL",
-    "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda."
+    "variantNote": "Consulte a equipe para outras medidas ou configurações sob encomenda.",
+    "image": "assets/vidrarias/pipeta-volumetrica-com-capilaridade-para-solo.webp",
+    "imageAlt": "Pipeta volumétrica com capilaridade para solo",
+    "imageSource": "Imagem fornecida pela Plena-Lab."
   },
   {
     "id": "vidrarias-pipeta-kipp-bico-de-papagaio-simples",
@@ -6856,9 +6703,9 @@
     "availabilityLabel": "Capacidades e referências",
     "availabilitySummary": "10 mL a 2.000 mL",
     "storeUrl": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/proveta-graduada/base-poli/proveta-graduada-de-vidro-base-de-poli-e-rolha-de-vidro",
-    "image": "assets/vidrarias/proveta-com-base-de-polipropileno-e-rolha-de-vidro.webp",
-    "imageAlt": "Proveta com base de polipropileno e rolha de vidro",
-    "imageSource": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/proveta-graduada/base-poli/proveta-graduada-de-vidro-base-de-poli-e-rolha-de-vidro"
+    "image": "assets/vidrarias/proveta-com-base-de-polipropileno-e-rolha-de-vidro.webp?v=20261204-proveta-base-pp-rolha-vidro",
+    "imageAlt": "Proveta de 100 mL com base vermelha de polipropileno e rolha de vidro",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-proveta-classe-a-com-base-de-polipropileno-e-rolha-de-vidro",
@@ -7078,7 +6925,10 @@
     "range": "280 mL a 1.000 mL",
     "optionCount": "3 opções",
     "availabilityLabel": "Capacidades e referências",
-    "availabilitySummary": "280 mL a 1.000 mL"
+    "availabilitySummary": "280 mL a 1.000 mL",
+    "image": "assets/vidrarias/proveta-pluviometrica-graduada.webp",
+    "imageAlt": "Proveta pluviométrica de vidro com graduação em milímetros e base redonda",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-pulverizador-de-vidro-com-frasco-erlenmeyer",
@@ -7150,9 +7000,9 @@
     "optionCount": "6 opções",
     "availabilityLabel": "Juntas e referências",
     "availabilitySummary": "Juntas variadas",
-    "image": "assets/vidrarias/rolha-de-vidro-octogonal.webp",
+    "image": "assets/vidrarias/rolha-de-vidro-octogonal.webp?v=20261204-rolha-vidro-octogonal",
     "imageAlt": "Rolha de vidro octogonal",
-    "imageSource": "Lista de Vidrarias 2026, p. 34"
+    "imageSource": "Imagem fornecida pela Plena-Lab."
   },
   {
     "id": "vidrarias-rolha-de-vidro-tipo-moeda",
@@ -7186,9 +7036,9 @@
     "optionCount": "7 opções",
     "availabilityLabel": "Juntas e referências",
     "availabilitySummary": "Juntas variadas",
-    "image": "assets/vidrarias/rolha-de-vidro-tipo-moeda.webp",
+    "image": "assets/vidrarias/rolha-de-vidro-tipo-moeda.webp?v=20261204-rolha-vidro-moeda",
     "imageAlt": "Rolha de vidro tipo moeda",
-    "imageSource": "Lista de Vidrarias 2026, p. 34"
+    "imageSource": "Imagem fornecida pela Plena-Lab."
   },
   {
     "id": "vidrarias-rolha-de-vidro-tipo-moeda-para-frasco-bod",
@@ -7426,7 +7276,10 @@
     "range": "Graduação em âmbar",
     "optionCount": "",
     "availabilityLabel": "Medidas e referências",
-    "availabilitySummary": "Graduação em âmbar"
+    "availabilitySummary": "Graduação em âmbar",
+    "image": "assets/vidrarias/tubo-de-wintrobe-graduado-em-ambar.webp",
+    "imageAlt": "Tubo de vidro de Wintrobe com escala graduada em âmbar",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-tubo-de-centrifuga-conico-graduado",
@@ -7514,9 +7367,9 @@
     "availabilityLabel": "Capacidades e referências",
     "availabilitySummary": "25 mL a 100 mL",
     "storeUrl": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/tubo-nesller/tubo-nesller-forma-baixa-com-1-traco",
-    "image": "assets/vidrarias/tubo-de-nessler-de-forma-baixa-com-um-traco.webp",
-    "imageAlt": "Tubo de Nessler de forma baixa com um traço",
-    "imageSource": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/tubo-nesller/tubo-nesller-forma-baixa-com-1-traco"
+    "image": "assets/vidrarias/tubo-de-nessler-de-forma-baixa-com-um-traco.webp?v=20261204-nessler-baixa-um-traco",
+    "imageAlt": "Tubo de Nessler de forma baixa com um traço, de 50 mL",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-tubo-de-nessler-de-forma-baixa-com-dois-tracos",
@@ -7548,9 +7401,9 @@
     "availabilityLabel": "Capacidades e referências",
     "availabilitySummary": "25 mL a 100 mL",
     "storeUrl": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/tubo-nesller/tubo-nesller-forma-baixa-com-2-tracos",
-    "image": "assets/vidrarias/tubo-de-nessler-de-forma-baixa-com-dois-tracos.webp",
-    "imageAlt": "Tubo de Nessler de forma baixa com dois traços",
-    "imageSource": "https://www.lojaplenalab.com.br/vidraria-para-laboratorio/tubo-nesller/tubo-nesller-forma-baixa-com-2-tracos"
+    "image": "assets/vidrarias/tubo-de-nessler-de-forma-baixa-com-dois-tracos.webp?v=20261204-nessler-baixa-dois-tracos",
+    "imageAlt": "Tubo de Nessler de forma baixa com dois traços, de 25 mL",
+    "imageSource": "Imagem fornecida pela Plena-Lab, com retoque localizado."
   },
   {
     "id": "vidrarias-tubo-de-nessler-de-forma-alta-com-um-traco",
@@ -7724,9 +7577,9 @@
     "availabilityLabel": "Juntas e referências",
     "availabilitySummary": "Junta 24/40 e Junta 29/42",
     "storeUrl": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/tubo-adaptador/tubo-adaptador-em-ang-105-e-saida-p-vacuo-juntas",
-    "image": "assets/vidrarias/tubo-adaptador-de-105-com-saida-para-vacuo.webp",
+    "image": "assets/vidrarias/tubo-adaptador-de-105-com-saida-para-vacuo.webp?v=20261204-adaptador-105-vacuo",
     "imageAlt": "Tubo adaptador de 105° com saída para vácuo",
-    "imageSource": "https://www.lojaplenalab.com.br/vidrarias-para-laboratorios/tubo-adaptador/tubo-adaptador-em-ang-105-e-saida-p-vacuo-juntas"
+    "imageSource": "Imagem fornecida pela Plena-Lab."
   },
   {
     "id": "vidrarias-tubo-adaptador-reto-com-saida-para-vacuo",

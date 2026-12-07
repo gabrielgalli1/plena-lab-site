@@ -8,14 +8,22 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-plena-lab.png?v=3"><script src="/favicon.js" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261201-mascote-site"><link rel="stylesheet" href="produtos.css?v=20261202-banner">
-  <link rel="stylesheet" href="produto-detalhe.css?v=20261202-busca">
+  <link rel="stylesheet" href="styles.css?v=20261201-mascote-site"><link rel="stylesheet" href="produtos.css?v=20261207-entrada-produtos">
+  <link rel="stylesheet" href="produto-detalhe.css?v=20261202-rolha">
 </head>
 <body id="topo" class="products-page"><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-header" data-header><div class="container nav-shell"><a class="brand" href="index.html" aria-label="Plena-Lab — página inicial"><img src="assets/logo-plenalab-cabecalho.png" width="384" height="160" alt="Plena-Lab"></a><nav class="desktop-nav" aria-label="Navegação principal"><a href="sobre.html">A Plena-Lab</a><a href="produtos.html">Produtos</a><a href="catalogo.html">Catálogo</a><a href="revendedores.php">Revendedores</a><a href="contato.html">Contato</a></nav><div class="nav-actions"><a class="store-link" href="https://www.lojaplenalab.com.br/" target="_blank" rel="noopener">Acessar loja ↗</a><button class="menu-trigger" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button></div></div><div class="mobile-panel" id="mobile-menu" aria-hidden="true" inert><nav><a href="index.html">Início</a><a href="sobre.html">A Plena-Lab</a><a href="produtos.html">Produtos</a><a href="catalogo.html">Catálogo</a><a href="revendedores.php">Revendedores</a><a href="contato.html">Contato</a></nav><a class="button button-primary" href="https://www.lojaplenalab.com.br/" target="_blank" rel="noopener">Acessar loja virtual</a></div></header>
 <main id="conteudo">
-  <section class="page-hero"><div class="container page-hero-grid"><div><p class="kicker">Produtos e categorias</p><h1 class="reveal">O ponto de partida para cada rotina.</h1></div><p class="lede">Conheça nossas linhas de produtos e encontre opções para a rotina do seu laboratório. Explore as categorias e consulte os detalhes de cada item.</p></div></section>
-  <figure class="page-image container">
+  <section class="page-hero">
+    <div class="container page-hero-grid">
+      <div class="reveal">
+        <p class="kicker">Produtos e categorias</p>
+        <h1>O ponto de partida para cada rotina.</h1>
+      </div>
+      <p class="lede reveal">Conheça nossas linhas de produtos e encontre opções para a rotina do seu laboratório. Explore as categorias e consulte os detalhes de cada item.</p>
+    </div>
+  </section>
+  <figure class="page-image container reveal">
     <picture>
       <source media="(max-width: 600px)" srcset="assets/portfolio-produtos-mobile.webp?v=20261202-espatula" width="960" height="640">
       <img src="assets/portfolio-produtos.webp?v=20261202-espatula" width="1680" height="720" fetchpriority="high" decoding="async" alt="Bancada com vidrarias Plena-Lab, moinho de porcelana, espátula dupla de inox e outros materiais de laboratório.">
@@ -40,7 +48,7 @@
                 <option value="">Todas as famílias</option>
                 <option value="alcas-e-aparelhos">Alças e aparelhos</option>
                 <option value="baloes">Balões</option>
-                <option value="bequeres">Béqueres</option>
+                <option value="bequeres">Beckers</option>
                 <option value="buretas">Buretas e microburetas</option>
                 <option value="butirometros-e-calices">Butirômetros e cálices</option>
                 <option value="colunas-e-condensadores">Colunas e condensadores</option>
@@ -63,7 +71,6 @@
               <label for="capacidade-vidrarias">Capacidade</label>
               <select id="capacidade-vidrarias" name="capacidade"><option value="">Todas as capacidades</option></select>
             </div>
-            <label class="catalog-class-filter" data-glass-class hidden><input type="checkbox" name="classe" value="A"> Somente Classe A</label>
           </form>
         </div>
         <div class="catalog-results-header">
@@ -81,7 +88,7 @@
             <article class="category-tile category-tile--featured" data-category-tile="vidrarias">
               <a href="produtos.html?tipo=vidrarias#resultados-produtos" data-open-category="vidrarias">
                 <span class="category-tile-image"><img src="assets/categorias/vidrarias-bancada.webp" width="1000" height="375" alt="" decoding="async"></span>
-                <div class="category-tile-content"><div class="category-tile-text"><h3>Vidrarias</h3><p>Béqueres, balões, pipetas e provetas</p></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div>
+                <div class="category-tile-content"><div class="category-tile-text"><h3>Vidrarias</h3><p>Beckers, balões, pipetas e provetas</p></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div>
               </a>
             </article>
             <article class="category-tile" data-category-tile="certificados">
@@ -149,37 +156,43 @@
         <div class="catalog-groups" data-product-groups hidden>
           <div class="catalog-line" data-global-results-view hidden><div class="catalog-items" data-global-results></div></div>
           <section class="catalog-category-group catalog-line" data-category-group="vidrarias" hidden aria-labelledby="categoria-vidrarias">
-<div class="catalog-group-heading"><h2 id="categoria-vidrarias">Vidrarias</h2><p data-group-count>243 itens</p></div>
+<div class="catalog-group-heading"><h2 id="categoria-vidrarias">Vidrarias</h2><p data-group-count>238 itens</p></div>
 <div class="catalog-items"></div>
 </section>
-          <section class="catalog-category-group" data-category-group="certificados" hidden aria-labelledby="categoria-certificados"><div class="catalog-group-heading"><h2 id="categoria-certificados">CERTIFICADOS</h2><p data-group-count>3 itens</p></div><div class="catalog-items"><article class="catalog-item" data-catalog-item="certificados-certificacao-de-balao-volumetrico">
-      <a class="catalog-item-media enhanced-only" href="#produto=certificados-certificacao-de-balao-volumetrico" aria-label="Ver detalhes de Certificação de balão volumétrico, Certificados"><div class="product-media-placeholder" aria-hidden="true"><svg class="product-line-icon" aria-hidden="true" focusable="false"><use href="assets/icones-produtos.svg#certificado"/></svg><span>Imagem em breve</span></div></a>
-      <div class="basic-only"><div class="product-media-placeholder" aria-hidden="true"><svg class="product-line-icon" aria-hidden="true" focusable="false"><use href="assets/icones-produtos.svg#certificado"/></svg><span>Imagem em breve</span></div></div>
-      <div class="catalog-item-copy"><h3><a class="catalog-product-name" href="#produto=certificados-certificacao-de-balao-volumetrico">Certificação de balão volumétrico</a></h3><p class="catalog-item-subtitle">Certificados</p>
-      <p class="catalog-item-range">2 opções disponíveis</p><p class="catalog-item-count">2 opções</p>
-      <a class="catalog-detail-link enhanced-only" href="#produto=certificados-certificacao-de-balao-volumetrico" aria-label="Ver detalhes de Certificação de balão volumétrico, Certificados">Ver detalhes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <details class="product-capacity-fallback"><summary>Faixas atendidas</summary><p>BALÃO VOLUMETRICO 1ML A 500ML; BALÃO VOLUMETRICO 1000ML A 2000ML.</p></details>
-      </div></article><article class="catalog-item" data-catalog-item="certificados-certificacao-de-frasco-b-o-d">
-      <a class="catalog-item-media enhanced-only" href="#produto=certificados-certificacao-de-frasco-b-o-d" aria-label="Ver detalhes de Certificação de frasco b.o.d., Certificados"><div class="product-media-placeholder" aria-hidden="true"><svg class="product-line-icon" aria-hidden="true" focusable="false"><use href="assets/icones-produtos.svg#certificado"/></svg><span>Imagem em breve</span></div></a>
-      <div class="basic-only"><div class="product-media-placeholder" aria-hidden="true"><svg class="product-line-icon" aria-hidden="true" focusable="false"><use href="assets/icones-produtos.svg#certificado"/></svg><span>Imagem em breve</span></div></div>
-      <div class="catalog-item-copy"><h3><a class="catalog-product-name" href="#produto=certificados-certificacao-de-frasco-b-o-d">Certificação de frasco b.o.d.</a></h3><p class="catalog-item-subtitle">Certificados</p>
-      <p class="catalog-item-range">FRASCO B.O.D</p><p class="catalog-item-count">1 opções</p>
-      <a class="catalog-detail-link enhanced-only" href="#produto=certificados-certificacao-de-frasco-b-o-d" aria-label="Ver detalhes de Certificação de frasco b.o.d., Certificados">Ver detalhes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <details class="product-capacity-fallback"><summary>Faixas atendidas</summary><p>FRASCO B.O.D.</p></details>
-      </div></article><article class="catalog-item" data-catalog-item="certificados-certificacao-de-bequer-graduado">
-      <a class="catalog-item-media enhanced-only" href="#produto=certificados-certificacao-de-bequer-graduado" aria-label="Ver detalhes de Certificação de béquer graduado, Certificados"><div class="product-media-placeholder" aria-hidden="true"><svg class="product-line-icon" aria-hidden="true" focusable="false"><use href="assets/icones-produtos.svg#certificado"/></svg><span>Imagem em breve</span></div></a>
-      <div class="basic-only"><div class="product-media-placeholder" aria-hidden="true"><svg class="product-line-icon" aria-hidden="true" focusable="false"><use href="assets/icones-produtos.svg#certificado"/></svg><span>Imagem em breve</span></div></div>
-      <div class="catalog-item-copy"><h3><a class="catalog-product-name" href="#produto=certificados-certificacao-de-bequer-graduado">Certificação de béquer graduado</a></h3><p class="catalog-item-subtitle">Certificados</p>
-      <p class="catalog-item-range">3 opções disponíveis</p><p class="catalog-item-count">3 opções</p>
-      <a class="catalog-detail-link enhanced-only" href="#produto=certificados-certificacao-de-bequer-graduado" aria-label="Ver detalhes de Certificação de béquer graduado, Certificados">Ver detalhes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <details class="product-capacity-fallback"><summary>Faixas atendidas</summary><p>BECKER GRADUADO BAIXA /ALTA 1 ML ATÉ 1000ML; BECKER GRADUADO 2000 ML  ATE 3000ML; BECKER GRADUADO 4000 ML  ATE 5000ML.</p></details>
-      </div></article></div></section>
+          <section class="catalog-category-group catalog-certificates-group" data-category-group="certificados" hidden aria-labelledby="categoria-certificados">
+            <div class="catalog-group-heading"><h2 id="categoria-certificados">Certificados</h2><p data-group-count>2 itens</p></div>
+            <div class="catalog-items">
+              <article class="catalog-item catalog-certificate-card" data-catalog-item="certificados-certificacao-selo-rbc">
+                <figure class="certificate-art certificate-art--selo" role="img" aria-label="Certificado de calibração da LRM com símbolo de acreditação CAL 0579">
+                  <span class="certificate-art-sheet"><img src="assets/certificacao-selo-rbc.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async"></span>
+                  <span class="certificate-art-mark"><img src="assets/certificacao-selo-rbc.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async"></span>
+                </figure>
+                <div class="catalog-certificate-copy">
+                  <h3>Certificação Selo RBC</h3>
+                  <p class="catalog-certificate-description">Certificado de calibração emitido por um laboratório acreditado pela Cgcre do Inmetro para o serviço realizado. O documento traz o símbolo de acreditação.</p>
+                  <p class="catalog-certificate-examples"><strong>Exemplos de vidrarias</strong> Balões volumétricos, buretas, pipetas, provetas e beckers graduados.</p>
+                  <a class="catalog-detail-link enhanced-only" href="#produto=certificados-certificacao-selo-rbc" aria-label="Ver ficha de Certificação Selo RBC">Ver ficha <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+              </article>
+              <article class="catalog-item catalog-certificate-card" data-catalog-item="certificados-certificacao-rastreavel-rbc">
+                <figure class="certificate-art certificate-art--rastreavel" role="img" aria-label="Certificado de calibração rastreável com cabeçalho da Plena-Lab">
+                  <span class="certificate-art-sheet"><img src="assets/certificacao-rastreavel-rbc.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async"></span>
+                </figure>
+                <div class="catalog-certificate-copy">
+                  <h3>Certificação Rastreável RBC</h3>
+                  <p class="catalog-certificate-description">Certificado de calibração que documenta a rastreabilidade das medições a padrões de referência por meio de uma cadeia de calibrações ligada à Rede Brasileira de Calibração (RBC).</p>
+                  <p class="catalog-certificate-examples"><strong>Exemplos de vidrarias</strong> Balões volumétricos, buretas, pipetas, provetas e beckers graduados.</p>
+                  <a class="catalog-detail-link enhanced-only" href="#produto=certificados-certificacao-rastreavel-rbc" aria-label="Ver ficha de Certificação Rastreável RBC">Ver ficha <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+              </article>
+            </div>
+          </section>
           <section class="catalog-category-group catalog-line" data-category-group="porcelanas" hidden aria-labelledby="categoria-porcelanas">
 <div class="catalog-group-heading"><h2 id="categoria-porcelanas">Porcelanas</h2><p data-group-count>30 itens</p></div>
 <div class="catalog-items"></div>
 </section>
           <section class="catalog-category-group catalog-line" data-category-group="ferragens" hidden aria-labelledby="categoria-ferragens">
-<div class="catalog-group-heading"><h2 id="categoria-ferragens">Ferragens</h2><p data-group-count>70 itens</p></div>
+<div class="catalog-group-heading"><h2 id="categoria-ferragens">Ferragens</h2><p data-group-count>67 itens</p></div>
 <div class="catalog-items"></div>
 </section>
           <section class="catalog-category-group catalog-line" data-category-group="material-em-aco-inox" hidden aria-labelledby="categoria-material-em-aco-inox">
@@ -187,15 +200,15 @@
 <div class="catalog-items"></div>
 </section>
           <section class="catalog-category-group catalog-line" data-category-group="material-em-poli" hidden aria-labelledby="categoria-material-em-poli">
-<div class="catalog-group-heading"><h2 id="categoria-material-em-poli">Material em poli</h2><p data-group-count>94 itens</p></div>
+<div class="catalog-group-heading"><h2 id="categoria-material-em-poli">Material em poli</h2><p data-group-count>65 itens</p></div>
 <div class="catalog-items"></div>
 </section>
           <section class="catalog-category-group catalog-line" data-category-group="acessorios" hidden aria-labelledby="categoria-acessorios">
-<div class="catalog-group-heading"><h2 id="categoria-acessorios">Acessórios</h2><p data-group-count>28 itens</p></div>
+<div class="catalog-group-heading"><h2 id="categoria-acessorios">Acessórios</h2><p data-group-count>26 itens</p></div>
 <div class="catalog-items"></div>
 </section>
           <section class="catalog-category-group catalog-line" data-category-group="rolhas-de-borracha-e-silicone" hidden aria-labelledby="categoria-rolhas-de-borracha-e-silicone">
-<div class="catalog-group-heading"><h2 id="categoria-rolhas-de-borracha-e-silicone">Rolhas</h2><p data-group-count>4 itens</p></div>
+<div class="catalog-group-heading"><h2 id="categoria-rolhas-de-borracha-e-silicone">Rolhas</h2><p data-group-count>3 itens</p></div>
 <div class="catalog-items"></div>
 </section>
           <section class="catalog-category-group catalog-line" data-category-group="equipamentos-em-pp" hidden aria-labelledby="categoria-equipamentos-em-pp">
@@ -210,6 +223,9 @@
 <div class="catalog-group-heading"><h2 id="categoria-papel-filtro-e-cartuchos-de-extracao">Papel filtro</h2><p data-group-count>3 itens</p></div>
 <div class="catalog-items"></div>
 </section>
+        </div>
+        <div class="catalog-more" data-catalog-more hidden>
+          <button class="button button-quiet" type="button">Mostrar mais produtos</button>
         </div>
         <div class="catalog-empty" data-catalog-empty hidden>
           <h3>Nenhum produto encontrado.</h3>
@@ -248,28 +264,34 @@
       </template>
       <section class="catalog-detail-view" data-catalog-detail-view aria-label="Detalhes do produto" hidden>
         <button class="catalog-back" data-catalog-back type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>Voltar aos produtos</button>
-        <article class="catalog-product-detail" data-product-detail="certificados-certificacao-de-balao-volumetrico" hidden>
-      <div class="detail-media"><div class="product-media-placeholder" aria-hidden="true"><svg class="product-line-icon" aria-hidden="true" focusable="false"><use href="assets/icones-produtos.svg#certificado"/></svg><span>Imagem em breve</span></div></div>
-      <div class="detail-copy"><a class="detail-category-link" href="produtos.html?tipo=certificados">Certificados</a><h1 tabindex="-1" id="titulo-certificados-certificacao-de-balao-volumetrico">Certificação de balão volumétrico</h1><p class="detail-description">Serviço de certificação para balões volumétricos. Consulte nossa equipe para definir a faixa de volume e a documentação necessária para sua rotina.</p>
-      <dl class="product-specifications"><div><dt>Serviço</dt><dd>Certificação sob consulta</dd></div></dl>
-      <section class="product-availability"><h3>Faixas atendidas</h3><p>BALÃO VOLUMETRICO 1ML A 500ML; BALÃO VOLUMETRICO 1000ML A 2000ML.</p></section>
-
-      <a class="button button-primary product-inquiry" data-product-inquiry href="https://wa.me/5511947092039" target="_blank" rel="noopener">Consultar disponibilidade <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <p class="product-availability-note">Nossa equipe ajuda você a escolher o modelo adequado à sua rotina.</p></div></article><article class="catalog-product-detail" data-product-detail="certificados-certificacao-de-frasco-b-o-d" hidden>
-      <div class="detail-media"><div class="product-media-placeholder" aria-hidden="true"><svg class="product-line-icon" aria-hidden="true" focusable="false"><use href="assets/icones-produtos.svg#certificado"/></svg><span>Imagem em breve</span></div></div>
-      <div class="detail-copy"><a class="detail-category-link" href="produtos.html?tipo=certificados">Certificados</a><h1 tabindex="-1" id="titulo-certificados-certificacao-de-frasco-b-o-d">Certificação de frasco b.o.d.</h1><p class="detail-description">Serviço de certificação para frascos B.O.D. Consulte nossa equipe sobre as opções de certificação e a documentação aplicável ao seu processo.</p>
-      <dl class="product-specifications"><div><dt>Serviço</dt><dd>Certificação sob consulta</dd></div></dl>
-      <section class="product-availability"><h3>Faixas atendidas</h3><p>FRASCO B.O.D.</p></section>
-
-      <a class="button button-primary product-inquiry" data-product-inquiry href="https://wa.me/5511947092039" target="_blank" rel="noopener">Consultar disponibilidade <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <p class="product-availability-note">Nossa equipe ajuda você a escolher o modelo adequado à sua rotina.</p></div></article><article class="catalog-product-detail" data-product-detail="certificados-certificacao-de-bequer-graduado" hidden>
-      <div class="detail-media"><div class="product-media-placeholder" aria-hidden="true"><svg class="product-line-icon" aria-hidden="true" focusable="false"><use href="assets/icones-produtos.svg#certificado"/></svg><span>Imagem em breve</span></div></div>
-      <div class="detail-copy"><a class="detail-category-link" href="produtos.html?tipo=certificados">Certificados</a><h1 tabindex="-1" id="titulo-certificados-certificacao-de-bequer-graduado">Certificação de béquer graduado</h1><p class="detail-description">Serviço de certificação para béqueres graduados. Nossa equipe orienta sobre a faixa de capacidade e as condições para solicitação do serviço.</p>
-      <dl class="product-specifications"><div><dt>Serviço</dt><dd>Certificação sob consulta</dd></div></dl>
-      <section class="product-availability"><h3>Faixas atendidas</h3><p>BECKER GRADUADO BAIXA /ALTA 1 ML ATÉ 1000ML; BECKER GRADUADO 2000 ML  ATE 3000ML; BECKER GRADUADO 4000 ML  ATE 5000ML.</p></section>
-
-      <a class="button button-primary product-inquiry" data-product-inquiry href="https://wa.me/5511947092039" target="_blank" rel="noopener">Consultar disponibilidade <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <p class="product-availability-note">Nossa equipe ajuda você a escolher o modelo adequado à sua rotina.</p></div></article><article class="catalog-product-detail product-detail-preview" data-product-detail data-catalog-line-detail aria-labelledby="titulo-produto-detalhado" hidden>
+        <article class="catalog-product-detail catalog-certificate-detail" data-product-detail="certificados-certificacao-selo-rbc" aria-labelledby="titulo-certificados-certificacao-selo-rbc" hidden>
+          <figure class="certificate-art certificate-art--selo" role="img" aria-label="Certificado de calibração da LRM com símbolo de acreditação CAL 0579">
+            <span class="certificate-art-sheet"><img src="assets/certificacao-selo-rbc.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async"></span>
+            <span class="certificate-art-mark"><img src="assets/certificacao-selo-rbc.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async"></span>
+          </figure>
+          <div class="detail-copy">
+            <a class="detail-category-link" href="produtos.html?tipo=certificados#resultados-produtos">Certificados</a>
+            <h1 tabindex="-1" id="titulo-certificados-certificacao-selo-rbc">Certificação Selo RBC</h1>
+            <p class="detail-description">Certificado de calibração emitido por um laboratório acreditado pela Cgcre do Inmetro para o serviço realizado. O documento traz o símbolo de acreditação.</p>
+            <p class="detail-description"><strong>Exemplos de vidrarias</strong> Balões volumétricos, buretas, pipetas, provetas e beckers graduados.</p>
+            <p class="product-availability-note">Informe o modelo e a capacidade da vidraria para confirmar a disponibilidade do serviço.</p>
+            <a class="button button-primary product-inquiry" data-product-inquiry="Olá! Gostaria de consultar a calibração com Certificação Selo RBC. Vidraria e capacidade:" href="https://wa.me/5511947092039" target="_blank" rel="noopener">Consultar pelo WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="catalog-product-detail catalog-certificate-detail" data-product-detail="certificados-certificacao-rastreavel-rbc" aria-labelledby="titulo-certificados-certificacao-rastreavel-rbc" hidden>
+          <figure class="certificate-art certificate-art--rastreavel" role="img" aria-label="Certificado de calibração rastreável com cabeçalho da Plena-Lab">
+            <span class="certificate-art-sheet"><img src="assets/certificacao-rastreavel-rbc.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async"></span>
+          </figure>
+          <div class="detail-copy">
+            <a class="detail-category-link" href="produtos.html?tipo=certificados#resultados-produtos">Certificados</a>
+            <h1 tabindex="-1" id="titulo-certificados-certificacao-rastreavel-rbc">Certificação Rastreável RBC</h1>
+            <p class="detail-description">Certificado de calibração que documenta a rastreabilidade das medições a padrões de referência por meio de uma cadeia de calibrações ligada à Rede Brasileira de Calibração (RBC).</p>
+            <p class="detail-description"><strong>Exemplos de vidrarias</strong> Balões volumétricos, buretas, pipetas, provetas e beckers graduados.</p>
+            <p class="product-availability-note">Informe o modelo e a capacidade da vidraria para confirmar a disponibilidade do serviço.</p>
+            <a class="button button-primary product-inquiry" data-product-inquiry="Olá! Gostaria de consultar a calibração com Certificação Rastreável RBC. Vidraria e capacidade:" href="https://wa.me/5511947092039" target="_blank" rel="noopener">Consultar pelo WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="catalog-product-detail product-detail-preview" data-product-detail data-catalog-line-detail aria-labelledby="titulo-produto-detalhado" hidden>
           <div class="detail-intro">
             <header class="detail-heading">
               <a class="detail-category-link" data-detail-category href="produtos.html?tipo=porcelanas">Porcelanas</a>
@@ -285,6 +307,7 @@
               <img data-detail-image alt="" decoding="async">
               <span class="product-photo-unavailable" data-detail-photo-placeholder hidden>Foto sob consulta</span>
             </div>
+            <div class="detail-photo-options" data-detail-photo-options role="group" aria-label="Fotos do produto" hidden></div>
             <figcaption data-detail-image-caption hidden></figcaption>
           </figure>
           <details class="detail-capacity">
@@ -415,5 +438,5 @@
     </div>
   </div>
 </footer>
-<script src="app.js?v=20261201-mascote-site"></script><script src="produtos.js?v=20261130-desempenho"></script>
+<script src="app.js?v=20261201-mascote-site"></script><script src="produtos.js?v=20261204-lista-leve"></script>
 </body></html>

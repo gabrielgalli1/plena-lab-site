@@ -370,3 +370,11 @@
 
 - Novo banner com peças do catálogo e composições próprias para desktop e celular.
 - A ajuda com a busca aparece quando nenhum produto é encontrado. As fichas oferecem consulta sobre o item pelo WhatsApp.
+
+## 07/12/2026 — Revisão do site e materiais de revenda
+
+- Atualizadas as fotos, os nomes e a seleção de itens das categorias de Produtos. A busca ocupa a largura da grade, e a categoria Certificados reúne as duas opções de calibração.
+- Revisados os banners e textos da página inicial e do Catálogo, com novas imagens para o Portfólio e a fabricação especial.
+- Atualizada a apresentação dos canais de Contato, incluindo os três telefones comerciais e o atalho para a loja virtual.
+- Renovada a apresentação de Revendedores, com novas fotos, acesso ajustado e doze miniaturas dos PDFs baseadas nos produtos.
+- Na área reservada, o aviso de login recebe foco, o quadro do Excel ficou mais compacto no celular e o atalho de pedidos abre o WhatsApp com a mensagem preenchida.

@@ -3,7 +3,7 @@
     "id": "rolhas-de-borracha-e-silicone-rolha-de-borracha-numerada",
     "type": "rolhas-de-borracha-e-silicone",
     "category": "Rolhas",
-    "name": "Rolha de borracha numerada",
+    "name": "Rolha de borracha",
     "subtitle": "Rolhas de borracha e silicone",
     "description": "Rolha cônica de borracha para vedação de recipientes de laboratório. Confira o diâmetro superior, o diâmetro inferior e o comprimento para escolher o tamanho.",
     "sourceName": "Rolha de borracha numerada",
@@ -39,9 +39,12 @@
     "availabilityLabel": "Dimensões e referências",
     "availabilitySummary": "Nº 1 a 16",
     "storeUrl": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/rolha-de-borracha-plenalab",
-    "image": "assets/rolhas/rolha-de-borracha-numerada.webp",
-    "imageAlt": "Rolha de borracha numerada",
-    "imageSource": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/rolha-de-borracha-plenalab",
+    "image": "assets/rolhas/rolha-de-borracha-numerada.webp?v=20261202",
+    "imageAlt": "Rolha de borracha em pé",
+    "additionalImages": [
+      { "src": "assets/rolhas/rolha-de-borracha-lateral.webp", "alt": "Rolha de borracha deitada" }
+    ],
+    "imageSource": "Fotos fornecidas pela Plena-Lab.",
     "variantNote": "Confirme a unidade das dimensões com nossa equipe."
   },
   {
@@ -79,7 +82,7 @@
     "id": "rolhas-de-borracha-e-silicone-rolha-de-silicone-numerada",
     "type": "rolhas-de-borracha-e-silicone",
     "category": "Rolhas",
-    "name": "Rolha de silicone numerada",
+    "name": "Rolha de silicone",
     "subtitle": "Rolhas de borracha e silicone",
     "description": "Rolha cônica de silicone para vedação de recipientes de laboratório. Confira o diâmetro superior, o diâmetro inferior e o comprimento para escolher o tamanho.",
     "sourceName": "Rolha de silicone numerada",
@@ -115,36 +118,12 @@
     "availabilityLabel": "Dimensões e referências",
     "availabilitySummary": "Nº 1 a 16",
     "storeUrl": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/rolha-de-borracha-nr-14-diam-sup-52-diam-inf-45-comp-52",
-    "image": "assets/rolhas/rolha-de-silicone-numerada.webp",
-    "imageAlt": "Rolha de silicone numerada",
-    "imageSource": "https://www.lojaplenalab.com.br/rolha/rolhas-de-borracha/rolha-de-borracha-nr-14-diam-sup-52-diam-inf-45-comp-52",
+    "image": "assets/rolhas/rolha-de-silicone-numerada.webp?v=20261202-silicone",
+    "imageAlt": "Rolha de silicone em pé",
+    "additionalImages": [
+      { "src": "assets/rolhas/rolha-de-silicone-lateral.webp", "alt": "Vista lateral ilustrativa da rolha de silicone" }
+    ],
+    "imageSource": "Foto principal fornecida pela Plena-Lab. Vista lateral ilustrativa.",
     "variantNote": "Confirme a unidade das dimensões com nossa equipe."
-  },
-  {
-    "id": "rolhas-de-borracha-e-silicone-alonga-para-kitazato-em-silicone",
-    "type": "rolhas-de-borracha-e-silicone",
-    "category": "Rolhas",
-    "name": "Alonga para Kitazato em silicone",
-    "subtitle": "Rolhas de borracha e silicone",
-    "description": "Adaptador de silicone para montagens de filtração com frascos Kitazato. Escolha entre as medidas de 50 e 57 mm.",
-    "sourceName": "Alonga para Kitazato em silicone",
-    "aliases": [
-      "Rolhas",
-      "Kitasato"
-    ],
-    "features": [
-      [
-        "Material",
-        "Silicone"
-      ]
-    ],
-    "variants": [
-      { "capacity": "50 mm", "reference": "PL547AS" },
-      { "capacity": "57 mm", "reference": "PL547AS" }
-    ],
-    "range": "50 mm e 57 mm",
-    "optionCount": "2 opções",
-    "availabilityLabel": "Medidas e referências",
-    "availabilitySummary": "50 mm e 57 mm"
   }
 ]

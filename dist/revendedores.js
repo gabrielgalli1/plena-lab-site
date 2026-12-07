@@ -15,7 +15,6 @@
       const field = document.getElementById(toggle.getAttribute('aria-controls'));
       const show = field.type === 'password';
       field.type = show ? 'text' : 'password';
-      toggle.textContent = show ? 'Ocultar' : 'Mostrar';
       toggle.setAttribute('aria-pressed', String(show));
     });
   }

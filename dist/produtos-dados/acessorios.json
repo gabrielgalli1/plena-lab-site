@@ -44,78 +44,6 @@
     "imageCaption": "Foto de referência na cor vermelha."
   },
   {
-    "id": "acessorios-barras-magneticas-cilindricas",
-    "type": "acessorios",
-    "category": "Acessórios",
-    "name": "Barra magnética cilíndrica sem anel",
-    "subtitle": "Acessórios",
-    "description": "Barra magnética lisa para agitação de líquidos. Escolha a medida conforme o recipiente.",
-    "sourceName": "Barra magnética cilíndrica sem anel",
-    "aliases": [
-      "PL2500",
-      "Barra magnética lisa"
-    ],
-    "features": [
-      [
-        "Modelo na lista",
-        "PL2500"
-      ],
-      [
-        "Disponibilidade",
-        "Sob consulta"
-      ]
-    ],
-    "variants": [
-      { "capacity": "7 × 25 mm" },
-      { "capacity": "7 × 30 mm" },
-      { "capacity": "7 × 40 mm" },
-      { "capacity": "7 × 50 mm" }
-    ],
-    "range": "7 × 25 mm a 7 × 50 mm",
-    "optionCount": "4 opções",
-    "availabilityLabel": "Dimensões",
-    "availabilitySummary": "7 × 25 mm a 7 × 50 mm",
-    "storeUrl": "https://www.lojaplenalab.com.br/ferragens-para-laboratorios/barra-magnetica-cilindrica-lisa",
-    "image": "assets/acessorios/barras-magneticas-cilindricas.webp",
-    "imageAlt": "Barra magnética cilíndrica sem anel",
-    "imageSource": "https://www.lojaplenalab.com.br/ferragens-para-laboratorios/barra-magnetica-cilindrica-lisa"
-  },
-  {
-    "id": "acessorios-barras-magneticas-com-anel",
-    "type": "acessorios",
-    "category": "Acessórios",
-    "name": "Barra magnética cilíndrica com anel",
-    "subtitle": "Acessórios",
-    "description": "Barra para agitação magnética com anel central. A lista traz quatro combinações de medida.",
-    "sourceName": "Barra magnética cilíndrica com anel",
-    "aliases": [
-      "PL2510"
-    ],
-    "features": [
-      [
-        "Modelo na lista",
-        "PL2510"
-      ],
-      [
-        "Disponibilidade",
-        "Sob consulta"
-      ]
-    ],
-    "variants": [
-      { "capacity": "8 × 25 mm" },
-      { "capacity": "8 × 30 mm" },
-      { "capacity": "8 × 40 mm" },
-      { "capacity": "10 × 50 mm" }
-    ],
-    "range": "8 × 25 mm a 10 × 50 mm",
-    "optionCount": "4 opções",
-    "availabilityLabel": "Dimensões",
-    "availabilitySummary": "8 × 25 mm a 10 × 50 mm",
-    "image": "assets/acessorios/barras-magneticas-com-anel.webp",
-    "imageAlt": "Barra magnética cilíndrica com anel",
-    "imageSource": "Lista de revenda de Acessórios 2026"
-  },
-  {
     "id": "acessorios-base-em-pp-para-provetas",
     "type": "acessorios",
     "category": "Acessórios",
@@ -274,9 +202,9 @@
     "availabilityLabel": "Modelo",
     "availabilitySummary": "3 vias",
     "storeUrl": "https://www.lojaplenalab.com.br/plasticos-para-laboratorio/pipetador-em-pvc/pipetador-em-pvc-de-seguranca-3-vias",
-    "image": "assets/acessorios/pipetador-de-seguranca-em-pvc.webp",
-    "imageAlt": "Pipetador de segurança de três vias",
-    "imageSource": "Lista de revenda de Acessórios 2026"
+    "image": "assets/acessorios/pipetador-de-seguranca-em-pvc.webp?v=20261202-pipetador",
+    "imageAlt": "Pipetador de segurança de três vias na cor verde",
+    "imageSource": "Foto fornecida pela Plena-Lab."
   },
   {
     "id": "acessorios-rolha-plastica",
