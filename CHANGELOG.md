@@ -378,3 +378,10 @@
 - Atualizada a apresentação dos canais de Contato, incluindo os três telefones comerciais e o atalho para a loja virtual.
 - Renovada a apresentação de Revendedores, com novas fotos, acesso ajustado e doze miniaturas dos PDFs baseadas nos produtos.
 - Na área reservada, o aviso de login recebe foco, o quadro do Excel ficou mais compacto no celular e o atalho de pedidos abre o WhatsApp com a mensagem preenchida.
+
+## 07/12/2026 — Responsividade, atendimento e giro do becker
+
+- Ajustado o menu móvel para rolar em paisagem, fechar ao expandir a janela e devolver o foco ao botão quando fechado pelo teclado.
+- Ampliadas as áreas de toque do rodapé e de Produtos e ajustado o tamanho do texto nos campos da busca e dos filtros para telas móveis.
+- Padronizados os ícones do WhatsApp em branco ou azul conforme o fundo e o nome “Beckers” no card de Vidrarias da página inicial.
+- Divididos os 48 quadros do giro do becker em 12 imagens carregadas conforme a rolagem. A foto frontal aparece até a animação estar pronta e serve de alternativa em caso de falha ou movimento reduzido.

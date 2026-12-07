@@ -204,6 +204,7 @@ html:has(.site-footer--mascot:target) { scroll-behavior: auto; }
   width: 20px;
   height: 20px;
 }
+.footer-whatsapp .whatsapp-icon { color: var(--blue); }
 
 .footer-external-arrow { padding-left: 3px; }
 
@@ -1013,6 +1014,17 @@ h3 { font-size: var(--type-h3); }
 }
 
 @media (max-width: 880px) {
+  .mobile-panel.is-open {
+    max-height: calc(100dvh - 74px);
+    overscroll-behavior-y: contain;
+  }
+  .mobile-panel > nav,
+  .mobile-panel > .button { flex-shrink: 0; }
+
+  .footer-nav a,
+  .footer-phones a,
+  .footer-map { min-height: 44px; }
+
   .hero-copy { min-height: auto; padding: 32px 24px 28px; }
   .hero-media { min-height: clamp(320px, 55vw, 460px); }
   .hero-media > img { object-position: 50% 54%; }

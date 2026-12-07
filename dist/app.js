@@ -6,10 +6,37 @@ const reducedMotion = motionPreference.matches;
 const canObserve = 'IntersectionObserver' in window;
 const updateHeader=()=>header?.classList.toggle('is-scrolled',scrollY>12);
 addEventListener('scroll',updateHeader,{passive:true});updateHeader();
-function setMenu(open){if(!menuButton||!mobilePanel)return;menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');mobilePanel.classList.toggle('is-open',open);mobilePanel.setAttribute('aria-hidden',String(!open));mobilePanel.toggleAttribute('inert',!open);document.body.classList.toggle('menu-open',open)}
-menuButton?.addEventListener('click',()=>setMenu(menuButton.getAttribute('aria-expanded')!=='true'));
-mobilePanel?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
-addEventListener('keydown',event=>{if(event.key==='Escape')setMenu(false)});
+if (header && menuButton && mobilePanel) {
+  const mobileNavigation = matchMedia('(max-width: 880px)');
+  const isMenuOpen = () => menuButton.getAttribute('aria-expanded') === 'true';
+
+  function setMenu(open) {
+    menuButton.setAttribute('aria-expanded', String(open));
+    menuButton.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    mobilePanel.classList.toggle('is-open', open);
+    mobilePanel.setAttribute('aria-hidden', String(!open));
+    mobilePanel.toggleAttribute('inert', !open);
+    document.body.classList.toggle('menu-open', open);
+  }
+
+  menuButton.addEventListener('click', () => setMenu(!isMenuOpen()));
+  mobilePanel.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+  mobileNavigation.addEventListener('change', event => {
+    if (!event.matches && isMenuOpen()) setMenu(false);
+  });
+
+  function dismissOutsideHeader(event) {
+    if (isMenuOpen() && !header.contains(event.target)) setMenu(false);
+  }
+
+  document.addEventListener('click', dismissOutsideHeader);
+  document.addEventListener('focusin', dismissOutsideHeader);
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !isMenuOpen()) return;
+    setMenu(false);
+    menuButton.focus();
+  });
+}
 const current=(location.pathname.split('/').pop()||'index.html').toLowerCase();
 document.querySelectorAll('.desktop-nav a,.mobile-panel nav a').forEach(a=>{if((a.getAttribute('href')||'').toLowerCase()===current)a.setAttribute('aria-current','page')});
 if(!reducedMotion&&canObserve){const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');revealObserver.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el))}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('is-visible'))}
@@ -48,17 +75,18 @@ if (heroFacts && canObserve) {
 
 const story = document.querySelector('[data-beaker-frames]');
 const canvas = story?.querySelector('[data-beaker-canvas]');
-if (canvas && canObserve) {
+if (canvas && canObserve && typeof Image.prototype.decode === 'function') {
   const sticky = story.querySelector('.story-sticky');
   const highlights = [...story.querySelectorAll('.story-highlight')];
   const progressMarks = [...story.querySelectorAll('.story-progress span')];
-  const atlas = new Image();
+  const framesPerStrip = 4;
+  const stripCount = 12;
+  const frameCount = framesPerStrip * stripCount;
+  const strips = new Map();
   let drawing;
-  let atlasFailed = false;
+  let loadingFailed = false;
   let inView = false;
   let stickyMetrics;
-  let columns = 0;
-  let frameCount = 0;
   let currentFrame = -1;
   let currentHighlight = -1;
   let frameRequest = 0;
@@ -81,19 +109,42 @@ if (canvas && canObserve) {
     }
     const frame = Math.round(progress * frameCount) % frameCount;
     if (frame === currentFrame) return;
+    const stripIndex = Math.floor(frame / framesPerStrip);
+    const strip = strips.get(stripIndex);
+    if (!strip) {
+      loadBeakerStrip(stripIndex);
+      return;
+    }
+    loadBeakerStrip(stripIndex + 1);
+    loadBeakerStrip(stripIndex - 1);
     currentFrame = frame;
     const { width, height } = canvas;
-    const x = (frame % columns) * width;
-    const y = Math.floor(frame / columns) * height;
-    drawing.drawImage(atlas, x, y, width, height, 0, 0, width, height);
+    const x = (frame % framesPerStrip) * width;
+    drawing.drawImage(strip, x, 0, width, height, 0, 0, width, height);
     if (canvas.hidden) {
       canvas.hidden = false;
       story.classList.add('is-beaker-ready');
     }
   }
 
+  function loadBeakerStrip(index) {
+    if (index < 0 || index >= stripCount || strips.has(index) || loadingFailed || motionPreference.matches) return;
+    const image = new Image();
+    strips.set(index, null);
+    image.decoding = 'async';
+    image.src = story.dataset.beakerFrames + (index + 1) + '.webp';
+    image.decode().then(() => {
+      if (image.naturalWidth !== canvas.width * framesPerStrip || image.naturalHeight !== canvas.height) {
+        keepBeakerPoster();
+        return;
+      }
+      strips.set(index, image);
+      requestBeakerFrame();
+    }, keepBeakerPoster);
+  }
+
   function requestBeakerFrame() {
-    if (!inView || !frameCount || frameRequest || motionPreference.matches) return;
+    if (!inView || frameRequest || motionPreference.matches) return;
     frameRequest = requestAnimationFrame(drawBeaker);
   }
 
@@ -106,11 +157,11 @@ if (canvas && canObserve) {
   const preloadObserver = new IntersectionObserver(([entry]) => {
     if (!entry.isIntersecting || motionPreference.matches) return;
     preloadObserver.disconnect();
-    atlas.src = story.dataset.beakerFrames;
-  }, { rootMargin: '320px 0px' });
+    loadBeakerStrip(0);
+  }, { rootMargin: '160px 0px' });
 
   const visibilityObserver = new IntersectionObserver(([entry]) => {
-    if (motionPreference.matches || atlasFailed) return;
+    if (motionPreference.matches || loadingFailed) return;
     inView = entry.isIntersecting;
     requestBeakerFrame();
   });
@@ -129,7 +180,7 @@ if (canvas && canObserve) {
   }
 
   function syncBeakerMotion() {
-    if (motionPreference.matches || atlasFailed) {
+    if (motionPreference.matches || loadingFailed) {
       stopBeakerMotion();
       return;
     }
@@ -139,35 +190,15 @@ if (canvas && canObserve) {
       drawing.globalCompositeOperation = 'copy';
     }
     story.classList.add('is-beaker-interactive');
-    if (!atlas.hasAttribute('src')) preloadObserver.observe(story);
+    if (!strips.has(0)) preloadObserver.observe(story);
     visibilityObserver.observe(story);
     stickyResize?.observe(sticky);
   }
 
   function keepBeakerPoster() {
-    atlasFailed = true;
+    loadingFailed = true;
     stopBeakerMotion();
   }
-
-  atlas.decoding = 'async';
-  atlas.onload = async () => {
-    try {
-      await atlas.decode();
-    } catch {
-      keepBeakerPoster();
-      return;
-    }
-
-    columns = atlas.naturalWidth / canvas.width;
-    const rows = atlas.naturalHeight / canvas.height;
-    if (!Number.isInteger(columns) || !Number.isInteger(rows) || columns * rows < 2) {
-      keepBeakerPoster();
-      return;
-    }
-    frameCount = columns * rows;
-    requestBeakerFrame();
-  };
-  atlas.onerror = keepBeakerPoster;
 
   motionPreference.addEventListener?.('change', syncBeakerMotion);
   syncBeakerMotion();

@@ -91,7 +91,8 @@ html:has(#atendimento-por-telefone:target) { scroll-behavior: auto; }
   color: var(--white);
 }
 .contact-channel[data-contact-whatsapp]:hover { background: var(--navy); }
-.contact-channel[data-contact-whatsapp] :is(small, .contact-icon, .contact-arrow) { color: #ecf1ff; }
+.contact-channel[data-contact-whatsapp] :is(small, .contact-arrow) { color: #ecf1ff; }
+.contact-channel[data-contact-whatsapp] .contact-icon { color: var(--white); }
 .contact-channel-store { border-top: 1px solid var(--line); border-radius: 0; }
 .contact-card-phone .contact-channels { gap: 0; border-block: 1px solid var(--channel-line); }
 .contact-card-phone .contact-channel { min-height: 54px; padding: 8px; border-radius: 0; }
